@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="instructions">You can see how many peers/users are online at the top of the application. Response time can sometimes be slow, especially when running on a 3G network.\nEnjoy!\nSkreeky Dev Team</string>
+    <string name="skreeky_dating">Welcome to Skreeky Dating!</string>
+    <string name=" TALK ">talk_button</string>
+    <string name="hello">This is a TEST VERSION of Skreeky Dating!\n\nPress and hold the TALK button while talking!</string>
+    <string name="app_name">SkreekyDating</string>
+<string name="RadioButton01">ALL</string>
+<string name="RadioButton02">1</string>
+<string name="RadioButton03">2</string>
+<color name="background">#ffc0cb</color>
+<color name="textcolor">#FF0000</color>
+</resources>

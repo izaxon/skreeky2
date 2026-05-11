@@ -1,0 +1,243 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSetClients" targetNamespace="http://tempuri.org/DataSetClients.xsd" xmlns:mstns="http://tempuri.org/DataSetClients.xsd" xmlns="http://tempuri.org/DataSetClients.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSetClients" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="DataSetClients" msprop:Generator_DataSetName="DataSetClients" msprop:EnableTableAdapterManager="true">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="DataTableClients" msprop:Generator_UserTableName="DataTableClients" msprop:Generator_RowDeletedName="DataTableClientsRowDeleted" msprop:Generator_RowChangedName="DataTableClientsRowChanged" msprop:Generator_RowClassName="DataTableClientsRow" msprop:Generator_RowChangingName="DataTableClientsRowChanging" msprop:Generator_RowEvArgName="DataTableClientsRowChangeEvent" msprop:Generator_RowEvHandlerName="DataTableClientsRowChangeEventHandler" msprop:Generator_TableClassName="DataTableClientsDataTable" msprop:Generator_TableVarName="tableDataTableClients" msprop:Generator_RowDeletingName="DataTableClientsRowDeleting" msprop:Generator_TablePropName="DataTableClients">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Name" msprop:Generator_UserColumnName="Name" msprop:Generator_ColumnVarNameInTable="columnName" msprop:Generator_ColumnPropNameInRow="Name" msprop:Generator_ColumnPropNameInTable="NameColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="IpAdress" msprop:Generator_UserColumnName="IpAdress" msprop:Generator_ColumnVarNameInTable="columnIpAdress" msprop:Generator_ColumnPropNameInRow="IpAdress" msprop:Generator_ColumnPropNameInTable="IpAdressColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Platform" msprop:Generator_UserColumnName="Platform" msprop:Generator_ColumnVarNameInTable="columnPlatform" msprop:Generator_ColumnPropNameInRow="Platform" msprop:Generator_ColumnPropNameInTable="PlatformColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Version" msprop:Generator_UserColumnName="Version" msprop:Generator_ColumnVarNameInTable="columnVersion" msprop:Generator_ColumnPropNameInRow="Version" msprop:Generator_ColumnPropNameInTable="VersionColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Filter" msprop:Generator_UserColumnName="Filter" msprop:Generator_ColumnVarNameInTable="columnFilter" msprop:Generator_ColumnPropNameInRow="Filter" msprop:Generator_ColumnPropNameInTable="FilterColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Radius" msprop:Generator_UserColumnName="Radius" msprop:Generator_ColumnVarNameInTable="columnRadius" msprop:Generator_ColumnPropNameInRow="Radius" msprop:Generator_ColumnPropNameInTable="RadiusColumn" type="xs:int" minOccurs="0" />
+              <xs:element name="Latitude" msprop:Generator_UserColumnName="Latitude" msprop:Generator_ColumnVarNameInTable="columnLatitude" msprop:Generator_ColumnPropNameInRow="Latitude" msprop:Generator_ColumnPropNameInTable="LatitudeColumn" type="xs:double" minOccurs="0" />
+              <xs:element name="Longitude" msprop:Generator_UserColumnName="Longitude" msprop:Generator_ColumnVarNameInTable="columnLongitude" msprop:Generator_ColumnPropNameInRow="Longitude" msprop:Generator_ColumnPropNameInTable="LongitudeColumn" type="xs:double" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Platform" msprop:Generator_UserTableName="Platform" msprop:Generator_RowDeletedName="PlatformRowDeleted" msprop:Generator_RowChangedName="PlatformRowChanged" msprop:Generator_RowClassName="PlatformRow" msprop:Generator_RowChangingName="PlatformRowChanging" msprop:Generator_RowEvArgName="PlatformRowChangeEvent" msprop:Generator_RowEvHandlerName="PlatformRowChangeEventHandler" msprop:Generator_TableClassName="PlatformDataTable" msprop:Generator_TableVarName="tablePlatform" msprop:Generator_RowDeletingName="PlatformRowDeleting" msprop:Generator_TablePropName="Platform">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="OSID" msprop:Generator_UserColumnName="OSID" msprop:Generator_ColumnPropNameInRow="OSID" msprop:Generator_ColumnVarNameInTable="columnOSID" msprop:Generator_ColumnPropNameInTable="OSIDColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="DeviceID" msprop:Generator_UserColumnName="DeviceID" msprop:Generator_ColumnPropNameInRow="DeviceID" msprop:Generator_ColumnVarNameInTable="columnDeviceID" msprop:Generator_ColumnPropNameInTable="DeviceIDColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="PlatformName" msprop:Generator_UserColumnName="PlatformName" msprop:Generator_ColumnPropNameInRow="PlatformName" msprop:Generator_ColumnVarNameInTable="columnPlatformName" msprop:Generator_ColumnPropNameInTable="PlatformNameColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="PlatformID" msprop:Generator_UserColumnName="PlatformID" msprop:Generator_ColumnPropNameInRow="PlatformID" msprop:Generator_ColumnVarNameInTable="columnPlatformID" msprop:Generator_ColumnPropNameInTable="PlatformIDColumn" type="xs:string" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Device" msprop:Generator_UserTableName="Device" msprop:Generator_RowDeletedName="DeviceRowDeleted" msprop:Generator_RowChangedName="DeviceRowChanged" msprop:Generator_RowClassName="DeviceRow" msprop:Generator_RowChangingName="DeviceRowChanging" msprop:Generator_RowEvArgName="DeviceRowChangeEvent" msprop:Generator_RowEvHandlerName="DeviceRowChangeEventHandler" msprop:Generator_TableClassName="DeviceDataTable" msprop:Generator_TableVarName="tableDevice" msprop:Generator_RowDeletingName="DeviceRowDeleting" msprop:Generator_TablePropName="Device">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="DeviceID" msprop:Generator_UserColumnName="DeviceID" msprop:Generator_ColumnPropNameInRow="DeviceID" msprop:Generator_ColumnVarNameInTable="columnDeviceID" msprop:Generator_ColumnPropNameInTable="DeviceIDColumn" type="xs:string" />
+              <xs:element name="DeviceName" msprop:Generator_UserColumnName="DeviceName" msprop:Generator_ColumnPropNameInRow="DeviceName" msprop:Generator_ColumnVarNameInTable="columnDeviceName" msprop:Generator_ColumnPropNameInTable="DeviceNameColumn" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="OperatingSystem" msprop:Generator_UserTableName="OperatingSystem" msprop:Generator_RowDeletedName="OperatingSystemRowDeleted" msprop:Generator_RowChangedName="OperatingSystemRowChanged" msprop:Generator_RowClassName="OperatingSystemRow" msprop:Generator_RowChangingName="OperatingSystemRowChanging" msprop:Generator_RowEvArgName="OperatingSystemRowChangeEvent" msprop:Generator_RowEvHandlerName="OperatingSystemRowChangeEventHandler" msprop:Generator_TableClassName="OperatingSystemDataTable" msprop:Generator_TableVarName="tableOperatingSystem" msprop:Generator_RowDeletingName="OperatingSystemRowDeleting" msprop:Generator_TablePropName="OperatingSystem">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="OSID" msprop:Generator_UserColumnName="OSID" msprop:Generator_ColumnPropNameInRow="OSID" msprop:Generator_ColumnVarNameInTable="columnOSID" msprop:Generator_ColumnPropNameInTable="OSIDColumn" type="xs:string" />
+              <xs:element name="OSName" msprop:Generator_UserColumnName="OSName" msprop:Generator_ColumnPropNameInRow="OSName" msprop:Generator_ColumnVarNameInTable="columnOSName" msprop:Generator_ColumnPropNameInTable="OSNameColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Compatibility" msprop:Generator_UserColumnName="Compatibility" msprop:Generator_ColumnPropNameInRow="Compatibility" msprop:Generator_ColumnVarNameInTable="columnCompatibility" msprop:Generator_ColumnPropNameInTable="CompatibilityColumn" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Clients" msprop:Generator_UserTableName="Clients" msprop:Generator_RowDeletedName="ClientsRowDeleted" msprop:Generator_RowChangedName="ClientsRowChanged" msprop:Generator_RowClassName="ClientsRow" msprop:Generator_RowChangingName="ClientsRowChanging" msprop:Generator_RowEvArgName="ClientsRowChangeEvent" msprop:Generator_RowEvHandlerName="ClientsRowChangeEventHandler" msprop:Generator_TableClassName="ClientsDataTable" msprop:Generator_TableVarName="tableClients" msprop:Generator_RowDeletingName="ClientsRowDeleting" msprop:Generator_TablePropName="Clients">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="PlatformID" msprop:Generator_UserColumnName="PlatformID" msprop:Generator_ColumnPropNameInRow="PlatformID" msprop:Generator_ColumnVarNameInTable="columnPlatformID" msprop:Generator_ColumnPropNameInTable="PlatformIDColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="PrivateInfoID" msprop:Generator_UserColumnName="PrivateInfoID" msprop:Generator_ColumnPropNameInRow="PrivateInfoID" msprop:Generator_ColumnVarNameInTable="columnPrivateInfoID" msprop:Generator_ColumnPropNameInTable="PrivateInfoIDColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="IpAddress" msprop:Generator_UserColumnName="IpAddress" msprop:Generator_ColumnPropNameInRow="IpAddress" msprop:Generator_ColumnVarNameInTable="columnIpAddress" msprop:Generator_ColumnPropNameInTable="IpAddressColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="ClientID" msprop:Generator_UserColumnName="ClientID" msprop:Generator_ColumnPropNameInRow="ClientID" msprop:Generator_ColumnVarNameInTable="columnClientID" msprop:Generator_ColumnPropNameInTable="ClientIDColumn" type="xs:string" />
+              <xs:element name="Filter" msprop:Generator_UserColumnName="Filter" msprop:Generator_ColumnPropNameInRow="Filter" msprop:Generator_ColumnVarNameInTable="columnFilter" msprop:Generator_ColumnPropNameInTable="FilterColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="CreationDate" msprop:Generator_UserColumnName="CreationDate" msprop:Generator_ColumnPropNameInRow="CreationDate" msprop:Generator_ColumnVarNameInTable="columnCreationDate" msprop:Generator_ColumnPropNameInTable="CreationDateColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="LastConnectedTime" msprop:Generator_UserColumnName="LastConnectedTime" msprop:Generator_ColumnPropNameInRow="LastConnectedTime" msprop:Generator_ColumnVarNameInTable="columnLastConnectedTime" msprop:Generator_ColumnPropNameInTable="LastConnectedTimeColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="NumTimesConnected" msprop:Generator_UserColumnName="NumTimesConnected" msprop:Generator_ColumnPropNameInRow="NumTimesConnected" msprop:Generator_ColumnVarNameInTable="columnNumTimesConnected" msprop:Generator_ColumnPropNameInTable="NumTimesConnectedColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="AverageConnTime" msprop:Generator_UserColumnName="AverageConnTime" msprop:Generator_ColumnPropNameInRow="AverageConnTime" msprop:Generator_ColumnVarNameInTable="columnAverageConnTime" msprop:Generator_ColumnPropNameInTable="AverageConnTimeColumn" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Channels" msprop:Generator_UserTableName="Channels" msprop:Generator_RowDeletedName="ChannelsRowDeleted" msprop:Generator_RowChangedName="ChannelsRowChanged" msprop:Generator_RowClassName="ChannelsRow" msprop:Generator_RowChangingName="ChannelsRowChanging" msprop:Generator_RowEvArgName="ChannelsRowChangeEvent" msprop:Generator_RowEvHandlerName="ChannelsRowChangeEventHandler" msprop:Generator_TableClassName="ChannelsDataTable" msprop:Generator_TableVarName="tableChannels" msprop:Generator_RowDeletingName="ChannelsRowDeleting" msprop:Generator_TablePropName="Channels">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ChannelID" msprop:Generator_UserColumnName="ChannelID" msprop:Generator_ColumnPropNameInRow="ChannelID" msprop:Generator_ColumnVarNameInTable="columnChannelID" msprop:Generator_ColumnPropNameInTable="ChannelIDColumn" type="xs:string" />
+              <xs:element name="AreaID" msprop:Generator_UserColumnName="AreaID" msprop:Generator_ColumnPropNameInRow="AreaID" msprop:Generator_ColumnVarNameInTable="columnAreaID" msprop:Generator_ColumnPropNameInTable="AreaIDColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="CostModelID" msprop:Generator_UserColumnName="CostModelID" msprop:Generator_ColumnPropNameInRow="CostModelID" msprop:Generator_ColumnVarNameInTable="columnCostModelID" msprop:Generator_ColumnPropNameInTable="CostModelIDColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="ChannelTypeID" msprop:Generator_UserColumnName="ChannelTypeID" msprop:Generator_ColumnPropNameInRow="ChannelTypeID" msprop:Generator_ColumnVarNameInTable="columnChannelTypeID" msprop:Generator_ColumnPropNameInTable="ChannelTypeIDColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="ChannelName" msprop:Generator_UserColumnName="ChannelName" msprop:Generator_ColumnPropNameInRow="ChannelName" msprop:Generator_ColumnVarNameInTable="columnChannelName" msprop:Generator_ColumnPropNameInTable="ChannelNameColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="MaxClientsAttached" msprop:Generator_UserColumnName="MaxClientsAttached" msprop:Generator_ColumnPropNameInRow="MaxClientsAttached" msprop:Generator_ColumnVarNameInTable="columnMaxClientsAttached" msprop:Generator_ColumnPropNameInTable="MaxClientsAttachedColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="AutoSetCoverByNumClients" msprop:Generator_UserColumnName="AutoSetCoverByNumClients" msprop:Generator_ColumnPropNameInRow="AutoSetCoverByNumClients" msprop:Generator_ColumnVarNameInTable="columnAutoSetCoverByNumClients" msprop:Generator_ColumnPropNameInTable="AutoSetCoverByNumClientsColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="PublisherID" msprop:Generator_UserColumnName="PublisherID" msprop:Generator_ColumnPropNameInRow="PublisherID" msprop:Generator_ColumnVarNameInTable="columnPublisherID" msprop:Generator_ColumnPropNameInTable="PublisherIDColumn" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="ChannelType" msprop:Generator_UserTableName="ChannelType" msprop:Generator_RowDeletedName="ChannelTypeRowDeleted" msprop:Generator_RowChangedName="ChannelTypeRowChanged" msprop:Generator_RowClassName="ChannelTypeRow" msprop:Generator_RowChangingName="ChannelTypeRowChanging" msprop:Generator_RowEvArgName="ChannelTypeRowChangeEvent" msprop:Generator_RowEvHandlerName="ChannelTypeRowChangeEventHandler" msprop:Generator_TableClassName="ChannelTypeDataTable" msprop:Generator_TableVarName="tableChannelType" msprop:Generator_RowDeletingName="ChannelTypeRowDeleting" msprop:Generator_TablePropName="ChannelType">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ChannelTypeID" msprop:Generator_UserColumnName="ChannelTypeID" msprop:Generator_ColumnPropNameInRow="ChannelTypeID" msprop:Generator_ColumnVarNameInTable="columnChannelTypeID" msprop:Generator_ColumnPropNameInTable="ChannelTypeIDColumn" type="xs:string" />
+              <xs:element name="ChannelType" msprop:Generator_UserColumnName="ChannelType" msprop:Generator_ColumnPropNameInRow="ChannelType" msprop:Generator_ColumnVarNameInTable="columnChannelType" msprop:Generator_ColumnPropNameInTable="ChannelTypeColumn" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="ClientAreaInteraction" msprop:Generator_UserTableName="ClientAreaInteraction" msprop:Generator_RowDeletedName="ClientAreaInteractionRowDeleted" msprop:Generator_RowChangedName="ClientAreaInteractionRowChanged" msprop:Generator_RowClassName="ClientAreaInteractionRow" msprop:Generator_RowChangingName="ClientAreaInteractionRowChanging" msprop:Generator_RowEvArgName="ClientAreaInteractionRowChangeEvent" msprop:Generator_RowEvHandlerName="ClientAreaInteractionRowChangeEventHandler" msprop:Generator_TableClassName="ClientAreaInteractionDataTable" msprop:Generator_TableVarName="tableClientAreaInteraction" msprop:Generator_RowDeletingName="ClientAreaInteractionRowDeleting" msprop:Generator_TablePropName="ClientAreaInteraction">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ClientID" msprop:Generator_UserColumnName="ClientID" msprop:Generator_ColumnPropNameInRow="ClientID" msprop:Generator_ColumnVarNameInTable="columnClientID" msprop:Generator_ColumnPropNameInTable="ClientIDColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="AreaID" msprop:Generator_UserColumnName="AreaID" msprop:Generator_ColumnPropNameInRow="AreaID" msprop:Generator_ColumnVarNameInTable="columnAreaID" msprop:Generator_ColumnPropNameInTable="AreaIDColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="EnteringTime" msprop:Generator_UserColumnName="EnteringTime" msprop:Generator_ColumnPropNameInRow="EnteringTime" msprop:Generator_ColumnVarNameInTable="columnEnteringTime" msprop:Generator_ColumnPropNameInTable="EnteringTimeColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="ExitingTime" msprop:Generator_UserColumnName="ExitingTime" msprop:Generator_ColumnPropNameInRow="ExitingTime" msprop:Generator_ColumnVarNameInTable="columnExitingTime" msprop:Generator_ColumnPropNameInTable="ExitingTimeColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="AverageVisitDuration" msprop:Generator_UserColumnName="AverageVisitDuration" msprop:Generator_ColumnPropNameInRow="AverageVisitDuration" msprop:Generator_ColumnVarNameInTable="columnAverageVisitDuration" msprop:Generator_ColumnPropNameInTable="AverageVisitDurationColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="TotalVisitTime" msprop:Generator_UserColumnName="TotalVisitTime" msprop:Generator_ColumnPropNameInRow="TotalVisitTime" msprop:Generator_ColumnVarNameInTable="columnTotalVisitTime" msprop:Generator_ColumnPropNameInTable="TotalVisitTimeColumn" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Area" msprop:Generator_UserTableName="Area" msprop:Generator_RowDeletedName="AreaRowDeleted" msprop:Generator_RowChangedName="AreaRowChanged" msprop:Generator_RowClassName="AreaRow" msprop:Generator_RowChangingName="AreaRowChanging" msprop:Generator_RowEvArgName="AreaRowChangeEvent" msprop:Generator_RowEvHandlerName="AreaRowChangeEventHandler" msprop:Generator_TableClassName="AreaDataTable" msprop:Generator_TableVarName="tableArea" msprop:Generator_RowDeletingName="AreaRowDeleting" msprop:Generator_TablePropName="Area">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="AreaTypeID" msprop:Generator_UserColumnName="AreaTypeID" msprop:Generator_ColumnPropNameInRow="AreaTypeID" msprop:Generator_ColumnVarNameInTable="columnAreaTypeID" msprop:Generator_ColumnPropNameInTable="AreaTypeIDColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="PolygonID" msprop:Generator_UserColumnName="PolygonID" msprop:Generator_ColumnPropNameInRow="PolygonID" msprop:Generator_ColumnVarNameInTable="columnPolygonID" msprop:Generator_ColumnPropNameInTable="PolygonIDColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="CurrentNumVisitors" msprop:Generator_UserColumnName="CurrentNumVisitors" msprop:Generator_ColumnPropNameInRow="CurrentNumVisitors" msprop:Generator_ColumnVarNameInTable="columnCurrentNumVisitors" msprop:Generator_ColumnPropNameInTable="CurrentNumVisitorsColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="TotalNumUniqueVisitors" msprop:Generator_UserColumnName="TotalNumUniqueVisitors" msprop:Generator_ColumnPropNameInRow="TotalNumUniqueVisitors" msprop:Generator_ColumnVarNameInTable="columnTotalNumUniqueVisitors" msprop:Generator_ColumnPropNameInTable="TotalNumUniqueVisitorsColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Radius" msprop:Generator_UserColumnName="Radius" msprop:Generator_ColumnPropNameInRow="Radius" msprop:Generator_ColumnVarNameInTable="columnRadius" msprop:Generator_ColumnPropNameInTable="RadiusColumn" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Polygon" msprop:Generator_UserTableName="Polygon" msprop:Generator_RowDeletedName="PolygonRowDeleted" msprop:Generator_RowChangedName="PolygonRowChanged" msprop:Generator_RowClassName="PolygonRow" msprop:Generator_RowChangingName="PolygonRowChanging" msprop:Generator_RowEvArgName="PolygonRowChangeEvent" msprop:Generator_RowEvHandlerName="PolygonRowChangeEventHandler" msprop:Generator_TableClassName="PolygonDataTable" msprop:Generator_TableVarName="tablePolygon" msprop:Generator_RowDeletingName="PolygonRowDeleting" msprop:Generator_TablePropName="Polygon">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="PositionID" msprop:Generator_UserColumnName="PositionID" msprop:Generator_ColumnPropNameInRow="PositionID" msprop:Generator_ColumnVarNameInTable="columnPositionID" msprop:Generator_ColumnPropNameInTable="PositionIDColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="PolygonID" msprop:Generator_UserColumnName="PolygonID" msprop:Generator_ColumnPropNameInRow="PolygonID" msprop:Generator_ColumnVarNameInTable="columnPolygonID" msprop:Generator_ColumnPropNameInTable="PolygonIDColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Order" msprop:Generator_UserColumnName="Order" msprop:Generator_ColumnPropNameInRow="Order" msprop:Generator_ColumnVarNameInTable="columnOrder" msprop:Generator_ColumnPropNameInTable="OrderColumn" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Position" msprop:Generator_UserTableName="Position" msprop:Generator_RowDeletedName="PositionRowDeleted" msprop:Generator_RowChangedName="PositionRowChanged" msprop:Generator_RowClassName="PositionRow" msprop:Generator_RowChangingName="PositionRowChanging" msprop:Generator_RowEvArgName="PositionRowChangeEvent" msprop:Generator_RowEvHandlerName="PositionRowChangeEventHandler" msprop:Generator_TableClassName="PositionDataTable" msprop:Generator_TableVarName="tablePosition" msprop:Generator_RowDeletingName="PositionRowDeleting" msprop:Generator_TablePropName="Position">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="PositionX" msprop:Generator_UserColumnName="PositionX" msprop:Generator_ColumnPropNameInRow="PositionX" msprop:Generator_ColumnVarNameInTable="columnPositionX" msprop:Generator_ColumnPropNameInTable="PositionXColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="PositionY" msprop:Generator_UserColumnName="PositionY" msprop:Generator_ColumnPropNameInRow="PositionY" msprop:Generator_ColumnVarNameInTable="columnPositionY" msprop:Generator_ColumnPropNameInTable="PositionYColumn" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Item" msprop:Generator_UserTableName="Item" msprop:Generator_RowDeletedName="ItemRowDeleted" msprop:Generator_RowChangedName="ItemRowChanged" msprop:Generator_RowClassName="ItemRow" msprop:Generator_RowChangingName="ItemRowChanging" msprop:Generator_RowEvArgName="ItemRowChangeEvent" msprop:Generator_RowEvHandlerName="ItemRowChangeEventHandler" msprop:Generator_TableClassName="ItemDataTable" msprop:Generator_TableVarName="tableItem" msprop:Generator_RowDeletingName="ItemRowDeleting" msprop:Generator_TablePropName="Item">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ItemID" msprop:Generator_UserColumnName="ItemID" msprop:Generator_ColumnPropNameInRow="ItemID" msprop:Generator_ColumnVarNameInTable="columnItemID" msprop:Generator_ColumnPropNameInTable="ItemIDColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="PositionID" msprop:Generator_UserColumnName="PositionID" msprop:Generator_ColumnPropNameInRow="PositionID" msprop:Generator_ColumnVarNameInTable="columnPositionID" msprop:Generator_ColumnPropNameInTable="PositionIDColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="AreaID" msprop:Generator_UserColumnName="AreaID" msprop:Generator_ColumnPropNameInRow="AreaID" msprop:Generator_ColumnVarNameInTable="columnAreaID" msprop:Generator_ColumnPropNameInTable="AreaIDColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="SourceID" msprop:Generator_UserColumnName="SourceID" msprop:Generator_ColumnPropNameInRow="SourceID" msprop:Generator_ColumnVarNameInTable="columnSourceID" msprop:Generator_ColumnPropNameInTable="SourceIDColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="CreationTime" msprop:Generator_UserColumnName="CreationTime" msprop:Generator_ColumnPropNameInRow="CreationTime" msprop:Generator_ColumnVarNameInTable="columnCreationTime" msprop:Generator_ColumnPropNameInTable="CreationTimeColumn" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="ItemList" msprop:Generator_UserTableName="ItemList" msprop:Generator_RowDeletedName="ItemListRowDeleted" msprop:Generator_RowChangedName="ItemListRowChanged" msprop:Generator_RowClassName="ItemListRow" msprop:Generator_RowChangingName="ItemListRowChanging" msprop:Generator_RowEvArgName="ItemListRowChangeEvent" msprop:Generator_RowEvHandlerName="ItemListRowChangeEventHandler" msprop:Generator_TableClassName="ItemListDataTable" msprop:Generator_TableVarName="tableItemList" msprop:Generator_RowDeletingName="ItemListRowDeleting" msprop:Generator_TablePropName="ItemList">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ItemID" msprop:Generator_UserColumnName="ItemID" msprop:Generator_ColumnPropNameInRow="ItemID" msprop:Generator_ColumnVarNameInTable="columnItemID" msprop:Generator_ColumnPropNameInTable="ItemIDColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="PublisherID" msprop:Generator_UserColumnName="PublisherID" msprop:Generator_ColumnPropNameInRow="PublisherID" msprop:Generator_ColumnVarNameInTable="columnPublisherID" msprop:Generator_ColumnPropNameInTable="PublisherIDColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="CostModelID" msprop:Generator_UserColumnName="CostModelID" msprop:Generator_ColumnPropNameInRow="CostModelID" msprop:Generator_ColumnVarNameInTable="columnCostModelID" msprop:Generator_ColumnPropNameInTable="CostModelIDColumn" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Publisher" msprop:Generator_UserTableName="Publisher" msprop:Generator_RowDeletedName="PublisherRowDeleted" msprop:Generator_RowChangedName="PublisherRowChanged" msprop:Generator_RowClassName="PublisherRow" msprop:Generator_RowChangingName="PublisherRowChanging" msprop:Generator_RowEvArgName="PublisherRowChangeEvent" msprop:Generator_RowEvHandlerName="PublisherRowChangeEventHandler" msprop:Generator_TableClassName="PublisherDataTable" msprop:Generator_TableVarName="tablePublisher" msprop:Generator_RowDeletingName="PublisherRowDeleting" msprop:Generator_TablePropName="Publisher">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="PublisherID" msprop:Generator_UserColumnName="PublisherID" msprop:Generator_ColumnPropNameInRow="PublisherID" msprop:Generator_ColumnVarNameInTable="columnPublisherID" msprop:Generator_ColumnPropNameInTable="PublisherIDColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="PrivateInfoID" msprop:Generator_UserColumnName="PrivateInfoID" msprop:Generator_ColumnPropNameInRow="PrivateInfoID" msprop:Generator_ColumnVarNameInTable="columnPrivateInfoID" msprop:Generator_ColumnPropNameInTable="PrivateInfoIDColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="PositionID" msprop:Generator_UserColumnName="PositionID" msprop:Generator_ColumnPropNameInRow="PositionID" msprop:Generator_ColumnVarNameInTable="columnPositionID" msprop:Generator_ColumnPropNameInTable="PositionIDColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="PublicName" msprop:Generator_UserColumnName="PublicName" msprop:Generator_ColumnPropNameInRow="PublicName" msprop:Generator_ColumnVarNameInTable="columnPublicName" msprop:Generator_ColumnPropNameInTable="PublicNameColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="CreationDate" msprop:Generator_UserColumnName="CreationDate" msprop:Generator_ColumnPropNameInRow="CreationDate" msprop:Generator_ColumnVarNameInTable="columnCreationDate" msprop:Generator_ColumnPropNameInTable="CreationDateColumn" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="ChannelLink" msprop:Generator_UserTableName="ChannelLink" msprop:Generator_RowDeletedName="ChannelLinkRowDeleted" msprop:Generator_RowChangedName="ChannelLinkRowChanged" msprop:Generator_RowClassName="ChannelLinkRow" msprop:Generator_RowChangingName="ChannelLinkRowChanging" msprop:Generator_RowEvArgName="ChannelLinkRowChangeEvent" msprop:Generator_RowEvHandlerName="ChannelLinkRowChangeEventHandler" msprop:Generator_TableClassName="ChannelLinkDataTable" msprop:Generator_TableVarName="tableChannelLink" msprop:Generator_RowDeletingName="ChannelLinkRowDeleting" msprop:Generator_TablePropName="ChannelLink">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ClientID" msprop:Generator_UserColumnName="ClientID" msprop:Generator_ColumnPropNameInRow="ClientID" msprop:Generator_ColumnVarNameInTable="columnClientID" msprop:Generator_ColumnPropNameInTable="ClientIDColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="ChannelID" msprop:Generator_UserColumnName="ChannelID" msprop:Generator_ColumnPropNameInRow="ChannelID" msprop:Generator_ColumnVarNameInTable="columnChannelID" msprop:Generator_ColumnPropNameInTable="ChannelIDColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="NumberOfVisits" msprop:Generator_UserColumnName="NumberOfVisits" msprop:Generator_ColumnPropNameInRow="NumberOfVisits" msprop:Generator_ColumnVarNameInTable="columnNumberOfVisits" msprop:Generator_ColumnPropNameInTable="NumberOfVisitsColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="TotalVisitLength" msprop:Generator_UserColumnName="TotalVisitLength" msprop:Generator_ColumnPropNameInRow="TotalVisitLength" msprop:Generator_ColumnVarNameInTable="columnTotalVisitLength" msprop:Generator_ColumnPropNameInTable="TotalVisitLengthColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="NumberOfTalks" msprop:Generator_UserColumnName="NumberOfTalks" msprop:Generator_ColumnPropNameInRow="NumberOfTalks" msprop:Generator_ColumnVarNameInTable="columnNumberOfTalks" msprop:Generator_ColumnPropNameInTable="NumberOfTalksColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="TotalTalkLength" msprop:Generator_UserColumnName="TotalTalkLength" msprop:Generator_ColumnPropNameInRow="TotalTalkLength" msprop:Generator_ColumnVarNameInTable="columnTotalTalkLength" msprop:Generator_ColumnPropNameInTable="TotalTalkLengthColumn" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+    <xs:unique name="PlatformKey1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:Platform" />
+      <xs:field xpath="mstns:PlatformID" />
+    </xs:unique>
+    <xs:unique name="Constraint1">
+      <xs:selector xpath=".//mstns:Platform" />
+      <xs:field xpath="mstns:DeviceID" />
+    </xs:unique>
+    <xs:unique name="Constraint2">
+      <xs:selector xpath=".//mstns:Platform" />
+      <xs:field xpath="mstns:OSID" />
+    </xs:unique>
+    <xs:unique name="DeviceID" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:Device" />
+      <xs:field xpath="mstns:DeviceID" />
+    </xs:unique>
+    <xs:unique name="OperatingSystemKey1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:OperatingSystem" />
+      <xs:field xpath="mstns:OSID" />
+    </xs:unique>
+    <xs:unique name="ClientsKey1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:Clients" />
+      <xs:field xpath="mstns:ClientID" />
+    </xs:unique>
+    <xs:unique name="Channels_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:Channels" />
+      <xs:field xpath="mstns:ChannelID" />
+    </xs:unique>
+    <xs:unique name="Channels_Constraint2" msdata:ConstraintName="Constraint2">
+      <xs:selector xpath=".//mstns:Channels" />
+      <xs:field xpath="mstns:ChannelTypeID" />
+    </xs:unique>
+    <xs:unique name="ChannelTypeKey1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:ChannelType" />
+      <xs:field xpath="mstns:ChannelTypeID" />
+    </xs:unique>
+    <xs:unique name="ChannelLink_Constraint1" msdata:ConstraintName="Constraint1">
+      <xs:selector xpath=".//mstns:ChannelLink" />
+      <xs:field xpath="mstns:ChannelID" />
+    </xs:unique>
+    <xs:unique name="ChannelLink_Constraint2" msdata:ConstraintName="Constraint2">
+      <xs:selector xpath=".//mstns:ChannelLink" />
+      <xs:field xpath="mstns:ClientID" />
+    </xs:unique>
+    <xs:keyref name="FK_Channels_ChannelType" refer="Channels_Constraint2" msprop:rel_Generator_UserRelationName="FK_Channels_ChannelType" msprop:rel_Generator_RelationVarName="relationFK_Channels_ChannelType" msprop:rel_Generator_UserChildTable="ChannelType" msprop:rel_Generator_UserParentTable="Channels" msprop:rel_Generator_ParentPropName="ChannelsRow" msprop:rel_Generator_ChildPropName="GetChannelTypeRows">
+      <xs:selector xpath=".//mstns:ChannelType" />
+      <xs:field xpath="mstns:ChannelTypeID" />
+    </xs:keyref>
+    <xs:keyref name="FK_ChannelLink_Channels" refer="ChannelLink_Constraint1" msprop:rel_Generator_UserRelationName="FK_ChannelLink_Channels" msprop:rel_Generator_RelationVarName="relationFK_ChannelLink_Channels" msprop:rel_Generator_UserChildTable="Channels" msprop:rel_Generator_UserParentTable="ChannelLink" msprop:rel_Generator_ParentPropName="ChannelLinkRow" msprop:rel_Generator_ChildPropName="GetChannelsRows">
+      <xs:selector xpath=".//mstns:Channels" />
+      <xs:field xpath="mstns:ChannelID" />
+    </xs:keyref>
+    <xs:keyref name="FK_ChannelLink_Clients" refer="ChannelLink_Constraint2" msprop:rel_Generator_UserRelationName="FK_ChannelLink_Clients" msprop:rel_Generator_RelationVarName="relationFK_ChannelLink_Clients" msprop:rel_Generator_UserChildTable="Clients" msprop:rel_Generator_UserParentTable="ChannelLink" msprop:rel_Generator_ParentPropName="ChannelLinkRow" msprop:rel_Generator_ChildPropName="GetClientsRows">
+      <xs:selector xpath=".//mstns:Clients" />
+      <xs:field xpath="mstns:ClientID" />
+    </xs:keyref>
+    <xs:keyref name="FK_Platform_OperatingSystem" refer="Constraint2" msprop:rel_Generator_UserRelationName="FK_Platform_OperatingSystem" msprop:rel_Generator_RelationVarName="relationFK_Platform_OperatingSystem" msprop:rel_Generator_UserChildTable="OperatingSystem" msprop:rel_Generator_UserParentTable="Platform" msprop:rel_Generator_ParentPropName="PlatformRow" msprop:rel_Generator_ChildPropName="GetOperatingSystemRows">
+      <xs:selector xpath=".//mstns:OperatingSystem" />
+      <xs:field xpath="mstns:OSID" />
+    </xs:keyref>
+    <xs:keyref name="FK_Platform_Device" refer="Constraint1" msprop:rel_Generator_UserRelationName="FK_Platform_Device" msprop:rel_Generator_RelationVarName="relationFK_Platform_Device" msprop:rel_Generator_UserChildTable="Device" msprop:rel_Generator_UserParentTable="Platform" msprop:rel_Generator_ParentPropName="PlatformRow" msprop:rel_Generator_ChildPropName="GetDeviceRows">
+      <xs:selector xpath=".//mstns:Device" />
+      <xs:field xpath="mstns:DeviceID" />
+    </xs:keyref>
+  </xs:element>
+</xs:schema>

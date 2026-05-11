@@ -1,0 +1,139 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title>Skreeky | Home</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+    <div id="fb-root">
+    </div>
+    <script>
+        (function (d, s, id) {
+            var js, fjs = d.getElementsByTagName(s)[0];
+            if (d.getElementById(id)) return;
+            js = d.createElement(s); js.id = id;
+            js.src = "//connect.facebook.net/en_US/all.js#xfbml=1&appId=133028176710669";
+            fjs.parentNode.insertBefore(js, fjs);
+        } (document, 'script', 'facebook-jssdk'));
+    </script>
+    <form id="form1" runat="server">
+    <div id="wrapper">
+        <div id="branding">
+            <h1>
+                <a href="index.html"><span>Skreeky</span></a></h1>
+            <ul id="nav">
+                <li class="first"><a href="index.html"><span>Home</span></a></li>
+                <li><a href="Products.html"><span>Product</span></a></li>
+                <li><a href="screenshots.html"><span>Screen shots</span></a></li>
+                <!--li><a href="license.aspx"><span>License</span></a></li-->
+                <li><a href="support.html"><span>Help</span></a></li>
+                <li class="last"><a href="contact.html"><span>Contact</span></a></li>
+            </ul>
+        </div>
+        <div id="content" class="home">
+            <table style="clear: both">
+                <tr>
+                    <td colspan="2">
+                        <div style="margin: 4px">
+                            <div style="float: left" class="fb-like" data-href="http://skreeky.com" data-send="false"
+                                data-width="70" data-show-faces="false">
+                            </div>
+                            <div style="float: left" class="fb-subscribe" data-href="https://www.facebook.com/skreeky"
+                                data-show-faces="false" data-width="150">
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td valign="top">
+                        <!--<div><a href="importantinfo.html">Information</a></div>            -->
+                        <ul>
+                            <li><strong>Facebook friend channel released!</strong> Audio chat with <a href="http://www.facebook.com/group.php?gid=116845415016778">
+                                Facebook</a> friends, just start Skreeky and select the Facebook channel. Facebook
+                                friends running Skreeky are instantly Skreeky-online for you!</a> (Jul 24, 2010)</li>
+                            <li>Skreeky wins bronze in the <a target="_blank" href="http://www.samsungapps.com/common/eventContestWinner.as">
+                                Samsung Application Store Developer Challenge 2009!</a> (Dec 24, 2009)</li>
+                            <li>
+                                <!--img src="http://www.androidpit.com/img/dyn/apps/screenshot-242913-160.jpg" height="96" /><a target="_blank" href="http://www.androidpit.com/en/android/market/apps/app/skreeky.app/Skreeky"-->
+                                Android version now available!</a> (Apr 1, 2010)</li>
+                            <li><a target="_blank" href="mobiledownload.html">Download</a> directly to mobile device
+                                (May 21, 2010)</li>
+                    </td>
+                    <td>
+                        <script src="http://widgets.twimg.com/j/2/widget.js"></script>
+                        <script>
+                            new TWTR.Widget({
+                                version: 2,
+                                type: 'profile',
+                                rpp: 4,
+                                interval: 6000,
+                                width: 250,
+                                height: 300,
+                                theme: {
+                                    shell: {
+                                        background: '#333333',
+                                        color: '#ffffff'
+                                    },
+                                    tweets: {
+                                        background: '#000000',
+                                        color: '#ffffff',
+                                        links: '#4aed05'
+                                    }
+                                },
+                                features: {
+                                    scrollbar: false,
+                                    loop: false,
+                                    live: false,
+                                    hashtags: true,
+                                    timestamp: true,
+                                    avatars: false,
+                                    behavior: 'all'
+                                }
+                            }).render().setUser('skreeky').start();
+                        </script>
+                    </td>
+                </tr>
+            </table>
+            <div id="Products">
+                <div class="products left">
+                    <h3>
+                        Skreeky (iPhone)</h3>
+                    <p>
+                        <a target="_blank" href="http://itunes.apple.com/se/app/skreeky/id333193479?mt=8"><span>
+                            Download</span></a><br />
+                        <!--a href="" class="more">More details<span></span></a-->
+                    </p>
+                    <img src="images/iPhone_img.GIF" width="176" height="278" alt="" />
+                </div>
+                <div class="products">
+                    <h3>
+                        Skreeky (WinMo)</h3>
+                    <p>
+                        <a href="https://marketplace.windowsphone.com/details.aspx?appSKU=9be50192-0f10-429e-84f3-d9c7bafd1ffb&wa=wsignin1.0">
+                            <span>Download</span></a><!-- or <a href="http://store.esellerate.net/s.aspx?s=STR4720722889"><span>Buy it</span></a>--><br />
+                        <a href="products.html" class="more"><span></span>More details</a></p>
+                    <!--<img src="images/pro_img.gif" width="176" height="278" alt="" />-->
+                    <img src="images/HTCTouchHD_Skreeky_180x324_blue.bmp" width="153" height="275" alt="" />
+                </div>
+            </div>
+            <div id="footer">
+                <address>
+                    <a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms</a><br />
+                    Copyright &copy; 2010 Accelerando. All Rights Reserved.</address>
+                <!--            <p>
+                Powered by <a href="http://accelerando.se">Accelerando</a></p>
+-->
+            </div>
+        </div>
+    </form>
+    <script type="text/javascript">
+        var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+        document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+    </script>
+    <script type="text/javascript">
+        try {
+            var pageTracker = _gat._getTracker("UA-13183396-1");
+            pageTracker._trackPageview();
+        } catch (err) { }</script>
+</body>
+</html>

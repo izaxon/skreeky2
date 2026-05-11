@@ -1,0 +1,110 @@
+ <resources xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <style name="AppTheme" parent="android:Theme.Light" />
+ 
+ <style name="ApplicationStyle" parent="android:Theme">
+  <item name="android:buttonStyle">@style/CKButton</item>
+</style>
+
+ <style name="CKButton" parent="android:style/Widget.Button">
+  <item name="android:textSize">19sp</item>
+  <item name="android:layout_margin">2dip</item>
+  <item name="android:background">#2E81AC</item>
+  <item name="android:textColor">#FFFFFF</item>
+  <item name="android:textStyle">bold</item>
+  <item name="android:height">50dip</item>
+ </style>
+ 
+ <style name="CKButton4" parent="android:style/Widget.Button">
+  <item name="android:textSize">19sp</item>
+  <item name="android:layout_margin">2dip</item>
+  <item name="android:background">#000000</item>
+  <item name="android:textColor">#FFFFFF</item>
+  <item name="android:textStyle">bold</item>
+  <item name="android:height">50dip</item>
+  </style>
+ 
+ <style name="CKButton1" parent="android:style/Widget.Button">
+  <item name="android:textSize">19sp</item>
+  <item name="android:layout_margin">2dip</item>
+  <item name="android:background">#7030A0</item>
+  <item name="android:textColor">#43EDED</item>
+  <item name="android:textStyle">bold</item>
+   <item name="android:height">50dip</item>
+ </style>
+ 
+ <style name="CKButton2" parent="android:style/Widget.Button">
+  <item name="android:textSize">19sp</item>
+  <item name="android:layout_margin">2dip</item>
+  <item name="android:background">#7030A0</item>
+  <item name="android:textColor">#FFFFFF</item>
+  <item name="android:textStyle">bold</item>
+  <item name="android:height">50dip</item>
+  </style>
+ 
+ <style name="CKButton3" parent="android:style/Widget.Button">
+  <item name="android:textSize">19sp</item>
+  <item name="android:layout_margin">2dip</item>
+  <item name="android:background">#51BC83</item>
+  <item name="android:textColor">#FFFFFF</item>
+  <item name="android:textStyle">bold</item>
+   <item name="android:height">50dip</item>
+ </style>
+
+ <style name="CKButton5" parent="android:style/Widget.Button">
+  <item name="android:textSize">19sp</item>
+  <item name="android:layout_margin">2dip</item>
+  <item name="android:background">#E4037D</item>
+  <item name="android:textColor">#FFFFFF</item>
+  <item name="android:textStyle">bold</item>
+   <item name="android:height">50dip</item>
+ </style>
+ <style name="CKButton6" parent="android:style/Widget.Button">
+  <item name="android:textSize">19sp</item>
+  <item name="android:layout_margin">2dip</item>
+  <item name="android:background">#5B096D</item>
+  <item name="android:textColor">#FFFFFF</item>
+  <item name="android:textStyle">bold</item>
+   <item name="android:height">50dip</item>
+ </style>
+ <style name="CKButton7" parent="android:style/Widget.Button">
+  <item name="android:textSize">19sp</item>
+  <item name="android:layout_margin">2dip</item>
+  <item name="android:background">#F8FB26</item>
+  <item name="android:textColor">#000000</item>
+  <item name="android:textStyle">bold</item>
+   <item name="android:height">50dip</item>
+ </style>
+ <style name="CKButton8" parent="android:style/Widget.Button">
+  <item name="android:textSize">19sp</item>
+  <item name="android:layout_margin">2dip</item>
+  <item name="android:background">#FFAB03</item>
+  <item name="android:textColor">#FFFFFF</item>
+  <item name="android:textStyle">bold</item>
+   <item name="android:height">50dip</item>
+ </style>
+ <style name="CKButton4_1" parent="android:style/Widget.Button">
+  <item name="android:textSize">19sp</item>
+  <item name="android:layout_margin">2dip</item>
+  <item name="android:background">#A80060</item>
+  <item name="android:textColor">#FFFFFF</item>
+  <item name="android:textStyle">bold</item>
+   <item name="android:height">50dip</item>
+ </style>
+  <style name="CKButton4_2" parent="android:style/Widget.Button">
+  <item name="android:textSize">19sp</item>
+  <item name="android:layout_margin">2dip</item>
+  <item name="android:background">#00A4CC</item>
+  <item name="android:textColor">#FFFFFF</item>
+  <item name="android:textStyle">bold</item>
+   <item name="android:height">50dip</item>
+ </style>
+  <style name="CKButton4_3" parent="android:style/Widget.Button">
+  <item name="android:textSize">19sp</item>
+  <item name="android:layout_margin">2dip</item>
+  <item name="android:background">#C0D82F</item>
+  <item name="android:textColor">#FFFFFF</item>
+  <item name="android:textStyle">bold</item>
+   <item name="android:height">50dip</item>
+ </style>
+</resources>

@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 8.5" name="SkreekyDataClasses">
+  <DataContextMoniker Name="/SkreekyDataClassesDataContext" />
+  <nestedChildShapes>
+    <classShape Id="c7cd4305-3042-4a7b-b399-e1f5464ee867" absoluteBounds="0.75, 0.75, 2, 2.9247054036458326">
+      <DataClassMoniker Name="/SkreekyDataClassesDataContext/Client" />
+      <nestedChildShapes>
+        <elementListCompartment Id="84ba45dd-74e2-4ae2-b91b-9ab635433a89" absoluteBounds="0.765, 1.21, 1.9700000000000002, 2.364705403645833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="a8c7b4c9-fb36-4d1d-8f14-2f02bbcb426a" absoluteBounds="3.75, 0.75, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/SkreekyDataClassesDataContext/Connection" />
+      <nestedChildShapes>
+        <elementListCompartment Id="5f995882-5503-4b9d-8760-d0ad5fad92e9" absoluteBounds="3.765, 1.21, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="2e3da445-6fb9-4cc2-b821-6c349cbda385" absoluteBounds="3.375, 3.75, 2, 2.1554996744791666">
+      <DataClassMoniker Name="/SkreekyDataClassesDataContext/Photo" />
+      <nestedChildShapes>
+        <elementListCompartment Id="5bd70e89-44cb-4af8-acdc-b4b0da503d82" absoluteBounds="3.39, 4.21, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="b249bcbb-2430-4b32-9661-678431c3fe3f" absoluteBounds="6.375, 0.75, 2, 2.1554996744791666">
+      <DataClassMoniker Name="/SkreekyDataClassesDataContext/FileUpload" />
+      <nestedChildShapes>
+        <elementListCompartment Id="cc3cea09-b4f1-4061-ae5d-bd788c4e03f8" absoluteBounds="6.39, 1.21, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

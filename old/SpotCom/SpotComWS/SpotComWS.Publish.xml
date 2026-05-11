@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<publishData>
+  <publishProfile publishUrl="C:\Development\Izaxon\WebSites\deploy\SpotComWS" deleteExistingFiles="True" ftpAnonymousLogin="False" ftpPassiveMode="True" msdeploySite="" msdeploySiteID="" msdeployRemoteSitePhysicalPath="" msdeployAllowUntrustedCertificate="False" msdeploySkipExtraFilesOnServer="True" msdeployMarkAsApp="False" profileName="Profile1" publishMethod="FileSystem" replaceMatchingFiles="False" userName="" savePWD="False" userPWD="" SelectedForPublish="True">
+    <file relUrl="bin/SpotComWS.pdb" publishTime="03/07/2012 14:21:06" />
+    <file relUrl="App_Data/SkreekyData.accdb" publishTime="03/02/2012 09:07:34" />
+    <file relUrl="Service1.asmx" publishTime="03/02/2012 09:07:34" />
+    <file relUrl="Web.config" publishTime="03/02/2012 09:07:33" />
+    <file relUrl="bin/SpotComWS.dll" publishTime="03/07/2012 14:21:06" />
+  </publishProfile>
+</publishData>

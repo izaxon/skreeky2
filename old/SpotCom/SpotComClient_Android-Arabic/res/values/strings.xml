@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!--string name=" TALK ">talk_button</string-->
+  <string name="hello">Press and hold the TALK button while talking!</string>
+  <!--string name="app_name">Skreeky</string-->
+  <string name="app_name">Skreeky</string>
+  <string name="copyright">Copyright Izaxon AB. All rights reserved. App based on Skreeky technology owned by Izaxon AB.</string>
+  <string name="button_invite">Invite</string>
+  <string name="RadioButton01">ALL</string>
+  <string name="RadioButton02">1</string>
+  <string name="RadioButton03">2</string>
+  <string name="invite">invite</string>
+  <string name="PressAndHold">Press and HOLD the ”talk” button while chatting</string>
+  <string name="TALK">TALK</string>
+  <string name="Range">Range</string>
+  <string name="Channel">Channel</string>
+  <string name="Invite">Invite</string>
+  <string name="Dislike">Dislike</string>
+  <string name="Replay">Replay</string>
+  <string name="Photo">Photo</string>
+  <string name="ALL">ALL</string>
+  <string name="CH1">CH1</string>
+  <string name="CH2">CH2</string>
+  <string name="CH3">CH3</string>
+  <string name="CH4">CH4</string>
+  <string name="CH5">CH5</string>
+  <string name="PressAndHoldWhileTalking">Press and hold the TALK button while talking!</string>
+  <string name="PeersUsers">Peers: %1$d   Users: %2$d</string>
+  <string name="AboutToReplay">About to replay last audio message!</string>
+  <string name="PhotoSent">Photo has been sent to peers within range on your current channel.</string>
+  <string name="Share">I am on Skreeky now!\n\n%1$s.\n\nMessage sent from my Skreeky app!\n\nDownload at http://skreeky.com/download</string>
+  <string name="Share2">I am on Skreeky now! %1$s. Message sent from my Sreeky app! Download at http://skreeky.com/download</string>
+  <string name="OK">OK</string>
+  <string name="PeerDislike">The peer of the last audio message has been disliked. The peer is removed from the channel when dislikes for the peer reaches a defined limit.</string>
+  <string name="RangeINF">Range: INF</string>
+  <string name="Quit">Quit</string>
+  <string name="About">About</string>
+  <string name="RangeNS">Range: %1$s </string>
+  <string name="INF">INF</string>
+  <string name="LanguageFilter">Language filter</string>
+</resources>

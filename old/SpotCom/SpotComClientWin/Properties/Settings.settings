@@ -1,0 +1,33 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="Skreeky.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="SpotComClientWin_SpotComWS_Service1" Type="(Web Service URL)" Scope="User">
+      <Value Profile="(Default)">http://skreeky.com/SpotComWS/Service1.asmx</Value>
+    </Setting>
+    <Setting Name="SpotComServer" Type="System.String" Scope="User">
+      <Value Profile="(Default)">skreeky.com</Value>
+    </Setting>
+    <Setting Name="SpotComServerPort" Type="System.Int32" Scope="User">
+      <Value Profile="(Default)">81</Value>
+    </Setting>
+    <Setting Name="MaxLength" Type="System.TimeSpan" Scope="User">
+      <Value Profile="(Default)">00:00:05</Value>
+    </Setting>
+    <Setting Name="RadiusInMeters" Type="System.Int32" Scope="User">
+      <Value Profile="(Default)">500</Value>
+    </Setting>
+    <Setting Name="ChannelFilter" Type="System.String" Scope="User">
+      <Value Profile="(Default)">*</Value>
+    </Setting>
+    <Setting Name="PreferredFileType" Type="System.String" Scope="User">
+      <Value Profile="(Default)">MP3</Value>
+    </Setting>
+    <Setting Name="Latitude" Type="System.Double" Scope="User">
+      <Value Profile="(Default)">0</Value>
+    </Setting>
+    <Setting Name="Longitude" Type="System.Double" Scope="User">
+      <Value Profile="(Default)">0</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>

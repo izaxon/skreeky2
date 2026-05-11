@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 10.00
+# Visual Studio 2008
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestWebDownload", "TestWebDownload\TestWebDownload.csproj", "{8F7C754A-D991-4E3C-A4DF-B8D439DBD570}"
+EndProject
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "SlowDownloadWebSite", "..\..\WebSites\SlowDownloadWebSite\", "{20CB532C-9E00-4394-BEA2-0C66A553807C}"
+	ProjectSection(WebsiteProperties) = preProject
+		TargetFramework = "3.5"
+		Debug.AspNetCompiler.VirtualPath = "/SlowDownloadWebSite"
+		Debug.AspNetCompiler.PhysicalPath = "..\..\WebSites\SlowDownloadWebSite\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\SlowDownloadWebSite\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/SlowDownloadWebSite"
+		Release.AspNetCompiler.PhysicalPath = "..\..\WebSites\SlowDownloadWebSite\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\SlowDownloadWebSite\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		VWDPort = "49467"
+		DefaultWebSiteLanguage = "Visual C#"
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|.NET = Debug|.NET
+		Debug|Any CPU = Debug|Any CPU
+		Debug|Mixed Platforms = Debug|Mixed Platforms
+		Release|.NET = Release|.NET
+		Release|Any CPU = Release|Any CPU
+		Release|Mixed Platforms = Release|Mixed Platforms
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8F7C754A-D991-4E3C-A4DF-B8D439DBD570}.Debug|.NET.ActiveCfg = Debug|Any CPU
+		{8F7C754A-D991-4E3C-A4DF-B8D439DBD570}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8F7C754A-D991-4E3C-A4DF-B8D439DBD570}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8F7C754A-D991-4E3C-A4DF-B8D439DBD570}.Debug|Mixed Platforms.ActiveCfg = Debug|Any CPU
+		{8F7C754A-D991-4E3C-A4DF-B8D439DBD570}.Debug|Mixed Platforms.Build.0 = Debug|Any CPU
+		{8F7C754A-D991-4E3C-A4DF-B8D439DBD570}.Release|.NET.ActiveCfg = Release|Any CPU
+		{8F7C754A-D991-4E3C-A4DF-B8D439DBD570}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8F7C754A-D991-4E3C-A4DF-B8D439DBD570}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8F7C754A-D991-4E3C-A4DF-B8D439DBD570}.Release|Mixed Platforms.ActiveCfg = Release|Any CPU
+		{8F7C754A-D991-4E3C-A4DF-B8D439DBD570}.Release|Mixed Platforms.Build.0 = Release|Any CPU
+		{20CB532C-9E00-4394-BEA2-0C66A553807C}.Debug|.NET.ActiveCfg = Debug|.NET
+		{20CB532C-9E00-4394-BEA2-0C66A553807C}.Debug|.NET.Build.0 = Debug|.NET
+		{20CB532C-9E00-4394-BEA2-0C66A553807C}.Debug|Any CPU.ActiveCfg = Debug|.NET
+		{20CB532C-9E00-4394-BEA2-0C66A553807C}.Debug|Mixed Platforms.ActiveCfg = Debug|.NET
+		{20CB532C-9E00-4394-BEA2-0C66A553807C}.Debug|Mixed Platforms.Build.0 = Debug|.NET
+		{20CB532C-9E00-4394-BEA2-0C66A553807C}.Release|.NET.ActiveCfg = Debug|.NET
+		{20CB532C-9E00-4394-BEA2-0C66A553807C}.Release|.NET.Build.0 = Debug|.NET
+		{20CB532C-9E00-4394-BEA2-0C66A553807C}.Release|Any CPU.ActiveCfg = Debug|.NET
+		{20CB532C-9E00-4394-BEA2-0C66A553807C}.Release|Mixed Platforms.ActiveCfg = Debug|.NET
+		{20CB532C-9E00-4394-BEA2-0C66A553807C}.Release|Mixed Platforms.Build.0 = Debug|.NET
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

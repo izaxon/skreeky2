@@ -1,0 +1,148 @@
+<?xml version = "1.0" encoding="utf-8" ?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"DTD/xhtml1-strict.dtd">
+<html xmlns = "http://www.w3.org/1999/xhtml">
+
+<head>
+	<title>Skreeky Web Client Demo</title>
+
+	<OBJECT id="VIDEO" width="320" height="240" style="position:absolute; left:0;top:0;" CLASSID="CLSID:6BF52A52-394A-11d3-B153-00C04F79FAA6" type="application/x-oleobject">
+	<PARAM NAME="URL" VALUE="your file or url">
+	<PARAM NAME="SendPlayStateChangeEvents" VALUE="True">
+	<PARAM NAME="AutoStart" VALUE="True">
+	<PARAM name="uiMode" value="none">
+	<PARAM name="PlayCount" value="1">
+	</OBJECT>
+
+	<script type="text/javascript" src="java_socket_bridge.js"></script>
+    <script type="text/javascript" src="soundmanager.js"></script>
+	<script type="text/javascript">
+	    var lastUrl = "";
+	    function run() {
+	        soundManagerInit();
+	        socket_connect('skreeky.com', 81);
+	        socket_send("HELO: Javascript,1\n");
+	        infoTimer();
+	        document.getElementById('button_run').style.display = "none";   // hide connect button
+	        //document.getElementById('button_run').innerHTML = "Reconnect";
+	        //document.getElementById('result').innerHTML = "";
+	    }
+	    
+		function infoTimer() {
+		    t = setTimeout("infoTimer()", 10000);
+		    sendInfo();
+		}
+
+		function sendInfo() {
+		    var channelName = document.getElementById('Channel').options[document.getElementById('Channel').selectedIndex].text;
+		    socket_send("INFO: 57,12,24000000,MP3," + channelName + ",1\n");
+		}
+
+        function debug(text) {
+            document.getElementById('result').innerHTML += text + "</BR>\n";
+        }
+
+        function play(url) {
+            document.getElementById('VIDEO').URL = url;
+            lastUrl = url;
+        }
+
+        function replay() {
+            play(lastUrl);
+        }
+
+        function on_socket_get(message) {
+            if (typeof on_socket_get.counter == 'undefined') {
+                on_socket_get.counter = 0;
+            }
+		    index = message.indexOf(":", 0);
+		    if (index != -1) {
+		        cmd = message.substr(0, index);
+		        param = message.toString().substr(index + 2);
+		        args = param.split(",");
+		        //document.getElementById('result').innerHTML += cmd + " - " + param + "</BR>\n";
+		        switch (cmd) {
+		            case "HELO":
+		                //args = param.split(",");
+		                server = args[0];
+		                port = args[1];
+		                serviceUrl = args[2];
+		                break;
+		            case "STAT":
+		                //debug(cmd);
+		                //debug(param);
+		                //args = param.split(",");
+		                users = args[0];
+		                peers = args[1];
+		                channel = args[2];
+		                range = args[3];
+		                canSend = args[4];
+		                //debug("Peers = " + peers);
+		                //debug("Users = " + users);
+		                document.getElementById('users_count').innerHTML = users.toString();
+		                document.getElementById('peers_count').innerHTML = peers;
+		                break;
+		            case "GOT":
+		                url = args[0];
+		                //debug("PLAY " + url);
+		                //soundManager.play(url);
+		                //soundManager.play('page');
+		                //soundManager.addMovie('movie', url);
+		                //soundManager.play('movie');
+		                play(url);
+		                on_socket_get.counter++;
+		                document.getElementById('msg_count').innerHTML = on_socket_get.counter.toString();
+		                break;
+		        }
+		    }
+		    else {
+		        document.getElementById('result').innerHTML += message;
+		        document.getElementById('result').innerHTML += "</BR>\n";
+		    }
+		}
+	</script>
+
+</head>
+<body>
+
+	<button id="button_run" onclick="run()">Connect</button>
+    <p id="result"></p>
+
+	<div>
+		<applet id="JavaSocketBridge" archive="JavaSocketBridge.jar" code="JavaSocketBridge.class" width="0" height="0">
+		</applet>
+	</div>
+	
+    <!--<input id="LanguageFilter" type="checkbox" />-->
+    <table>
+        <tr>
+            <td>Channel:</td>
+            <td>    
+                <select id="Channel" onchange="sendInfo()">
+                    <option>ALL</option>
+                    <option>CH1</option>
+                    <option>CH2</option>
+                    <option>CH3</option>
+                    <option>CH4</option>
+                    <option>CH5</option>
+                    <option>ALL-ko</option>
+                    <option>ALL-en</option>
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <td>Users:</td>
+            <td id="users_count">-</td>
+        </tr>
+        <tr>
+            <td>Peers:</td>
+            <td id="peers_count">-</td>
+        </tr>
+        <tr>
+            <td>Messages:</td>
+            <td id="msg_count">-</td>
+            <td><button onclick="replay()">Replay</button></td>
+        </tr>
+    </table>
+</body>
+</html>

@@ -1,0 +1,29 @@
+Checklista installation av ny Skreeky-server
+============================================
+
+1. Installera Message Queuing och starta om servern.
+2. Skapa en privat kö i Windows (namnet används i QueueName och SpotCom Server settings nedan). (AdministrativeTools=>ComputerManagement=>ServicesAndApplicatons=> bottom)
+3. Öppna portar 80 och 81 (lika med serviceport i SpotCom Server settings). Win 7: http://maximumpcguides.com/windows-7/open-a-port-in-windows-7s-firewall/
+4. Packa upp SpotComWSSetup_20100105.zip och installera Skreeky Web Services.
+5. Configurera web.config-filen. (inetpub/wwwroot/SpotComWSSetup).
+		<add key="AudioFilesPath" value="./files"/>
+		<add key="QueueName" value=".\Private$\spotcom"/>
+        <add key="AudioFileLengthLimit" value="400000"/>
+6. Sätt rättigheter på AudioFilePath-katalogen så att web service kan skriva till den och besökare kan ladda hem filerna. Fulla rättigheter för IUSR_xxxx är ok.
+7. Sätt rättigheter för files-katalogen. IIS_xxxx som ovaln.
+8. Installera "2007 Office System Driver: Data Connectivity Components" => då fungerar access till databasefilen (SpotComWS). => http://www.microsoft.com/downloads/details.aspx?familyid=7554F536-8C28-4598-9B72-EF94E038C891&displaylang=en
+9. Installera SpotCom Server från http://izaxon.net/download/SpotComServer/publish.htm.
+10. Ändra settings (base-url, sökväg loggfil, loggningsnivå, könamn samma som QueueName i web.config, port, service-url).
+11. Installera SpotCom Server Monitor från http://skreeky.com/download/SpotComServerMonitor/publish.htm.        
+12. Länka till SpotCom Server i Monitor-Settings (kopiera shortcut-sökväg).
+13. Lägg till SpotCom Server Monitor i Startup-mappen (för automatisk start). 
+14. Installera webbsidor (SkreekyWeb_20091205.zip).
+15. Skapa katalogen c:\temp (där läggs loggfil från SpotCom Server som default).
+16. Lägg till automatisk inloggning http://support.microsoft.com/kb/324737
+
+
+Nya steg:
+a) installera IIS 6 Management Compatibility i IIS7: http://technet.microsoft.com/en-us/library/bb397374(EXCHG.80).aspx
+b) installera SQL Server Express och lägg in databas (restore från backup).
+c) installera inte "2007 Office System Driver" (eftersom vi kör mot SQL Server Express).
+d) installera analytics

@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Skreeky", "Skreeky\Skreeky.csproj", "{0E318710-9A69-49E9-9FEC-CAD21A691004}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SkreekyLib", "SkreekyLib\SkreekyLib.csproj", "{8B84403D-0B4F-4080-81B3-1F41E2074036}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SkreekyLite", "SkreekyLite\SkreekyLite.csproj", "{D3E3341A-3266-4DF4-A1CA-B4FD6F8D5CA4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		DebugTrial|Any CPU = DebugTrial|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0E318710-9A69-49E9-9FEC-CAD21A691004}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0E318710-9A69-49E9-9FEC-CAD21A691004}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0E318710-9A69-49E9-9FEC-CAD21A691004}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{0E318710-9A69-49E9-9FEC-CAD21A691004}.DebugTrial|Any CPU.ActiveCfg = DebugTrial|Any CPU
+		{0E318710-9A69-49E9-9FEC-CAD21A691004}.DebugTrial|Any CPU.Build.0 = DebugTrial|Any CPU
+		{0E318710-9A69-49E9-9FEC-CAD21A691004}.DebugTrial|Any CPU.Deploy.0 = DebugTrial|Any CPU
+		{0E318710-9A69-49E9-9FEC-CAD21A691004}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0E318710-9A69-49E9-9FEC-CAD21A691004}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0E318710-9A69-49E9-9FEC-CAD21A691004}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{8B84403D-0B4F-4080-81B3-1F41E2074036}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8B84403D-0B4F-4080-81B3-1F41E2074036}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8B84403D-0B4F-4080-81B3-1F41E2074036}.DebugTrial|Any CPU.ActiveCfg = DebugTrial|Any CPU
+		{8B84403D-0B4F-4080-81B3-1F41E2074036}.DebugTrial|Any CPU.Build.0 = DebugTrial|Any CPU
+		{8B84403D-0B4F-4080-81B3-1F41E2074036}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8B84403D-0B4F-4080-81B3-1F41E2074036}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D3E3341A-3266-4DF4-A1CA-B4FD6F8D5CA4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D3E3341A-3266-4DF4-A1CA-B4FD6F8D5CA4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D3E3341A-3266-4DF4-A1CA-B4FD6F8D5CA4}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{D3E3341A-3266-4DF4-A1CA-B4FD6F8D5CA4}.DebugTrial|Any CPU.ActiveCfg = Debug|Any CPU
+		{D3E3341A-3266-4DF4-A1CA-B4FD6F8D5CA4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D3E3341A-3266-4DF4-A1CA-B4FD6F8D5CA4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D3E3341A-3266-4DF4-A1CA-B4FD6F8D5CA4}.Release|Any CPU.Deploy.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

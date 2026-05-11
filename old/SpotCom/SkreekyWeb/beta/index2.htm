@@ -1,0 +1,64 @@
+<?xml version = "1.0" encoding="utf-8" ?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"DTD/xhtml1-strict.dtd">
+<html xmlns = "http://www.w3.org/1999/xhtml">
+
+<head>
+	<title>Skreeky Web Client Demo</title>
+
+	<OBJECT id="VIDEO" width="320" height="240" style="position:absolute; left:0;top:0;" CLASSID="CLSID:6BF52A52-394A-11d3-B153-00C04F79FAA6" type="application/x-oleobject">
+	<PARAM NAME="URL" VALUE="your file or url">
+	<PARAM NAME="SendPlayStateChangeEvents" VALUE="True">
+	<PARAM NAME="AutoStart" VALUE="True">
+	<PARAM name="uiMode" value="none">
+	<PARAM name="PlayCount" value="1">
+	</OBJECT>
+
+	<script type="text/javascript" src="java_socket_bridge.js"></script>
+    <script type="text/javascript" src="soundmanager.js"></script>
+    <script type="text/javascript" src="spotcom.js"></script>
+    <script type="text/javascript">
+        code = "ko";
+    </script>
+</head>
+<body>
+
+	<!--<button id="button_run" onclick="run()">Connect</button>-->
+    <!--<p id="result"></p>-->
+
+    <img id="logo" src="../images/Skreeky_90x90.png" alt="Skreeky" title="Skreeky" />
+	<div>
+		<applet id="JavaSocketBridge" archive="JavaSocketBridge.jar" code="JavaSocketBridge.class" width="0" height="0">
+		</applet>
+	</div><!--<input id="LanguageFilter" type="checkbox" />-->
+<!--    <table>-->
+<!--        <tr>
+            <td>Channel:</td>
+            <td>    
+                <select id="Channel" onchange="sendInfo()">
+                    <option>ALL</option>
+                    <option>CH1</option>
+                    <option>CH2</option>
+                    <option>CH3</option>
+                    <option>CH4</option>
+                    <option>CH5</option>
+                    <option>ALL-ko</option>
+                    <option>ALL-en</option>
+                </select>
+            </td>
+        </tr>
+--> <!--       <tr>
+            <td>Users:</td>
+            <td id="users_count">-</td>
+        </tr>
+        <tr>
+            <td>Peers:</td>
+            <td id="peers_count">-</td>
+        </tr>
+        <tr>
+            <td>Messages:</td>
+            <td id="msg_count">-</td>
+            <td><button onclick="replay()">Replay</button></td>
+        </tr>-->
+<!--    </table>--></body>
+</html>

@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 8.5" name="DataClassesSkreeky">
+  <DataContextMoniker Name="/DataClassesSkreekyDataContext" />
+  <nestedChildShapes>
+    <classShape Id="f13c2e6d-fed8-429e-ad46-2292ff4ec375" absoluteBounds="0.75, 0.75, 2, 2.9247054036458326">
+      <DataClassMoniker Name="/DataClassesSkreekyDataContext/Client" />
+      <nestedChildShapes>
+        <elementListCompartment Id="7047e085-ed87-4815-b2be-d91709e921b4" absoluteBounds="0.765, 1.21, 1.9700000000000002, 2.364705403645833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="089b8f56-5a00-4d2a-a0da-f1c51b1fdab8" absoluteBounds="3.75, 0.75, 2, 2.1554996744791666">
+      <DataClassMoniker Name="/DataClassesSkreekyDataContext/FileUpload" />
+      <nestedChildShapes>
+        <elementListCompartment Id="d189af81-ea50-471c-a978-1f973ff02b92" absoluteBounds="3.765, 1.21, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="666741c6-8b71-4ce9-8466-b006fbcbb65c" absoluteBounds="3.75, 3.75, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/DataClassesSkreekyDataContext/Connection" />
+      <nestedChildShapes>
+        <elementListCompartment Id="e6f24cfb-6134-4933-9aad-e4e1d940be29" absoluteBounds="3.765, 4.21, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

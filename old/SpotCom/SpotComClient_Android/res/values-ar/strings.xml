@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!--string name=" TALK ">talk_button</string-->
+  <string name="hello">Press and hold the TALK button while talking!</string>
+  <!--string name="app_name">Skreeky</string-->
+  <string name="app_name">بالهوا سوا‎</string>
+  <string name="copyright">Copyright Izaxon AB. All rights reserved. App based on Skreeky technology owned by Izaxon AB.</string>
+  <string name="button_invite">دعوه</string>
+  <string name="RadioButton01">ALL</string>
+  <string name="RadioButton02">1</string>
+  <string name="RadioButton03">2</string>
+  <string name="invite">دعوه</string>
+  <string name="PressAndHold"> اضغط مع الاستمرار على زر "التحدث" أثناء الدردشة</string>
+  <string name="TALK">التحدث</string>
+  <string name="Range">المدى</string>
+  <string name="Channel">قناة</string>
+  <string name="Invite">دعوه</string>
+  <string name="Dislike">تحذير</string>
+  <string name="Replay">إعادة</string>
+  <string name="Photo">صوره</string>
+  <string name="ALL">جميع </string>
+  <string name="CH1">قناة 1 </string>
+  <string name="CH2">قناة 2 </string>
+  <string name="CH3">قناة 3 </string>
+  <string name="CH4">قناة 4 </string>
+  <string name="CH5">قناة 5 </string>
+  <string name="PressAndHoldWhileTalking">اضغط مع الاستمرارعلى زر"التحدث" أثناء الدردشة </string>
+  <string name="PeersUsers">الافراد: d%2$   المستخدمون: %1$d</string>
+  <string name="AboutToReplay">سوف يتم إعادة تشغيل الرسالة الصوتية الماضيه </string>
+  <string name="PhotoSent">لقد تم إرسال الصورة إلى الافراد الموجودون داخل المدى المحدد على قناتك الحالية. </string>
+  <string name="Share">اني قد أرسلت رسالة الان من التطبيق التجريبي لل ف ب! s$1% للتحميل اذهب الى !.http://accelerande.com</string>
+  <string name="Share2">اني قد أرسلت رسالة الان من التطبيق التجريبي لل ف ب! s$1% للتحميل اذهب الى !.http://accelerande.com</string>
+  <string name="OK">حسنا </string>
+  <string name="PeerDislike">المستخدم الذي ارسل الرساله الاخيره قد حذر. سيتم إزالة المستخدم من القناة عندما تصل التحذيرات إلى حد معرف. </string>
+  <string name="RangeINF">المدى أي أن أف: </string>
+  <string name="Quit">الانتهاء </string>
+  <string name="About">حول </string>
+  <string name="RangeNS">المدى: %1$s </string>
+  <string name="INF"> أي أن أف</string>
+  <string name="LanguageFilter">Language filter</string>
+</resources>

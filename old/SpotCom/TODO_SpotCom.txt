@@ -1,0 +1,576 @@
+
+2009-07-06
+Coding of SpotCom (server), SpotComClientWin (Windows client sample) and SpotComWS (upload web service started).
+
+
+2009-07-07
+File created.
+Done: make squelch sound (squelch.wav) better and shorter.
+Done: add latitude and longitude support to client and server protocol. Example: INFO userID, latitude, longitude, radius, open for ads
+Done: prepend ad messages with AD:
+Done: add support for several channels (* = all, xxx = specific)
+Done: channel definition: radius and position (lat + long)
+Done: channel definition: name, radius and position (lat + long)
+Duplicate: add MP3 support
+Duplicate: can we hijack a HW button (for Talk button)?
+Duplicate: add support for conversion to MP3 (on server)
+Dulicate: text chat support
+Done: port client to iPhone and S60
+Dulicate: feature: distance to other user
+Dulicate: return value from WS Upload (meaning: "change to this server instead")
+Done: implement WinMo client
+
+Done: sätt upp på izaxon.net (WS + server)
+Done: installera klient hos Jonas
+
+
+2009-07-09
+Done: Testkört SpotCom över internet!
+Done: Skapat SpotComClientMobile.
+
+
+2009-07-10
+Done: Fixat Talk-knappen i SpotComClientMobile.
+Done: Skapat temporär programikon.
+
+
+2009-07-19
+Done: Fixat protokoll (INFO/STAT) i mobil- och win-client.
+
+2009-07-20
+TODO: Ta from enkel plan:
+	1. pengar/resurser till marknadsföring + plan (global)
+	2. .. till portning till olika mobiler
+	3. .. till reklamapplikation ("den SpotCom som du kör fast med kalkyl etc. för kostnad för ett reklamklipp + debiteringssätt")
+	4. .. till plan/struktur för reklam (så att det går hem/fungerar)
+	5. .. till skalbarhet (ta in experter på området)
+	6. .. till intern test (så att allt fungerar...med många användare)
+	7. .. webbsite/projektnamn/grafik/art
+	8. .. prospekt => 10 MSEK? (6 månader)
+	9. kort intro: "SpotCom components of are not new, but by combining connectivity, mobility, voice, communication and ads in a new way makes it revolutionary"
+	 eller "The components of SpotCom are not new by themselves, but this uniqie combination of connectivity, mobility,  voice and a good source of income in ads makes this revolutionary"
+	10. Marknadsundersökning/videofilma användare
+	11. .. till protokoll (design + kryptering/authentication)
+
+2009-07-22
+
+
+2009-08-07
+Done: Started iPhone development (SpotComClient_iPhone).
+
+
+2009-08-08
+Tested iPhone client against SpotCom Server. Playback works!
+Updated SpotCom Server with new settings and logging function.
+Installed SpotCom Server and SpotComWS on izaxon.net server.
+Built updated SpotComClientMobile (version: 1.0.1.2).
+
+
+2009-08-10
+Done:Testat mer.
+Done:Lagt upp ny Windows-klient på http://izaxon.net/download/SpotComClientWin/publish.htm.
+
+
+2009-08-11
+Done:Testat. 
+
+
+
+2009-08-12
+Done: Skapat projektplan (mha Microsoft Project).
+Done: Implementerat och testat alla funktionsdelar i SpotComClient_iPhone.
+
+ 
+2009-08-14
+Done: Möte Jonas + Johan.
+Done: Utökat projektplan.
+
+
+2009-08-18
+Done: Lagt till trackbar för radius.
+Done: Lagt till stöd för radius i servern.
+Done: Testkört => ok.
+
+
+2009-08-19
+Done: Lagt till karta i Windows-klienten.
+
+
+2009-08-30
+Done: lägg till stöd för radius i iPhone-klienten
+Done: Fixat lite av ovanstående i Server, WinMo-klient och Win-klient.
+
+
+2009-09-01
+Done: add html file to setup (for Windows client with map view).
+Done: lägg till GOT_LOCATION i INFO-paket. GOT_LOCATION talar om om klienten vet sin position eller inte
+Done: lägg till CAN_SEND i STAT-paket. CAN_SEND talar om om TALK-knappen ska fungera (dvs, om klienten kan sända ljudklipp)
+Done: lägg till FORCE_CHANNEL-fält i STAT-paket. Om FORCE_CHANNEL är satt till något så kan användaren (klienten) inte ändra kanalnamn. Kanalnamnet sätts till FORCE_CHANNEL-värdet.
+Done: lägg till CHANGE_SERVER-fält i STAT-paketet. Detta fält talar om att klienten ska koppla upp sig mot en annan server.
+Done: lägg till UPLOAD_URL i STAT-paket. Detta fält talar om var web service finns (för uppladdning av ljudklipp).
+
+
+2009-09-04
+Done: lägg till Java-klienten i Subversion!
+
+
+2009-09-07
+Done: Lagt till INFO:-skickande och GPS-avläsning (=position) i iPhone-klienten.
+Done: Lagt till Java-klienten i Subversion (SpotComClient_JavaME).
+
+
+2009-09-10
+Done: Lagt in ny ikon skapad av Jonas (i SpotComClientWin).
+Done: Utökat STAT till "STAT: totalClients,clientsWithinMyRadius,channelFilter,preferredRadius"
+Done: Utökat INFO till "INFO: latitude,longitude,radiusInMeters,MP3|WAV,channelFilter,hasPosition"
+Done: Fixat WinMo-klient och Win-klient enl. ovan. Installerat senaste SpotComServer på servern.
+Done: SpotCom verkar hänga sig ibland (WinMo) => felsök
+
+
+2009-09-17
+Done: Köpt skreeky.com. Pekat om den till izaxon.net.
+Done: Ändrat namn mm från SpotCom till Skreeky i SpotComClientMobile, SpotComClientWin och SpotCom Server.
+
+
+
+2009-09-19
+Done: Fixat info@skreeky.com som forwardar till info@accelerando.se (lösenord Acce1er@nd0 på godaddy.com).
+
+
+2009-09-20
+Done: Uppdaterat SpotCom på iPhone (ändrat namn till Skreeky, fixat UI, förberedd för AppStore, fixat nytt STAT:-protokoll).
+Done: Uppdaterat Windows- och WinMo-klienter samt server (AD: + ny parameter i STAT:).
+Done: Publicerat alla.
+Done: Fixat AD: så att det fungerar på server och i Win-klient.
+Done: Lagt till  HELO-stöd i servern. 
+Done:  -  till server: "HELO: clientType,clientVersion"
+Done:  -  från server: "HELO: serverAddr,serverPort,serviceUrl
+Done: Lägg till HELO-stöd i klient.
+
+
+2009-09-21
+Done: Wait: UI feedback & kommentarer:
+Done: storlek på ad-fönster i HELO-meddelande till server
+Done: text & feedback (webb och produkter)
+ 1. AppStore: Application Name, Application Description (max 4000 tecken), Keywords
+Done: See 090923_Skreeky description.doc on repos for description 
+ 2. Mobile Marketplace: 
+	Produktnamn: "Skreeky"
+	Marknad: en-US
+	Operativsystem: Windows Mobile 6.x
+	Plattform: PocketPC
+	Produktbeskrivning:
+	 Lång beskrivning:
+Done: See 090923_Skreeky description.doc on repos for description 
+	    
+Done: Kort beskrivning:
+	  "Your mobile audio chat with "close" friends!"
+Done: Funktioner:
+	 Multi user audio chat
+	 Listen and talk only to "friends" close by
+Done: lägg till parametern UserId till HELO: 
+ - från server: "HELO: serverAddr,serverPort,serviceUrl,userId"
+Done: lägg till stöd för MSG:
+Lagt till MSG-stöd (mottagning via socket) i Servern.
+Done: uppgradera iPhone-klient med HELO, AD och MSG.
+Done: installera senaste WinMo-klient, Win-klient och server.
+Done: ta skärmdumpar på UI i alla applikationer
+Done: testkör iPhone-app (kolla att HELO, AD och MSG + uppladdning audio fortfarande fungerar).
+
+
+2009-09-22
+Done: Ändrat UI i Win- och WinMo-versioner enl. feedback från Jonas.
+Done: Fixat bugg i WinMo (Talk innan man fått HELO-svar).
+Done: Publicerat nya Win- och WinMo-versioner.
+
+
+2009-09-23
+Testkört SpotCom WinMo...verkar tappa anslutning så fort man skickat ljud till servern.
+Done: felsök WinMo
+Done: undersök hur man gör transparent bild i iPhone => PNG-fil fixad mha Gimp
+Done: Fixat Uri till VirtualEarth.html i Win-klient.
+Done: Fixat bugg (reconnect) i respons på HELO (Win + WinMo).
+
+
+2009-09-24
+Done: See list 2009-09-21...
+Done: Fixat loggan till Skreeky på siten.
+Done: kolla HELO-problem i iPhone (re-connect).
+Done: 1. Skicka INFO då man släpper slider (även om man flyttar på sig eller ändrar kanal). => fixat i Win + WinMo
+Done: 2. Ta bort versionsnr. från title-bar.
+Done: Lagt in Skreeky i AppStore (binär saknas). Release-datum satt till 5:e oktober.
+Done: Publicerat om WinMo och Win.
+Done: Lagt in data på Mobile Marketplace för Skreeky.
+
+
+2009-09-25
+Done: Testat och fixat iPhone app. Lagt till AD-support mha UIWebView.
+
+
+2009-09-27
+Done: Fixat klientlista i Skreeky Server.
+Done: Publicerat Skreeky Server.
+Done: Testkört mellan Jonas och Johan.
+
+
+2009-09-28
+Done: Testat med knappar (radio) och combobox för kanal(-filter).
+
+
+2009-09-29
+Done: Fixat statisk kanallista (ALL, CH1, CH2, CH3, CH4, CH5). Kanalfilter i STAT används inte tillsvidare.
+
+
+2009-09-30
+
+2009-10-01
+Done: Storleken på bilden till vår logga fixad Skreeky.Ligger i Repos\Projekt\SpotCom\Docs\LogosEtc\Skreeky_logo_234x60.PNG
+Done: 234x60 ad i all alla
+Done: Fixa 16x16 logga. Repos\Projekt\SpotCom\Docs\LogosEtc\090910_Full_Icon_16x16.bmp samt i .ico-filen i WinMo.
+Done: Privacy och kostnad - titta på siter. http://swenav.com/Terms/Terms.aspx , http://swenav.com/Privacy/Privacy.aspx
+Done: Använd http://swenav.com/ScreenShots/Screenshots.aspx som mall för våra screenshots.
+Done: Uppdatera får kontaktsida till: http://www.spotify.com/en/about/contact/
+Done: Titta på Q&A http://www.spotify.com/en/help/faq/
+Done: Ändra Support till help
+Done: Kopiera produktbeskrivning (AppStore + Mobile marketplace) till Products-sidan på webben
+Done: Byt från Products till Product (meny + titel)
+Done: Search-replace SpotCom till Skreeky på hemsidorna
+Done: skärmdump förstasidan (använd den jag mailat för iPhone)
+Done: Skriv en ordentlig "terms and conditions"
+
+
+2009-10-02
+Done: Fixa loggan på mobilsidan
+Done: 3. Fixa liten ikon (gör rundare).
+Done: 4. Prova med DropDownList för kanaler. Vilka?
+Done: fixa bättre skärmdump på Mobile Marketplace.
+Done: fixa bättre UI i WinMo-versionen. Gör snyggare knapp (i både enabled och disabled-kopior).
+Done: lägg upp FAQ och produkttext på webbsite.
+Done: Prova att göra en knapp till WinMo med samma font som skreeky
+Done: Fixa 16x16 ikon (rund...)
+Done:Fasta kanaler? (drop down-lista)
+Done: Fixa att texten på Product-sidan ligger till höger om bilden...
+Done: Öka radien från 200 000 m till 2 000 000 m?
+
+2009-10-03
+Done: Lagt till SkreekyButton till Win-projekt.
+Done: Lagt till skärmdumpar på snyggare knapp i WinMo.
+Done: Justerat och gjort UI snyggare i WinMo.
+Done: Skapat nu skärmdump.
+Done: Använd skärmdump \Accelerando\Projekt\SpotCom\Docs\LogosEtc\Skreeky_315_420_png.png på webb och i Mobile Marketplace.
+Done: Ny win-version publicerad på http://skreeky.com/download/SkreekyWin/publish.htm (avinstallera gamla före install!).
+Done: WinMo-version 1.0.3.14 publicerad på http://skreeky.com/download/SkreekySetup.cab.
+Done: Fixat lite i iPhone-versionen och testkört alla klienter tillsammans.
+Done: registrera iPhone-klient på AppStore.
+Done: registrera Skreeky 1.0.3.14 på Mobile Marketplace.
+
+2009-10-07
+Done: Fixa lite färger på Help 
+Done: Gör bättre grafik som visar hur detta fungerar lokalt, regionalt och globalt.
+Done: Gör lite fler lättar att förstå aktion listor för sidan ex: 1. Install. 2. ???
+IDE: Skall vi inte försöka lansera den som en tjänst för sportare att använda (ex klättrare - dvs ha igång din mobil och 
+	broadcasta hur din klättring går just nu för alla däromkring och alla som vill "klicka sin in på" en viss position 
+	(tex. klättringshotspots). Detta skulle kräva något som göra att man inte behöver trycka på knappen för att sända ...
+Done: Lägg in info i databasen: för uppladdade klipp: tidpunkt, id, filnamn, latitud, longitud, user-id(?), ip på user 
+Done: Lägg in bilderna som vidar lokal,regional och global Skreekers - och skriv text om detta.
+
+
+2009-10-10
+Done: Bugfix SpotComClientMobile.
+Done: Lagt till loggning i databas i SpotComWS.
+
+
+2009-10-12
+Done: Förbättrat Skreeky Server med bättre sätt att "droppa" klienter (använder timeout).
+Done: Uppgraderat peer-kalkyl med filter (Skreeky Server).
+
+2009-10-14
+Uppgraderat servern (för att undvika krasch i UpdateClientsList()).
+Använd detta http://developer.apple.com/mac/library/samplecode/ConvertFile/index.html#//apple_ref/doc/uid/DTS40008649 för att fixa MP3 i iPhone?
+
+2009-10-16
+Ny sammanställning och prioritering av uppgifter
+
+Klient/server
+1. Klient/server: MP3 hantering istället för WAV
+2. Klient/server: Lägg till textchat (eller text "push" om vi vill ha ut något)
+3. Klient/server: Include encryptioin of protocol
+4. Klient/server: how do we handle too many simultanously audio clips? Modifiera hur mångaanvändare - "load" balance 
+5. Klient/server: How to uniquely name users - own name in client?
+6. Klient/server: design simple way to setup private channels (=conversations)
+Klient/server: add blocking of duplicate audio files (spammers). A a function of "load", limit maximum num of clips per user.
+Klient/server: How to handle several servers (load balancing)
+Klient/server: adjust playback volume according to distance
+Klient/server: a client to a server can be a server itself
+New: Klient/server: Possibiliy for people to "tag" spots they visit with an audio message (10s?). When another person pass - they will hear the message(es) in this area.
+Klient/server: "open for ads" TRUE eller FALSE (talar om att klienten kan ta emot ads)
+New: Klient/server: Add previous position 
+New: Klient: calculate maximum thoughtput to avoid backlog in client traffic. That is, make sure not to send more data than can be uploaded in "real-time"
+
+1. Server: Möjlighet att styra vilka kanaler som finns tillgängliga för en viss användare (vid en viss position) från servern.
+2. Server: Definiera formatet som folk skall ge oss text/ljud/banners och schemaläggning samt få till uträkning av kostnad. Lägg in detta i DB struktur
+3. Server: Schemaläggning av sändning av instruktioner från oss - både banner och ljud. "Go to CH5 to listen to instructions..." Möjligen en instruktionskanal.
+4. Server: Möjliggör plugins/apps på servern som utför vissa services.
+5. Server: Imlementera kostnadshantering av banner-adds
+6. Server: Imlementera kostnadshantering av event-köpare
+8. Server: design how we are going to handle a large amount of users
+9. Server: Imlementera kostnadshantering av ljud reklam 
+Server: Hur och var räknar vi och bevisar användning/lyssning för ett visst reklamklipp?
+Server: Lägg  till stöd för Twitter (när textchat finns). Dvs publicera allt som skrivs i chat på skreeky på Twitter.
+Server: Skapa podcast av filer
+Server: research virtual hosting
+New: Kontostruktur för 
+New: Server: All skall vara om Kanal0
+New: Server måste logga hur många uppspelningar som gjorts per ljudfil per användare. Hur många unika användare har klippet nått?  
+New: Visualisera logfil i användargränssnitet.
+Server: Att historik vilja lyssna på en viss plats efter att det hänt. Hur länge?
+Server: Få till alternative positionering:  http://en.wikipedia.org/wiki/Mobile_phone_tracking, http://www.cellreception.com/towers/, http://www.opencellid.org/, http://msdn.microsoft.com/en-us/library/aa920475.aspx , http://www.teksoftco.com/index.php?section=develtools, http://www.devx.com/wireless/Article/39709/1954, http://dalelane.co.uk/blog/post-images/080312-rilcode.cs.txt
+Server: lägg till uppspelning av ljud i SpotCom Server?
+
+1. Johan fixar platform för funktionalitet i Win-version
+1. Klient: Hur skall användare godkänna villkoren? Räcker det att ha en checkbox vid nedladdning? Måste i så fall in.
+Done: Klient-Test: Kolla upp att det går att prata i mobil när applikationen går
+3. Klient: Lägg in alternativ positioneringfunktion i mobilerna genom att skicka upp mast id mm till servern.
+5. Klient: lägg till ljudinspelning i Java-klienten
+6. Klient. Visa avstånd till den som just pratar i GUIt. Visa också riktningen?
+7. Klient/PC: Stoppa popups
+8. Klient/PC: pausa knappen efter skickad ljudfil (så att man inte kan skicka direkt igen...)
+9. Klient: spara (senaste) inställningar i iPhone => hur? (inställningar = radie, filter och server/service/port)
+10. Klient/PC: lägg till kommunikationsindikatorer (pilar för see att man skickar upp ljudfil, resp. tar emot?)
+11. Klient:  Lägg till möjlighet att slå av att andra skall kunna se min position
+Klient: add mixing of audio files
+Klient: koppla HW-knapp till TALK-knappen
+Klient: Lägg till funktionalitet att "skaka telefonen för att göra ett inlägg".
+Klient: spela upp den ljudfil (lokalt) man just skickat. Då fungerar det som man hör sitt eget anrop.
+Klient: kort ljudsignal som visar att TALK-knappen tryckts ned
+
+1. PC: Ljudet är dåligt
+1. PC: Ljud kapas vid jämna sekunder. Detta gör att vi tappar slutet på inspelningen. Fixa. Finns fix i NAudio eller ska vi byta till eget Audio-bibliotek?
+2. PC: Modifiera PC applikationen för "släpp". Kan vara lättare att få folk att testa denna? Se till att göra en "slimmad" version.
+3. PC: Logaritmisk (eller motsvarande) radieinställning i PC-client, samt includera inf. 
+4. PC: Gör en PC platformen till huvudutvecklingsplatform
+PC: Vore inte fel att se cirkel med radien som man valt i kartan
+PC: Lägg till en "radarbild" med övriga personers positioner" 
+PC: Visa alla användare i en lista med den som pratar just nu highlighted
+
+1. Länka från izaxon.com, accelerando.se osv. till www.skreeky.com
+1. Web: Fixa "terms and agreement OK" på mobilsidan
+2. Web: Se till att Mobile sidan pekar på rätt downloads
+3. Web: Fixa download-links till Appstore etc (i huvudsiten)
+4. Web: Skifta mobile sidan åt vänster
+Web: HowTo install - lägg till en länk för hur man gör detta
+Web: Lägg till en "Sound shots" (motsvarande "Screen shots") på hemsidan med konversationer - visar hur det fungerar.
+Web: Gör en Use-Case sida på siten. Dvs, visa upp när denna kan användas - gärna tillsammans med "Sound shots"
+Web: generera kml-fil (Google Earth) i Skreeky Server => så att man kan plotta alla anslutna klienter i Google Earth
+
+Doc: document and improve specification of server-client protocol
+Doc: document design of client application with flow charts
+
+App: create standalone Ad version of the Windows client
+App: En applikation som på en viss kanal publicerar spårvagnsavgångstider "nära" din position.
+
+Contacts: Undersöka intresset från de som har skyltar i Gbg att inkludera detta i Screeky.
+Contacts: Kontakta Göteborg & Co
+Contacts: Kontata västtrafik
+
+1. Model: Kostnadsmodel för banners
+2. Model: Kosnadsmodell för externa "event"
+3. Model: create bandwidth and storage calculation
+
+
+?? : add statistics message from server (to clients), e.g. STAT number of users (total), number of users within my radius
+Done : add statistics message from server (to clients), e.g. STAT number of users (total), number of users within my radius
+Done: implement adaptive channel definition and/or client wishes (average number of peers, etc.)
+Done HELO-data ska in i ClientInfo
+Done. Fler kolumner i Client-data på servern (listan)
+Done. Skicka QUIT innan man kopplar ner (klienterna)
+Done skicka med önskat filformat från klient till server
+Done lägg till kanalnamn i INFO/STAT
+Done: lista klienter i fönster i SpotCom Server
+Done: Fixa try-catch vid long/lat
+Done: lägg till klientens IP-adress i HELO från klient till server
+
+
+TODO: Long/lat från Sailors app
+TODO: Gör en lite version av windowsklienten
+TODO: JavaME listner
+
+
+2009-11-27
+TODO: sänk priset till 1-2 dollar eller gratis?
+TODO: marknadsför aktivt på nätet (via reportrar, goteborg.com etc.)?
+
+
+2009-12-04
+Done: Login för mocha:skreeky  password: a7ccSkr9
+Fixat så att ALL inte blir * i server => gör så att CHx inte läcker över i ALL utan så de blir "privata"
+
+
+2009-12-05
+Lagt till support för MP3-komprimering på servern. 
+Done: testa MP3-komprimering
+Done: Logga in på Elance.User:accelerando1 password: @ccele5Skreeky
+Done: Posted 3 jobbs on Elance
+Done: Modified the scroll bar value transformations
+Done: installera ny server
+Done: skicka uppgradering till AppStore
+Förslag på nya kanaler: WORLD, ASIA, EU, USA, AMERICA, MIDDLE_EAST, KOREA
+
+
+2009-12-06
+Fixat uppspelning av mp3-filer i WinMo och Win-klient!
+Done: fixa mp3-uppspelning i iPhone-version.
+Done: fixa så att knappen släpps vid timeout i iPhone-version.
+Installerat allt på nya servern IP = 174.120.209.71.
+ Server Name: vz101i114.my-hosting-panel.com 
+ Server IP: 174.120.209.71 
+ Administrator password: a7ccSkr9$
+ https://174.120.209.71:4643
+Done: kontrollera att https://174.120.209.71:4643 fungera => om inte kontakta supporten http://www.mochasupport.com/kayako/modifications/dwk_directlogin.php?email=info@skreeky.com&ticketid=496513&sessionid=0ab1a19518935809189c2677f8c967e4
+Done: backup på system
+Pekat om skreeky.com (gamla servern) till nya
+
+
+2009-12-08
+Fixat 320x320-version.
+Done: lägg upp på Marketplace nu!
+
+
+2009-12-09
+Fixat bugg i SpotCom Server: reverse DNS lookup gjordes i ClientInfo-konstruktorn.
+Fixat så att ClientInfoCollection är trådsäker.
+
+
+2009-12-25
+Uppgraderat servern för att klara nya INFO och HELO.
+Uppgraderat WinMo-klienten med nya INFO, HELO och Language filter-checkbox.
+TODO: fixa ikoner för GPS och connected (WinMo).
+
+
+2009-12-26
+Översatt Skreeky till svenska.
+Fixat Language filter i iPhone-version.
+Done: fixa nya INFO och HELO i iPhone-version.
+Done: flytta 1/0-switch så att den hamnar till höger om "Location filter:" (iPhone).
+Wait: lägg server och port i general settings (iPhone).
+Done: lagra lat + long i WinMo-version.
+
+
+2009-12-28
+TODO: testa och börja använda SpotComClient-klass i WinMo.
+Wait: förslag på namn för lyssnarapplikation: Skreeky Radio
+Lagt till skreeky.ini till WinMo (används för att spara lat + long).
+Förberett WinMo för användning av enkla statusikoner (GPS, connected)
+Done: kolla ulaw och alaw-komprimering av ljud (fungerar i WinMo?) + testa 8kHz i WinMo. => inte lätt med nuvarande wave-impl.
+Ändrat till 8 kHz 1 kanal i WinMo.
+TODO: starta web-service-anrop för uppladdning av ljuddata direkt då man trycker på TALK, skicka XML POST istället med Write(byte[]) => streaming upload
+Done: kolla in http://stackoverflow.com/questions/1688284/iphone-compressed-audio-formats-that-will-play-on-windows-media-player för iPhone-klient
+Done: kolla in http://flake-enc.sourceforge.net/download.html
+Publicerat SpotComServer. Version1.1.3.83.
+Debuggat WinMo-klient mot nya servern.
+Ändrat från "ALL_sv" till "ALL-sv" (pga att ljudfilnamn använder _ som bryttecken).
+Skapat SkreekyListener.
+Lagt in nya range-kalkylen i WinMo-klienten (som en array med 100 värden).
+Debuggat iPhone-klienten.
+Testat med ALAW-komprimering i iPhone. Ljudfilen låter inte bra...
+Done: uppgradera live-servern med senaste SpotComServer.
+Done: fixa repeat-funktion för meddelanden och ljudfiler i Win-klienten (då kan vi skicka Gott Nytt År-meddelanden med jämna intervall).
+Jobbat med SkreekyWinSlim
+
+2009-12-29
+Lagt in nya connected och gps-ikoner (WinMo).
+Byggt setup av WinMo-klienten (Version: 1.3.5.24).
+
+
+2009-12-30
+Lagt in repeat-funktion för att skicka ljudfil i Win-klient.
+Lokaliserat SpotComClientMobile till tyska.
+TODO: skapa kommando för settings, t ex "SET: range=500,max_peers=20"
+Gjort gröna färgen i ikoner (connect + gps) lite mörkare.
+Satt grå bakgrund på connected- och gps-ikoner (WinMo).
+Done: uppdatera iPhone-klienten med nya ikonen (+flytta dem till nedre delen av skärmen).
+Done: lägg in fält för kanalnamn i iPhone-klienten (registreras mha In-App-Purchase: http://blog.mugunthkumar.com/coding/iphone-tutorial-%E2%80%93-in-app-purchases/).
+Lagt till loggning av antal anslutningar (connections.txt) och klienter (1 gång per minut, "20091230_192500.txt"). 
+Publicerat SpotComServer (1.1.3.84).
+
+
+2009-12-31
+Byggt 1.3.5.24 av WinMo-klienten. Uppladdad på Mobile Marketplace.
+Läst på om pressreleaser mm
+
+
+2010-01-01
+Fixat och lagt upp ny iPhone-version (med in app purchase).
+Sammanställt kontakter för pressmeddelande i Sverige
+
+
+2010-01-02
+Byggt 1.3.5.25 av WinMo-klienten. .NET Compact inkluderat. Upplagd för nerladdning på skreeky.com. Upplagd på upload.com.
+Försökt att få till Eclipse för JavaME - misslyckades efter mycket slit...
+Testat SkiersApp Java i Nokia E71
+
+
+2010-01-05
+Byggt 1.0.1 av SpotComWSSetup. Lagt på servern (SpotComWSSetup_20100105.zip). 
+TODO: installera ny SpotComWSSetup på servern (då vi tagit backup på files-katalogen).
+
+
+2010-01-07
+Byggt 1.3.6.26 av WinMo-klienten (nu med fritextfält).
+TODO: publicera 1.3.6.26 eller 1.3.6.27 (utan .NET Compact)?
+TODO: installera ny SpotComWSSetup på servern (då vi tagit backup på files-katalogen). Be Niklas med hjälp (rättigheter files-katalogen). Gör backup på files.
+
+
+2010-01-11
+Done: lägg till en sekundär port i servern (t ex 443 så att det fungerar bakom brandväggar och NAT). => testa
+TODO: öppna port 443 på servern (stäng av https i IIS om det behövs)
+TODO: uppgradera klienter till att använda port 443 istället för 81
+Kollat veckologg på iTunes. Det blev ca 10.000 uppgaderingar + nyinstallationer av Skreeky sista veckan (stämmer?)
+Ändrat till port 443 i WinMo-klienten.
+Done: kontrollera att ändringar i WinMo-klienten mergas rätt.
+Done: lägg in filter på kanalnamn (fritext) i WinMo.
+TODO: kolla om det är bugg i iPhone-klienten (det verkar som ändringar i fritextkanal inte slår igenom ibland).
+
+
+2010-01-12
+Skreeky 1.3 (WinMo) är nu publicerad.
+TODO: skicka Skreeky 1.3 till tyska och svenska marknader.
+Ändrat version till "WinMo,6" (pga ändring defaultport till 443 och fritextkanal).
+<<<<<<< .mine
+
+2010-01-13
+TODO: Ibland startar Skreeky-servern men den lyckas inte svara (koppla upp?) på port 81. Varför?
+=======
+
+2010-01-20
+Fixat 1.4.6.27 (WinMo). Byggt setup.
+>>>>>>> .theirs
+
+2010-01-21
+Uppgraderat iPhone-app till port 443.
+Testat WinMo och iPhone med uppgraderad server (testservern på skreeky.net) => ok.
+Login facebook: 
+Done: publicera iPhone- och WinMo-versioner + uppgradera server på skreeky.com.
+http://stephengware.com/projects/javasocketbridge/
+
+
+2011-03-26
+Lagt till Photos-tabell i databasen.
+Lägger nu till entry i Photos-tabell då nytt foto laddas upp.
+TODO: använd separat katalog för foton?
+
+
+2012-05-10
+Startat ny mikro-instans på AWS (EC2):
+	Computer:	ec2-23-22-103-224.compute-1.amazonaws.com
+	User:		Administrator
+	Password:	7SmbgA;K@bj
+Tagit backup på databasstruktur: Skreeky_db_backup_20120510.sql
+Tagit backup på certifikat ny server: skreekymicro.pem
+Done: sätt upp fast ip på nya server, peka om skreeky.com och ändra i settings till skreeky.com
+
+
+2012-05-11
+Done: stäng av "gamla" Skreeky-servern
+Tagit backup på "gamla" Skreeky-image.
+TODO: sätt upp Skreeky-image som en publik AMI?

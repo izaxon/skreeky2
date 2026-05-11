@@ -1,0 +1,3728 @@
+// !$*UTF8*$!
+{
+	1D3623240D0F684500981E51 /* SpotComAppDelegate.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {731, 434}}";
+			sepNavSelRange = "{138, 0}";
+			sepNavVisRange = "{0, 644}";
+			sepNavWindowFrame = "{{179, 14}, {677, 554}}";
+		};
+	};
+	1D3623250D0F684500981E51 /* SpotComAppDelegate.m */ = {
+		isa = PBXFileReference;
+		fileEncoding = 4;
+		lastKnownFileType = sourcecode.c.objc;
+		name = SpotComAppDelegate.m;
+		path = /Developer/Examples/iPhone/SpotCom/Classes/SpotComAppDelegate.m;
+		sourceTree = "<absolute>";
+	};
+	1D6058900D05DD3D006BFB54 /* Skreeky */ = {
+		activeExec = 0;
+		executables = (
+			5A8AD41E102C7C0A00C05C7F /* Skreeky */,
+		);
+	};
+	28D7ACF60DDB3853001CB0EB /* SpotComViewController.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {731, 1344}}";
+			sepNavSelRange = "{2160, 0}";
+			sepNavVisRange = "{1262, 1212}";
+			sepNavWindowFrame = "{{15, 187}, {677, 554}}";
+		};
+	};
+	28D7ACF70DDB3853001CB0EB /* SpotComViewController.mm */ = {
+		isa = PBXFileReference;
+		fileEncoding = 4;
+		lastKnownFileType = sourcecode.c.objc;
+		name = SpotComViewController.mm;
+		path = /Developer/Examples/iPhone/SpotCom/Classes/SpotComViewController.m;
+		sourceTree = "<absolute>";
+	};
+	29B97313FDCFA39411CA2CEA /* Project object */ = {
+		activeBuildConfigurationName = Debug;
+		activeExecutable = 5A8AD41E102C7C0A00C05C7F /* Skreeky */;
+		activeSDKPreference = iphoneos3.0;
+		activeTarget = 1D6058900D05DD3D006BFB54 /* Skreeky */;
+		addToTargets = (
+			1D6058900D05DD3D006BFB54 /* Skreeky */,
+		);
+		breakpoints = (
+			5A8AD466102C7DD800C05C7F /* SpotComViewController.mm:77 */,
+			5A8AD468102C7DD900C05C7F /* SpotComViewController.mm:81 */,
+			5AD2E34B102D89C000117F11 /* SpotComAppDelegate.m:23 */,
+			5AD2E372102D8BCC00117F11 /* SpotComViewController.mm:163 */,
+			5AD2E374102D8BCF00117F11 /* SpotComViewController.mm:154 */,
+			5A5A8128102D96E30006ECA8 /* SpotComViewController.mm:166 */,
+			5A5A8131102D982D0006ECA8 /* SpotComViewController.mm:155 */,
+			5A5A8141102DA3AE0006ECA8 /* SpotComViewController.mm:126 */,
+			5A5A8146102DA3C50006ECA8 /* SpotComViewController.mm:144 */,
+			5A5A815A102DA6A50006ECA8 /* SpotComViewController.mm:214 */,
+			5A5A8166102DA7730006ECA8 /* SpotComViewController.mm:206 */,
+			5A5A817A102DA9B00006ECA8 /* SpotComViewController.mm:208 */,
+			5AF23F5B102DB08700C7AC23 /* SpotComViewController.mm:223 */,
+			5AF23F6D102DB1C700C7AC23 /* SpotComViewController.mm:245 */,
+			5AF23FB3102DBFA000C7AC23 /* SpotComViewController.mm:270 */,
+			5AF23FCA102DC13300C7AC23 /* SpotComViewController.mm:274 */,
+			5AF23FD5102DC1D500C7AC23 /* SpotComViewController.mm:297 */,
+			5AF23FE2102DC29100C7AC23 /* SpotComViewController.mm:283 */,
+			5AF2400E102DC60600C7AC23 /* SpotComViewController.mm:300 */,
+			5A507ED1102F56FE00423B56 /* SpotComViewController.mm:109 */,
+			5A507ED3102F570300423B56 /* SpotComViewController.mm:121 */,
+			5A507EDD102F571C00423B56 /* SpotComViewController.mm:189 */,
+			5A507EE2102F574700423B56 /* SpotComViewController.mm:107 */,
+			5A507EE4102F574800423B56 /* SpotComViewController.mm:116 */,
+			5A507EFA102F586500423B56 /* SpotComViewController.mm:113 */,
+			5A507EFF102F587D00423B56 /* AudioRecorder.mm:161 */,
+			5A507F93102F5CF700423B56 /* SpotComViewController.mm:149 */,
+			5A507FA9102F5D4300423B56 /* SpotComViewController.mm:149 */,
+			5A507FAB102F5D4500423B56 /* SpotComViewController.mm:149 */,
+			5A5C500310308CB500431E04 /* SpotComViewController.mm:494 */,
+			5A5C500510308CB800431E04 /* SpotComViewController.mm:489 */,
+			5A5C500710308CBB00431E04 /* SpotComViewController.mm:499 */,
+			5A5C500910308CBE00431E04 /* SpotComViewController.mm:541 */,
+			5A5C503310308E8300431E04 /* SpotComViewController.mm:563 */,
+			5A5C504110308F8800431E04 /* SpotComViewController.mm:542 */,
+			5A5C506A1030928700431E04 /* SpotComViewController.mm:149 */,
+			5A5C50851030939C00431E04 /* SpotComViewController.mm:109 */,
+			5A5C5091103093DE00431E04 /* SpotComViewController.mm:149 */,
+			5A5C50B81030959500431E04 /* AudioRecorder.mm:191 */,
+			5A5C50FB1030975D00431E04 /* SpotComViewController.mm:149 */,
+			5A04B9581031FA300026CA79 /* SpotComViewController.mm:149 */,
+			5A04B9721031FB900026CA79 /* SpotComViewController.mm:149 */,
+			5A04B9AC1031FD4D0026CA79 /* Base64.m:22 */,
+			5A04B9D21031FF110026CA79 /* AudioRecorder.mm:122 */,
+			5A04B9DC1031FF870026CA79 /* AudioRecorder.mm:143 */,
+			5A04BA3B10320A260026CA79 /* SpotComViewController.mm:401 */,
+			5A04BA4310320A3F0026CA79 /* SpotComViewController.mm:294 */,
+			5A04BA4710320A6D0026CA79 /* SpotComViewController.mm:255 */,
+			5A7C7D1F104DADE90009CDB1 /* SpotComViewController.mm:149 */,
+			5A7C7D21104DADEA0009CDB1 /* SpotComViewController.mm:149 */,
+			5AEBEA2F10558FD900EF130F /* SpotComAppDelegate.mm:46 */,
+			5AEBEA581055907500EF130F /* SpotComViewController.mm:299 */,
+			5A341D921056C8DD009668F7 /* SpotComViewController.mm:245 */,
+			5A341D941056C8F2009668F7 /* SpotComViewController.mm:251 */,
+			5A341D971056C9C8009668F7 /* SpotComViewController.mm:654 */,
+			5A341D991056C9C9009668F7 /* SpotComViewController.mm:655 */,
+			5A83A2B11056D76900520767 /* SpotComViewController.mm:123 */,
+			5A83A2B51056D78600520767 /* SpotComViewController.mm:396 */,
+			5AFB1ADF10597F060042C9C3 /* SpotComViewController.mm:305 */,
+			5AFB1AF1105980760042C9C3 /* SpotComViewController.mm:359 */,
+			5AFB1AFA105980F60042C9C3 /* SpotComViewController.mm:633 */,
+			5A2A7FDF1066414D00C19F87 /* SpotComViewController.mm:660 */,
+			5A2A800C1066455000C19F87 /* SpotComViewController.mm:359 */,
+			5A2A806710664AAD00C19F87 /* SpotComViewController.mm:677 */,
+			5A2AA9591067FFEF00F1FC1A /* SpotComViewController.mm:149 */,
+			5A2AA95C106801ED00F1FC1A /* SpotComViewController.mm:453 */,
+			5A2AA97F1068042200F1FC1A /* SpotComViewController.mm:362 */,
+			5A2AA984106804A900F1FC1A /* SpotComViewController.mm:472 */,
+			5A9923E3106D45B9006BD8B9 /* SpotComViewController.mm:682 */,
+			5A992424106D4F0E006BD8B9 /* SpotComViewController.mm:195 */,
+			5A99242A106D4F69006BD8B9 /* SpotComViewController.mm:433 */,
+			5A99242D106D4F84006BD8B9 /* SpotComViewController.mm:429 */,
+			5A6C04ED106D58DC00ED0C0E /* SpotComViewController.mm:149 */,
+			5A6C04FF106D598C00ED0C0E /* SpotComViewController.mm:149 */,
+			5A2B387C10728B7D00769D27 /* SpotComViewController.mm:616 */,
+			5A2B388110728BE600769D27 /* SpotComViewController.mm:626 */,
+			5A2B388610728C2800769D27 /* SpotComViewController.mm:247 */,
+			5A2B388C10728C8400769D27 /* SpotComViewController.mm:209 */,
+			5A2B388E10728C8700769D27 /* SpotComViewController.mm:197 */,
+			5ADAF5B6109B29CE0026D5F7 /* SpotComViewController.mm:515 */,
+			5ADAF5DB109B2C580026D5F7 /* SpotComViewController.mm:577 */,
+			5ADAF5DD109B2C730026D5F7 /* SpotComViewController.mm:407 */,
+			5ADAF5E2109B2D210026D5F7 /* SpotComViewController.mm:546 */,
+			5A8DB8F1109E121A00A454C0 /* SpotComViewController.mm:530 */,
+			5A8DB8F5109E145B00A454C0 /* SpotComViewController.mm:402 */,
+			5AE7DE2D10AD6D7E004D3E72 /* AudioRecorder.mm:148 */,
+			5A9FC6ED10B14360006661EC /* SpotComViewController.mm:768 */,
+			5A9FC70210B143CE006661EC /* SpotComViewController.mm:769 */,
+			5A9FC72810B145C0006661EC /* SpotComViewController.mm:734 */,
+			5A9FC72A10B145C1006661EC /* SpotComViewController.mm:740 */,
+			5A9FC72F10B145D8006661EC /* SpotComViewController.mm:735 */,
+			5AB411AF10C96997003BCAB0 /* SpotComViewController.mm:179 */,
+			5AB411BC10C96AC7003BCAB0 /* SpotComViewController.mm:352 */,
+			5AB411C110C96BB6003BCAB0 /* SpotComViewController.mm:178 */,
+			5A76406910CBCF360064A77F /* SpotComViewController.mm:614 */,
+			5AEBE49A10CBD663008B82F1 /* SpotComViewController.mm:119 */,
+			5AEBE49C10CBD685008B82F1 /* SpotComViewController.mm:609 */,
+			5A706E2410D3A2F800CD9D24 /* AudioUrlPlayer.m:60 */,
+			5A706E2710D3A30E00CD9D24 /* AudioPlayer.m:69 */,
+			5A7A699310D4B9BB00284B1A /* SpotComViewController.mm:468 */,
+			5A7A699510D4B9BC00284B1A /* SpotComViewController.mm:467 */,
+			5A7A699710D4B9C900284B1A /* SpotComViewController.mm:480 */,
+			5A7A699910D4BA3B00284B1A /* SpotComViewController.mm:629 */,
+			5A7A69CD10D4C19800284B1A /* SpotComViewController.mm:289 */,
+			5A7A69CF10D4C19B00284B1A /* SpotComViewController.mm:285 */,
+			5A7A69E710D4C6EF00284B1A /* SpotComViewController.mm:557 */,
+			5A7A6A1010D4CA1800284B1A /* AudioPlayer.m:17 */,
+			5A7A6A1210D4CA1900284B1A /* AudioPlayer.m:32 */,
+			5A7A6A1610D4CAC700284B1A /* AudioPlayer.m:55 */,
+			5A7A6A1810D4CAEA00284B1A /* AudioPlayer.m:92 */,
+			5A7A6A2510D4CC0600284B1A /* AudioPlayer.m:40 */,
+			5A7A6A2710D4CC0700284B1A /* AudioPlayer.m:26 */,
+			5A7A6A2910D4CC4100284B1A /* AudioPlayer.m:76 */,
+			5A7A6A2B10D4CC7500284B1A /* AudioPlayer.m:78 */,
+			5A7A6A3210D4CEDC00284B1A /* AudioPlayer.m:78 */,
+			5A7A6A4A10D4D1AE00284B1A /* AudioRecorder.mm:215 */,
+			5A7A6A4C10D4D1AF00284B1A /* AudioRecorder.mm:218 */,
+			5A7A6A4E10D4D1B200284B1A /* AudioRecorder.mm:243 */,
+			5A7A6A5010D4D1B300284B1A /* AudioRecorder.mm:246 */,
+		);
+		codeSenseManager = 5A8AD428102C7C2B00C05C7F /* Code sense */;
+		executables = (
+			5A8AD41E102C7C0A00C05C7F /* Skreeky */,
+		);
+		expressions = (
+			con1,
+			com2,
+			con2,
+			path,
+			requestXml,
+			mRecordFile,
+			recordFile,
+			i,
+			mRecordFormat,
+			preferredRadius,
+			channelFilter,
+			xml5,
+			xml,
+			xml2,
+			slider.value,
+			strChannelFilter,
+			command,
+		);
+		perUserDictionary = {
+			PBXConfiguration.PBXFileTableDataSource3.PBXExecutablesDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXExecutablesDataSource_NameID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					22,
+					300,
+					441,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXExecutablesDataSource_ActiveFlagID,
+					PBXExecutablesDataSource_NameID,
+					PBXExecutablesDataSource_CommentsID,
+				);
+			};
+			PBXConfiguration.PBXFileTableDataSource3.PBXFileTableDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXFileDataSource_Filename_ColumnID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					20,
+					553,
+					20,
+					48,
+					43,
+					43,
+					20,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXFileDataSource_FiletypeID,
+					PBXFileDataSource_Filename_ColumnID,
+					PBXFileDataSource_Built_ColumnID,
+					PBXFileDataSource_ObjectSize_ColumnID,
+					PBXFileDataSource_Errors_ColumnID,
+					PBXFileDataSource_Warnings_ColumnID,
+					PBXFileDataSource_Target_ColumnID,
+				);
+			};
+			PBXConfiguration.PBXTargetDataSource.PBXTargetDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXFileDataSource_Filename_ColumnID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					20,
+					513,
+					60,
+					20,
+					48,
+					43,
+					43,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXFileDataSource_FiletypeID,
+					PBXFileDataSource_Filename_ColumnID,
+					PBXTargetDataSource_PrimaryAttribute,
+					PBXFileDataSource_Built_ColumnID,
+					PBXFileDataSource_ObjectSize_ColumnID,
+					PBXFileDataSource_Errors_ColumnID,
+					PBXFileDataSource_Warnings_ColumnID,
+				);
+			};
+			PBXPerProjectTemplateStateSaveDate = 282386502;
+			PBXWorkspaceStateSaveDate = 282386502;
+		};
+		perUserProjectItems = {
+			5A04B9F3103202D00026CA79 /* PBXTextBookmark */ = 5A04B9F3103202D00026CA79 /* PBXTextBookmark */;
+			5A04BA19103209460026CA79 /* PBXTextBookmark */ = 5A04BA19103209460026CA79 /* PBXTextBookmark */;
+			5A04BA23103209460026CA79 /* PBXTextBookmark */ = 5A04BA23103209460026CA79 /* PBXTextBookmark */;
+			5A2A7FB510663BBB00C19F87 /* PlistBookmark */ = 5A2A7FB510663BBB00C19F87 /* PlistBookmark */;
+			5A2A7FC51066407B00C19F87 /* PBXBookmark */ = 5A2A7FC51066407B00C19F87 /* PBXBookmark */;
+			5A2A806A10664AB000C19F87 /* PBXTextBookmark */ = 5A2A806A10664AB000C19F87 /* PBXTextBookmark */;
+			5A2A806E10664AB000C19F87 /* PBXTextBookmark */ = 5A2A806E10664AB000C19F87 /* PBXTextBookmark */;
+			5A507E6B102F515200423B56 /* PBXTextBookmark */ = 5A507E6B102F515200423B56 /* PBXTextBookmark */;
+			5A507E6C102F515200423B56 /* PBXTextBookmark */ = 5A507E6C102F515200423B56 /* PBXTextBookmark */;
+			5A507ED8102F570600423B56 /* PBXTextBookmark */ = 5A507ED8102F570600423B56 /* PBXTextBookmark */;
+			5A507F1A102F591E00423B56 /* PBXTextBookmark */ = 5A507F1A102F591E00423B56 /* PBXTextBookmark */;
+			5A507F1E102F591E00423B56 /* PBXTextBookmark */ = 5A507F1E102F591E00423B56 /* PBXTextBookmark */;
+			5A508005102F5F3800423B56 /* PBXTextBookmark */ = 5A508005102F5F3800423B56 /* PBXTextBookmark */;
+			5A508011102F5FFE00423B56 /* PBXTextBookmark */ = 5A508011102F5FFE00423B56 /* PBXTextBookmark */;
+			5A5C50A11030948600431E04 /* PBXTextBookmark */ = 5A5C50A11030948600431E04 /* PBXTextBookmark */;
+			5A5C50A51030948600431E04 /* PBXTextBookmark */ = 5A5C50A51030948600431E04 /* PBXTextBookmark */;
+			5A72A10E10D5056E00C3CEAD /* PBXTextBookmark */ = 5A72A10E10D5056E00C3CEAD /* PBXTextBookmark */;
+			5A72A10F10D5056E00C3CEAD /* PBXTextBookmark */ = 5A72A10F10D5056E00C3CEAD /* PBXTextBookmark */;
+			5A72A11010D5056E00C3CEAD /* PBXTextBookmark */ = 5A72A11010D5056E00C3CEAD /* PBXTextBookmark */;
+			5A72A11110D5056E00C3CEAD /* PBXTextBookmark */ = 5A72A11110D5056E00C3CEAD /* PBXTextBookmark */;
+			5A7A69AA10D4BE1800284B1A /* PBXTextBookmark */ = 5A7A69AA10D4BE1800284B1A /* PBXTextBookmark */;
+			5A7A69AE10D4BE1800284B1A /* PBXTextBookmark */ = 5A7A69AE10D4BE1800284B1A /* PBXTextBookmark */;
+			5A7A69EF10D4CA0000284B1A /* PBXTextBookmark */ = 5A7A69EF10D4CA0000284B1A /* PBXTextBookmark */;
+			5A7A69F010D4CA0000284B1A /* PBXTextBookmark */ = 5A7A69F010D4CA0000284B1A /* PBXTextBookmark */;
+			5A7A69F310D4CA0000284B1A /* PBXTextBookmark */ = 5A7A69F310D4CA0000284B1A /* PBXTextBookmark */;
+			5A7A69F710D4CA0000284B1A /* PBXTextBookmark */ = 5A7A69F710D4CA0000284B1A /* PBXTextBookmark */;
+			5A7A69FA10D4CA0000284B1A /* PBXTextBookmark */ = 5A7A69FA10D4CA0000284B1A /* PBXTextBookmark */;
+			5A7A69FC10D4CA0000284B1A /* PBXTextBookmark */ = 5A7A69FC10D4CA0000284B1A /* PBXTextBookmark */;
+			5A7A69FD10D4CA0000284B1A /* PBXTextBookmark */ = 5A7A69FD10D4CA0000284B1A /* PBXTextBookmark */;
+			5A7A6A0210D4CA0000284B1A /* PBXTextBookmark */ = 5A7A6A0210D4CA0000284B1A /* PBXTextBookmark */;
+			5A7A6A0410D4CA0000284B1A /* PBXTextBookmark */ = 5A7A6A0410D4CA0000284B1A /* PBXTextBookmark */;
+			5A7A6A1910D4CB7600284B1A /* PBXTextBookmark */ = 5A7A6A1910D4CB7600284B1A /* PBXTextBookmark */;
+			5A7A6A3710D4CF2F00284B1A /* PBXTextBookmark */ = 5A7A6A3710D4CF2F00284B1A /* PBXTextBookmark */;
+			5A7A6A3A10D4CF2F00284B1A /* PBXTextBookmark */ = 5A7A6A3A10D4CF2F00284B1A /* PBXTextBookmark */;
+			5A7A6A5410D4D3CF00284B1A /* PBXTextBookmark */ = 5A7A6A5410D4D3CF00284B1A /* PBXTextBookmark */;
+			5A7A6A5610D4D3CF00284B1A /* PBXTextBookmark */ = 5A7A6A5610D4D3CF00284B1A /* PBXTextBookmark */;
+			5A7A6A6810D4D7F200284B1A /* PBXTextBookmark */ = 5A7A6A6810D4D7F200284B1A /* PBXTextBookmark */;
+			5A7A6A6910D4D7F200284B1A /* PBXTextBookmark */ = 5A7A6A6910D4D7F200284B1A /* PBXTextBookmark */;
+			5A7A6A6B10D4D7F200284B1A /* PBXTextBookmark */ = 5A7A6A6B10D4D7F200284B1A /* PBXTextBookmark */;
+			5A9923FF106D48EE006BD8B9 /* PBXBookmark */ = 5A9923FF106D48EE006BD8B9 /* PBXBookmark */;
+			5A9FC67E10B1410A006661EC /* PBXTextBookmark */ = 5A9FC67E10B1410A006661EC /* PBXTextBookmark */;
+			5A9FC6EE10B14364006661EC /* PBXTextBookmark */ = 5A9FC6EE10B14364006661EC /* PBXTextBookmark */;
+			5AB4119E10C96979003BCAB0 /* PBXTextBookmark */ = 5AB4119E10C96979003BCAB0 /* PBXTextBookmark */;
+			5AB411A110C96979003BCAB0 /* PBXTextBookmark */ = 5AB411A110C96979003BCAB0 /* PBXTextBookmark */;
+			5AB411A810C96979003BCAB0 /* PBXTextBookmark */ = 5AB411A810C96979003BCAB0 /* PBXTextBookmark */;
+			5AB411DA10C97112003BCAB0 /* PBXTextBookmark */ = 5AB411DA10C97112003BCAB0 /* PBXTextBookmark */;
+			5AD2E22A102D7D4200117F11 /* PBXTextBookmark */ = 5AD2E22A102D7D4200117F11 /* PBXTextBookmark */;
+			5AD2E22C102D7D4200117F11 /* PBXTextBookmark */ = 5AD2E22C102D7D4200117F11 /* PBXTextBookmark */;
+			5AD2E230102D7D4200117F11 /* PBXTextBookmark */ = 5AD2E230102D7D4200117F11 /* PBXTextBookmark */;
+			5AD2E235102D7D4200117F11 /* PBXTextBookmark */ = 5AD2E235102D7D4200117F11 /* PBXTextBookmark */;
+			5AD2E237102D7D4200117F11 /* PBXTextBookmark */ = 5AD2E237102D7D4200117F11 /* PBXTextBookmark */;
+			5AD2E23B102D7D4200117F11 /* PBXTextBookmark */ = 5AD2E23B102D7D4200117F11 /* PBXTextBookmark */;
+			5AD2E23F102D7D4200117F11 /* PBXTextBookmark */ = 5AD2E23F102D7D4200117F11 /* PBXTextBookmark */;
+			5AD2E257102D812200117F11 /* PBXTextBookmark */ = 5AD2E257102D812200117F11 /* PBXTextBookmark */;
+			5AD2E259102D812200117F11 /* PBXTextBookmark */ = 5AD2E259102D812200117F11 /* PBXTextBookmark */;
+			5AD2E25D102D812200117F11 /* PBXTextBookmark */ = 5AD2E25D102D812200117F11 /* PBXTextBookmark */;
+			5AD2E302102D876800117F11 /* PBXTextBookmark */ = 5AD2E302102D876800117F11 /* PBXTextBookmark */;
+			5AD2E304102D876800117F11 /* PBXTextBookmark */ = 5AD2E304102D876800117F11 /* PBXTextBookmark */;
+			5AD2E306102D876800117F11 /* PBXTextBookmark */ = 5AD2E306102D876800117F11 /* PBXTextBookmark */;
+			5AD2E308102D876800117F11 /* PBXTextBookmark */ = 5AD2E308102D876800117F11 /* PBXTextBookmark */;
+			5AD2E30A102D876800117F11 /* PBXTextBookmark */ = 5AD2E30A102D876800117F11 /* PBXTextBookmark */;
+			5AD2E30C102D876800117F11 /* PBXTextBookmark */ = 5AD2E30C102D876800117F11 /* PBXTextBookmark */;
+			5AD2E30E102D876800117F11 /* PBXTextBookmark */ = 5AD2E30E102D876800117F11 /* PBXTextBookmark */;
+			5AD2E310102D876800117F11 /* PBXTextBookmark */ = 5AD2E310102D876800117F11 /* PBXTextBookmark */;
+			5AD2E312102D876800117F11 /* PBXTextBookmark */ = 5AD2E312102D876800117F11 /* PBXTextBookmark */;
+			5AD2E314102D876800117F11 /* PBXTextBookmark */ = 5AD2E314102D876800117F11 /* PBXTextBookmark */;
+			5AD2E316102D876800117F11 /* PBXTextBookmark */ = 5AD2E316102D876800117F11 /* PBXTextBookmark */;
+			5AD2E318102D876800117F11 /* PBXTextBookmark */ = 5AD2E318102D876800117F11 /* PBXTextBookmark */;
+			5AD2E31C102D876800117F11 /* PBXTextBookmark */ = 5AD2E31C102D876800117F11 /* PBXTextBookmark */;
+			5AD2E31E102D876800117F11 /* PBXTextBookmark */ = 5AD2E31E102D876800117F11 /* PBXTextBookmark */;
+			5AD2E320102D876800117F11 /* PBXTextBookmark */ = 5AD2E320102D876800117F11 /* PBXTextBookmark */;
+			5AD2E322102D876800117F11 /* PBXTextBookmark */ = 5AD2E322102D876800117F11 /* PBXTextBookmark */;
+			5AD2E324102D876800117F11 /* PBXTextBookmark */ = 5AD2E324102D876800117F11 /* PBXTextBookmark */;
+			5AD2E326102D876800117F11 /* PBXTextBookmark */ = 5AD2E326102D876800117F11 /* PBXTextBookmark */;
+			5AD2E328102D876800117F11 /* PBXTextBookmark */ = 5AD2E328102D876800117F11 /* PBXTextBookmark */;
+			5AD2E32A102D876800117F11 /* PBXTextBookmark */ = 5AD2E32A102D876800117F11 /* PBXTextBookmark */;
+			5AD2E32C102D876800117F11 /* PBXTextBookmark */ = 5AD2E32C102D876800117F11 /* PBXTextBookmark */;
+			5AD2E32E102D876800117F11 /* PBXTextBookmark */ = 5AD2E32E102D876800117F11 /* PBXTextBookmark */;
+			5AD2E330102D876800117F11 /* PBXTextBookmark */ = 5AD2E330102D876800117F11 /* PBXTextBookmark */;
+			5AD2E333102D876800117F11 /* PBXTextBookmark */ = 5AD2E333102D876800117F11 /* PBXTextBookmark */;
+			5ADB241810C9775800D5B495 /* PlistBookmark */ = 5ADB241810C9775800D5B495 /* PlistBookmark */;
+			5AE7DDD410AD665B004D3E72 /* PBXTextBookmark */ = 5AE7DDD410AD665B004D3E72 /* PBXTextBookmark */;
+			5AE7DDD510AD665B004D3E72 /* PBXTextBookmark */ = 5AE7DDD510AD665B004D3E72 /* PBXTextBookmark */;
+			5AE7DDE110AD665B004D3E72 /* PBXTextBookmark */ = 5AE7DDE110AD665B004D3E72 /* PBXTextBookmark */;
+			5AE7DDE710AD665B004D3E72 /* PBXTextBookmark */ = 5AE7DDE710AD665B004D3E72 /* PBXTextBookmark */;
+			5AE7DDF110AD66CE004D3E72 /* PBXTextBookmark */ = 5AE7DDF110AD66CE004D3E72 /* PBXTextBookmark */;
+			5AE7DE3110AD6DAF004D3E72 /* PBXBookmark */ = 5AE7DE3110AD6DAF004D3E72 /* PBXBookmark */;
+			5AE7DE5C10AD6EE3004D3E72 /* PBXBookmark */ = 5AE7DE5C10AD6EE3004D3E72 /* PBXBookmark */;
+			5AEBE48610CBD630008B82F1 /* PBXTextBookmark */ = 5AEBE48610CBD630008B82F1 /* PBXTextBookmark */;
+			5AF23FB9102DBFA200C7AC23 /* PBXTextBookmark */ = 5AF23FB9102DBFA200C7AC23 /* PBXTextBookmark */;
+		};
+		sourceControlManager = 5A8AD427102C7C2B00C05C7F /* Source Control */;
+		userBuildSettings = {
+		};
+	};
+	29B97316FDCFA39411CA2CEA /* main.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {731, 434}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 358}";
+		};
+	};
+	5A04B9581031FA300026CA79 /* SpotComViewController.mm:149 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-stop:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 149;
+		location = Skreeky;
+		modificationTime = 282395900.635232;
+		state = 2;
+	};
+	5A04B9721031FB900026CA79 /* SpotComViewController.mm:149 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-stop:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 149;
+		location = SpotCom;
+		modificationTime = 282395900.635242;
+		state = 2;
+	};
+	5A04B9AC1031FD4D0026CA79 /* Base64.m:22 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507FF2102F5EC300423B56 /* Base64.m */;
+		functionName = "+initialize";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 22;
+		location = SpotCom;
+		modificationTime = 282395900.63526;
+		state = 2;
+	};
+	5A04B9D21031FF110026CA79 /* AudioRecorder.mm:122 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507E39102F4DBB00423B56 /* AudioRecorder.mm */;
+		functionName = "AQRecorder::SetupAudioFormat(UInt32 inFormatID)";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 122;
+		location = Skreeky;
+		modificationTime = 282395900.635272;
+		state = 2;
+	};
+	5A04B9DC1031FF870026CA79 /* AudioRecorder.mm:143 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507E39102F4DBB00423B56 /* AudioRecorder.mm */;
+		functionName = "AQRecorder::SetupAudioFormat(UInt32 inFormatID)";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 143;
+		location = SpotCom;
+		modificationTime = 282395900.635282;
+		state = 2;
+	};
+	5A04B9F3103202D00026CA79 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5A04B9F4103202D00026CA79 /* NSData.h */;
+		name = "NSData.h: 26";
+		rLen = 69;
+		rLoc = 627;
+		rType = 0;
+		vrLen = 768;
+		vrLoc = 229;
+	};
+	5A04B9F4103202D00026CA79 /* NSData.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = NSData.h;
+		path = /Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator3.0.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSData.h;
+		sourceTree = "<absolute>";
+	};
+	5A04BA03103202D00026CA79 /* CoreAudioTypes.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = CoreAudioTypes.h;
+		path = /Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator3.0.sdk/System/Library/Frameworks/CoreAudio.framework/Headers/CoreAudioTypes.h;
+		sourceTree = "<absolute>";
+	};
+	5A04BA19103209460026CA79 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5A04BA03103202D00026CA79 /* CoreAudioTypes.h */;
+		name = "CoreAudioTypes.h: 837";
+		rLen = 0;
+		rLoc = 39492;
+		rType = 0;
+		vrLen = 1611;
+		vrLoc = 38790;
+	};
+	5A04BA23103209460026CA79 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5A04BA03103202D00026CA79 /* CoreAudioTypes.h */;
+		name = "CoreAudioTypes.h: 837";
+		rLen = 0;
+		rLoc = 39492;
+		rType = 0;
+		vrLen = 1611;
+		vrLoc = 38790;
+	};
+	5A04BA3B10320A260026CA79 /* SpotComViewController.mm:401 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-process:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 401;
+		location = SpotCom;
+		modificationTime = 282395900.635292;
+		state = 2;
+	};
+	5A04BA4310320A3F0026CA79 /* SpotComViewController.mm:294 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-process:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 294;
+		location = Skreeky;
+		modificationTime = 282395900.635302;
+		state = 2;
+	};
+	5A04BA4710320A6D0026CA79 /* SpotComViewController.mm:255 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-stream:handleEvent:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 255;
+		location = SpotCom;
+		modificationTime = 282395900.635313;
+		state = 2;
+	};
+	5A2A7FAB10663B1F00C19F87 /* Icon.png */ = {
+		uiCtxt = {
+			sepNavWindowFrame = "{{15, 187}, {677, 554}}";
+		};
+	};
+	5A2A7FB510663BBB00C19F87 /* PlistBookmark */ = {
+		isa = PlistBookmark;
+		fRef = 8D1107310486CEB800E47090 /* SpotCom-Info.plist */;
+		fallbackIsa = PBXBookmark;
+		isK = 0;
+		kPath = (
+		);
+		name = "/Developer/Examples/iPhone/SpotCom/SpotCom-Info.plist";
+		rLen = 0;
+		rLoc = 2147483647;
+	};
+	5A2A7FC51066407B00C19F87 /* PBXBookmark */ = {
+		isa = PBXBookmark;
+		fRef = 5A2A7FAB10663B1F00C19F87 /* Icon.png */;
+	};
+	5A2A7FDF1066414D00C19F87 /* SpotComViewController.mm:660 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-timerFireMethod:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 660;
+		location = Skreeky;
+		modificationTime = 282395900.635464;
+		state = 2;
+	};
+	5A2A800C1066455000C19F87 /* SpotComViewController.mm:359 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-process:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 359;
+		location = Skreeky;
+		modificationTime = 282395900.635474;
+		state = 2;
+	};
+	5A2A806710664AAD00C19F87 /* SpotComViewController.mm:677 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-channelEditingEnd:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 677;
+		location = Skreeky;
+		modificationTime = 282395900.635485;
+		state = 2;
+	};
+	5A2A806A10664AB000C19F87 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5A507E4E102F4F9100423B56 /* CADebugMacros.cpp */;
+		name = "CADebugMacros.cpp: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 1397;
+		vrLoc = 0;
+	};
+	5A2A806E10664AB000C19F87 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5A507E4E102F4F9100423B56 /* CADebugMacros.cpp */;
+		name = "CADebugMacros.cpp: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 1397;
+		vrLoc = 0;
+	};
+	5A2AA9591067FFEF00F1FC1A /* SpotComViewController.mm:149 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-stop:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 149;
+		location = Skreeky;
+		modificationTime = 282395900.6355;
+		state = 2;
+	};
+	5A2AA95C106801ED00F1FC1A /* SpotComViewController.mm:453 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-process:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 453;
+		location = Skreeky;
+		modificationTime = 282395900.635514;
+		state = 2;
+	};
+	5A2AA97F1068042200F1FC1A /* SpotComViewController.mm:362 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-process:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 362;
+		location = Skreeky;
+		modificationTime = 282395900.635536;
+		state = 2;
+	};
+	5A2AA984106804A900F1FC1A /* SpotComViewController.mm:472 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-process:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 472;
+		location = Skreeky;
+		modificationTime = 282395900.635548;
+		state = 2;
+	};
+	5A2B387C10728B7D00769D27 /* SpotComViewController.mm:616 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-timerFireMethod:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 616;
+		location = Skreeky;
+		modificationTime = 282395900.635644;
+		state = 2;
+	};
+	5A2B388110728BE600769D27 /* SpotComViewController.mm:626 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-timerFireMethod:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 626;
+		location = Skreeky;
+		modificationTime = 282395900.635656;
+		state = 2;
+	};
+	5A2B388610728C2800769D27 /* SpotComViewController.mm:247 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-stream:handleEvent:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 247;
+		location = Skreeky;
+		modificationTime = 282395900.635674;
+		state = 2;
+	};
+	5A2B388C10728C8400769D27 /* SpotComViewController.mm:209 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-connect:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 209;
+		location = Skreeky;
+		modificationTime = 282395900.635692;
+		state = 2;
+	};
+	5A2B388E10728C8700769D27 /* SpotComViewController.mm:197 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-connect:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 197;
+		location = Skreeky;
+		modificationTime = 282395900.635704;
+		state = 2;
+	};
+	5A341D921056C8DD009668F7 /* SpotComViewController.mm:245 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-stream:handleEvent:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 245;
+		location = SpotCom;
+		modificationTime = 282395900.635363;
+		state = 2;
+	};
+	5A341D941056C8F2009668F7 /* SpotComViewController.mm:251 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-stream:handleEvent:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 251;
+		location = Skreeky;
+		modificationTime = 282395900.635373;
+		state = 2;
+	};
+	5A341D971056C9C8009668F7 /* SpotComViewController.mm:654 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-timerFireMethod:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 654;
+		modificationTime = 282395900.635383;
+		state = 2;
+	};
+	5A341D991056C9C9009668F7 /* SpotComViewController.mm:655 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-timerFireMethod:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 655;
+		location = SpotCom;
+		modificationTime = 282395900.635393;
+		state = 2;
+	};
+	5A507E38102F4DBB00423B56 /* AudioRecorder.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {731, 770}}";
+			sepNavSelRange = "{652, 0}";
+			sepNavVisRange = "{401, 1717}";
+			sepNavWindowFrame = "{{298, 106}, {677, 554}}";
+		};
+	};
+	5A507E39102F4DBB00423B56 /* AudioRecorder.mm */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {924, 3528}}";
+			sepNavSelRange = "{7517, 0}";
+			sepNavVisRange = "{7110, 2357}";
+			sepNavWindowFrame = "{{759, 106}, {974, 792}}";
+		};
+	};
+	5A507E42102F4EAB00423B56 /* CAStreamBasicDescription.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {731, 4130}}";
+			sepNavSelRange = "{425, 0}";
+			sepNavVisRange = "{0, 1674}";
+			sepNavWindowFrame = "{{15, 187}, {677, 554}}";
+		};
+	};
+	5A507E43102F4EAB00423B56 /* CAStreamBasicDescription.cpp */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {834, 7350}}";
+			sepNavSelRange = "{6026, 0}";
+			sepNavVisRange = "{5858, 1430}";
+			sepNavWindowFrame = "{{61, 145}, {677, 554}}";
+		};
+	};
+	5A507E4E102F4F9100423B56 /* CADebugMacros.cpp */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {648, 1064}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 1397}";
+		};
+	};
+	5A507E4F102F4F9100423B56 /* CADebugMacros.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {648, 6146}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 1394}";
+		};
+	};
+	5A507E52102F4F9100423B56 /* CAXException.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {633, 3122}}";
+			sepNavSelRange = "{5754, 0}";
+			sepNavVisRange = "{5703, 281}";
+		};
+	};
+	5A507E6B102F515200423B56 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5A507E42102F4EAB00423B56 /* CAStreamBasicDescription.h */;
+		name = "CAStreamBasicDescription.h: 9";
+		rLen = 0;
+		rLoc = 149;
+		rType = 0;
+		vrLen = 734;
+		vrLoc = 0;
+	};
+	5A507E6C102F515200423B56 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5A507E43102F4EAB00423B56 /* CAStreamBasicDescription.cpp */;
+		name = "CAStreamBasicDescription.cpp: 15";
+		rLen = 0;
+		rLoc = 326;
+		rType = 0;
+		vrLen = 877;
+		vrLoc = 36;
+	};
+	5A507EB4102F547B00423B56 /* SpotComViewController.mm */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {906, 11116}}";
+			sepNavSelRange = "{3157, 0}";
+			sepNavVisRange = "{2919, 264}";
+			sepNavWindowFrame = "{{131, 84}, {862, 549}}";
+		};
+	};
+	5A507ECB102F56BF00423B56 /* SpotComAppDelegate.mm */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {846, 924}}";
+			sepNavSelRange = "{729, 7}";
+			sepNavVisRange = "{1006, 881}";
+			sepNavWindowFrame = "{{312, 103}, {1136, 556}}";
+		};
+	};
+	5A507ED1102F56FE00423B56 /* SpotComViewController.mm:109 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-talk:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 109;
+		location = SpotCom;
+		modificationTime = 282395900.63496;
+		state = 2;
+	};
+	5A507ED3102F570300423B56 /* SpotComViewController.mm:121 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-stop:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 121;
+		location = SpotCom;
+		modificationTime = 282395900.63497;
+		state = 2;
+	};
+	5A507ED8102F570600423B56 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5A507E38102F4DBB00423B56 /* AudioRecorder.h */;
+		name = "AudioRecorder.h: 35";
+		rLen = 0;
+		rLoc = 1070;
+		rType = 0;
+		vrLen = 1142;
+		vrLoc = 342;
+	};
+	5A507EDD102F571C00423B56 /* SpotComViewController.mm:189 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-connect:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 189;
+		location = Skreeky;
+		modificationTime = 282395900.634988;
+		state = 2;
+	};
+	5A507EE2102F574700423B56 /* SpotComViewController.mm:107 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-talk:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 107;
+		location = SpotCom;
+		modificationTime = 282395900.635007;
+		state = 2;
+	};
+	5A507EE4102F574800423B56 /* SpotComViewController.mm:116 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-stop:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 116;
+		location = SpotCom;
+		modificationTime = 282395900.635031;
+		state = 2;
+	};
+	5A507EFA102F586500423B56 /* SpotComViewController.mm:113 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-talk:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 113;
+		location = SpotCom;
+		modificationTime = 282395900.635049;
+		state = 2;
+	};
+	5A507EFF102F587D00423B56 /* AudioRecorder.mm:161 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507E39102F4DBB00423B56 /* AudioRecorder.mm */;
+		functionName = "AQRecorder::StartRecord(CFStringRef inRecordFile)";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 161;
+		location = SpotCom;
+		modificationTime = 282395900.63506;
+		state = 2;
+	};
+	5A507F1A102F591E00423B56 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AF23FBA102DBFA200C7AC23 /* AudioServices.h */;
+		name = "AudioServices.h: 639";
+		rLen = 63;
+		rLoc = 33627;
+		rType = 0;
+		vrLen = 935;
+		vrLoc = 31607;
+	};
+	5A507F1E102F591E00423B56 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5A507E52102F4F9100423B56 /* CAXException.h */;
+		name = "CAXException.h: 90";
+		rLen = 0;
+		rLoc = 3480;
+		rType = 0;
+		vrLen = 675;
+		vrLoc = 3085;
+	};
+	5A507F93102F5CF700423B56 /* SpotComViewController.mm:149 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-stop:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 149;
+		location = SpotCom;
+		modificationTime = 282395900.635078;
+		state = 2;
+	};
+	5A507FA9102F5D4300423B56 /* SpotComViewController.mm:149 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-stop:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 149;
+		location = SpotCom;
+		modificationTime = 282395900.635097;
+		state = 2;
+	};
+	5A507FAB102F5D4500423B56 /* SpotComViewController.mm:149 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-stop:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 149;
+		location = SpotCom;
+		modificationTime = 282395900.635108;
+		state = 2;
+	};
+	5A507FF1102F5EC300423B56 /* Base64.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {731, 434}}";
+			sepNavSelRange = "{222, 0}";
+			sepNavVisRange = "{0, 299}";
+		};
+	};
+	5A507FF2102F5EC300423B56 /* Base64.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {731, 1358}}";
+			sepNavSelRange = "{130, 0}";
+			sepNavVisRange = "{0, 966}";
+			sepNavWindowFrame = "{{15, 187}, {677, 554}}";
+		};
+	};
+	5A508005102F5F3800423B56 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5A507FF1102F5EC300423B56 /* Base64.h */;
+		name = "Base64.h: 9";
+		rLen = 0;
+		rLoc = 131;
+		rType = 0;
+		vrLen = 207;
+		vrLoc = 0;
+	};
+	5A508011102F5FFE00423B56 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5A507FF2102F5EC300423B56 /* Base64.m */;
+		name = "Base64.m: 11";
+		rLen = 0;
+		rLoc = 140;
+		rType = 0;
+		vrLen = 657;
+		vrLoc = 0;
+	};
+	5A5A8128102D96E30006ECA8 /* SpotComViewController.mm:166 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 28D7ACF70DDB3853001CB0EB /* SpotComViewController.mm */;
+		functionName = "-stream:handleEvent:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 166;
+		location = SpotCom;
+		modificationTime = 282395900.634733;
+		state = 2;
+	};
+	5A5A8131102D982D0006ECA8 /* SpotComViewController.mm:155 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 28D7ACF70DDB3853001CB0EB /* SpotComViewController.mm */;
+		functionName = "-stream:handleEvent:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 155;
+		location = SpotCom;
+		modificationTime = 282395900.634744;
+		state = 2;
+	};
+	5A5A8141102DA3AE0006ECA8 /* SpotComViewController.mm:126 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 28D7ACF70DDB3853001CB0EB /* SpotComViewController.mm */;
+		functionName = "-getStreamsToHostNamed:port:inputStream:outputStream:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 126;
+		location = SpotCom;
+		modificationTime = 282395900.63476;
+		state = 2;
+	};
+	5A5A8146102DA3C50006ECA8 /* SpotComViewController.mm:144 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 28D7ACF70DDB3853001CB0EB /* SpotComViewController.mm */;
+		functionName = "-stream:handleEvent:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 144;
+		location = SpotCom;
+		modificationTime = 282395900.634774;
+		state = 2;
+	};
+	5A5A815A102DA6A50006ECA8 /* SpotComViewController.mm:214 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 28D7ACF70DDB3853001CB0EB /* SpotComViewController.mm */;
+		functionName = "-process:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 214;
+		location = SpotCom;
+		modificationTime = 282395900.634784;
+		state = 2;
+	};
+	5A5A8166102DA7730006ECA8 /* SpotComViewController.mm:206 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 28D7ACF70DDB3853001CB0EB /* SpotComViewController.mm */;
+		functionName = "-process:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 206;
+		location = SpotCom;
+		modificationTime = 282395900.634794;
+		state = 2;
+	};
+	5A5A817A102DA9B00006ECA8 /* SpotComViewController.mm:208 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 28D7ACF70DDB3853001CB0EB /* SpotComViewController.mm */;
+		functionName = "-process:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 208;
+		location = SpotCom;
+		modificationTime = 282395900.634815;
+		state = 2;
+	};
+	5A5C500310308CB500431E04 /* SpotComViewController.mm:494 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-connection:didReceiveResponse:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 494;
+		location = SpotCom;
+		modificationTime = 282395900.635119;
+		state = 2;
+	};
+	5A5C500510308CB800431E04 /* SpotComViewController.mm:489 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-connection:didReceiveData:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 489;
+		location = SpotCom;
+		modificationTime = 282395900.635129;
+		state = 2;
+	};
+	5A5C500710308CBB00431E04 /* SpotComViewController.mm:499 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-connection:didFailWithError:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 499;
+		location = SpotCom;
+		modificationTime = 282395900.635139;
+		state = 2;
+	};
+	5A5C500910308CBE00431E04 /* SpotComViewController.mm:541 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-connectionDidFinishLoading:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 541;
+		location = Skreeky;
+		modificationTime = 282395900.635149;
+		state = 2;
+	};
+	5A5C503310308E8300431E04 /* SpotComViewController.mm:563 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-sendHttpRequest::";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 563;
+		location = Skreeky;
+		modificationTime = 282395900.63516;
+		state = 2;
+	};
+	5A5C504110308F8800431E04 /* SpotComViewController.mm:542 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-connectionDidFinishLoading:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 542;
+		location = Skreeky;
+		modificationTime = 282395900.63517;
+		state = 2;
+	};
+	5A5C506A1030928700431E04 /* SpotComViewController.mm:149 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-stop:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 149;
+		location = SpotCom;
+		modificationTime = 282395900.635181;
+		state = 2;
+	};
+	5A5C50851030939C00431E04 /* SpotComViewController.mm:109 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-talk:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 109;
+		location = Skreeky;
+		modificationTime = 282395900.635191;
+		state = 2;
+	};
+	5A5C5091103093DE00431E04 /* SpotComViewController.mm:149 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-stop:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 149;
+		location = SpotCom;
+		modificationTime = 282395900.635201;
+		state = 2;
+	};
+	5A5C50A11030948600431E04 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5A507E4F102F4F9100423B56 /* CADebugMacros.h */;
+		name = "CADebugMacros.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 1394;
+		vrLoc = 0;
+	};
+	5A5C50A51030948600431E04 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5A507E4F102F4F9100423B56 /* CADebugMacros.h */;
+		name = "CADebugMacros.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 1394;
+		vrLoc = 0;
+	};
+	5A5C50B81030959500431E04 /* AudioRecorder.mm:191 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507E39102F4DBB00423B56 /* AudioRecorder.mm */;
+		functionName = "AQRecorder::StartRecord(CFStringRef inRecordFile)";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 191;
+		location = SpotCom;
+		modificationTime = 282395900.635211;
+		state = 2;
+	};
+	5A5C50FB1030975D00431E04 /* SpotComViewController.mm:149 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-stop:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 149;
+		location = SpotCom;
+		modificationTime = 282395900.635222;
+		state = 2;
+	};
+	5A6C04ED106D58DC00ED0C0E /* SpotComViewController.mm:149 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-stop:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 149;
+		location = Skreeky;
+		modificationTime = 282395900.635608;
+		state = 2;
+	};
+	5A6C04FF106D598C00ED0C0E /* SpotComViewController.mm:149 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-stop:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 149;
+		location = Skreeky;
+		modificationTime = 282395900.635619;
+		state = 2;
+	};
+	5A706E2410D3A2F800CD9D24 /* AudioUrlPlayer.m:60 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5AE7DDCC10AD6557004D3E72 /* AudioUrlPlayer.m */;
+		functionName = "-connectionDidFinishLoading:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 60;
+		location = Skreeky;
+		modificationTime = 282395900.636063;
+		state = 1;
+	};
+	5A706E2710D3A30E00CD9D24 /* AudioPlayer.m:69 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A73BE5F10D2F2850000575E /* AudioPlayer.m */;
+		functionName = "-connectionDidFinishLoading:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 69;
+		location = Skreeky;
+		modificationTime = 282395900.636074;
+		state = 2;
+	};
+	5A72A10E10D5056E00C3CEAD /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		name = "SpotComViewController.mm: 589";
+		rLen = 0;
+		rLoc = 20490;
+		rType = 0;
+		vrLen = 578;
+		vrLoc = 20355;
+	};
+	5A72A10F10D5056E00C3CEAD /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5A73BE5F10D2F2850000575E /* AudioPlayer.m */;
+		name = "AudioPlayer.m: 78";
+		rLen = 0;
+		rLoc = 1920;
+		rType = 0;
+		vrLen = 942;
+		vrLoc = 1063;
+	};
+	5A72A11010D5056E00C3CEAD /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		name = "SpotComViewController.mm: 589";
+		rLen = 0;
+		rLoc = 20490;
+		rType = 0;
+		vrLen = 578;
+		vrLoc = 20355;
+	};
+	5A72A11110D5056E00C3CEAD /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5A73BE5F10D2F2850000575E /* AudioPlayer.m */;
+		name = "AudioPlayer.m: 78";
+		rLen = 0;
+		rLoc = 1920;
+		rType = 0;
+		vrLen = 947;
+		vrLoc = 1063;
+	};
+	5A73BE5F10D2F2850000575E /* AudioPlayer.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {930, 1456}}";
+			sepNavSelRange = "{1920, 0}";
+			sepNavVisRange = "{1063, 947}";
+			sepNavWindowFrame = "{{448, 256}, {1136, 556}}";
+		};
+	};
+	5A73BE6010D2F2850000575E /* AudioPlayer.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {731, 532}}";
+			sepNavSelRange = "{944, 0}";
+			sepNavVisRange = "{0, 1059}";
+		};
+	};
+	5A76406910CBCF360064A77F /* SpotComViewController.mm:614 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-timerFireMethod:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 614;
+		location = Skreeky;
+		modificationTime = 282395900.636009;
+		state = 2;
+	};
+	5A7A699310D4B9BB00284B1A /* SpotComViewController.mm:468 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-process:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 468;
+		location = Skreeky;
+		modificationTime = 282395900.63629;
+		state = 2;
+	};
+	5A7A699510D4B9BC00284B1A /* SpotComViewController.mm:467 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-process:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 467;
+		location = Skreeky;
+		modificationTime = 282395900.636304;
+		state = 2;
+	};
+	5A7A699710D4B9C900284B1A /* SpotComViewController.mm:480 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-process:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 480;
+		location = Skreeky;
+		modificationTime = 282395900.636315;
+		state = 2;
+	};
+	5A7A699910D4BA3B00284B1A /* SpotComViewController.mm:629 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-timerFireMethod:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 629;
+		location = Skreeky;
+		modificationTime = 282395900.636338;
+		state = 2;
+	};
+	5A7A69AA10D4BE1800284B1A /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5A7A69AB10D4BE1800284B1A /* AudioServices.h */;
+		name = "AudioServices.h: 844";
+		rLen = 84;
+		rLoc = 47668;
+		rType = 0;
+		vrLen = 2150;
+		vrLoc = 46789;
+	};
+	5A7A69AB10D4BE1800284B1A /* AudioServices.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = AudioServices.h;
+		path = /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS3.0.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioServices.h;
+		sourceTree = "<absolute>";
+	};
+	5A7A69AE10D4BE1800284B1A /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5A507E52102F4F9100423B56 /* CAXException.h */;
+		name = "CAXException.h: 179";
+		rLen = 43;
+		rLoc = 5712;
+		rType = 0;
+		vrLen = 758;
+		vrLoc = 5251;
+	};
+	5A7A69CD10D4C19800284B1A /* SpotComViewController.mm:289 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-stream:handleEvent:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 289;
+		modificationTime = 282395900.636352;
+		state = 2;
+	};
+	5A7A69CF10D4C19B00284B1A /* SpotComViewController.mm:285 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-stream:handleEvent:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 285;
+		location = Skreeky;
+		modificationTime = 282395900.636374;
+		state = 2;
+	};
+	5A7A69DD10D4C2D000284B1A /* SendHttpRequest.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {731, 457}}";
+			sepNavSelRange = "{281, 0}";
+			sepNavVisRange = "{0, 613}";
+		};
+	};
+	5A7A69DE10D4C2D000284B1A /* SendHttpRequest.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {618, 756}}";
+			sepNavSelRange = "{167, 0}";
+			sepNavVisRange = "{168, 672}";
+		};
+	};
+	5A7A69E710D4C6EF00284B1A /* SpotComViewController.mm:557 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-sendHttpRequest::";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 557;
+		location = Skreeky;
+		modificationTime = 282395900.636386;
+		state = 2;
+	};
+	5A7A69EF10D4CA0000284B1A /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 29B97316FDCFA39411CA2CEA /* main.m */;
+		name = "main.m: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 358;
+		vrLoc = 0;
+	};
+	5A7A69F010D4CA0000284B1A /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 1D3623240D0F684500981E51 /* SpotComAppDelegate.h */;
+		name = "SpotComAppDelegate.h: 6";
+		rLen = 0;
+		rLoc = 138;
+		rType = 0;
+		vrLen = 644;
+		vrLoc = 0;
+	};
+	5A7A69F310D4CA0000284B1A /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5A507E39102F4DBB00423B56 /* AudioRecorder.mm */;
+		name = "AudioRecorder.mm: 164";
+		rLen = 13;
+		rLoc = 6745;
+		rType = 0;
+		vrLen = 1497;
+		vrLoc = 7904;
+	};
+	5A7A69F710D4CA0000284B1A /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5A7A69DD10D4C2D000284B1A /* SendHttpRequest.h */;
+		name = "SendHttpRequest.h: 16";
+		rLen = 0;
+		rLoc = 281;
+		rType = 0;
+		vrLen = 613;
+		vrLoc = 0;
+	};
+	5A7A69FA10D4CA0000284B1A /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5A507E39102F4DBB00423B56 /* AudioRecorder.mm */;
+		name = "AudioRecorder.mm: 164";
+		rLen = 13;
+		rLoc = 6745;
+		rType = 0;
+		vrLen = 1497;
+		vrLoc = 7904;
+	};
+	5A7A69FC10D4CA0000284B1A /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5A7A69DD10D4C2D000284B1A /* SendHttpRequest.h */;
+		name = "SendHttpRequest.h: 16";
+		rLen = 387;
+		rLoc = 220;
+		rType = 0;
+		vrLen = 591;
+		vrLoc = 0;
+	};
+	5A7A69FD10D4CA0000284B1A /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5A7A69DE10D4C2D000284B1A /* SendHttpRequest.m */;
+		name = "SendHttpRequest.m: 14";
+		rLen = 0;
+		rLoc = 209;
+		rType = 0;
+		vrLen = 1246;
+		vrLoc = 140;
+	};
+	5A7A6A0210D4CA0000284B1A /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 28D7ACF60DDB3853001CB0EB /* SpotComViewController.h */;
+		name = "SpotComViewController.h: 80";
+		rLen = 0;
+		rLoc = 2472;
+		rType = 0;
+		vrLen = 1196;
+		vrLoc = 1292;
+	};
+	5A7A6A0410D4CA0000284B1A /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5A507ECB102F56BF00423B56 /* SpotComAppDelegate.mm */;
+		name = "SpotComAppDelegate.mm: 27";
+		rLen = 0;
+		rLoc = 628;
+		rType = 0;
+		vrLen = 967;
+		vrLoc = 0;
+	};
+	5A7A6A1010D4CA1800284B1A /* AudioPlayer.m:17 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A73BE5F10D2F2850000575E /* AudioPlayer.m */;
+		functionName = "+playAudio:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 17;
+		location = Skreeky;
+		modificationTime = 282395900.636396;
+		state = 1;
+	};
+	5A7A6A1210D4CA1900284B1A /* AudioPlayer.m:32 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A73BE5F10D2F2850000575E /* AudioPlayer.m */;
+		functionName = "-playAudioFromUrl:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 32;
+		location = Skreeky;
+		modificationTime = 282395900.636477;
+		state = 2;
+	};
+	5A7A6A1610D4CAC700284B1A /* AudioPlayer.m:55 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A73BE5F10D2F2850000575E /* AudioPlayer.m */;
+		functionName = "-connection:didFailWithError:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 55;
+		location = Skreeky;
+		modificationTime = 282395900.636622;
+		state = 1;
+	};
+	5A7A6A1810D4CAEA00284B1A /* AudioPlayer.m:92 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A73BE5F10D2F2850000575E /* AudioPlayer.m */;
+		functionName = "-audioPlayerDidFinishPlaying:successfully:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 92;
+		location = Skreeky;
+		modificationTime = 282395900.636737;
+		state = 2;
+	};
+	5A7A6A1910D4CB7600284B1A /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 28D7ACF60DDB3853001CB0EB /* SpotComViewController.h */;
+		name = "SpotComViewController.h: 68";
+		rLen = 0;
+		rLoc = 2160;
+		rType = 0;
+		vrLen = 1212;
+		vrLoc = 1262;
+	};
+	5A7A6A2510D4CC0600284B1A /* AudioPlayer.m:40 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A73BE5F10D2F2850000575E /* AudioPlayer.m */;
+		functionName = "-playAudioFromUrl:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 40;
+		location = Skreeky;
+		modificationTime = 282395900.636819;
+		state = 2;
+	};
+	5A7A6A2710D4CC0700284B1A /* AudioPlayer.m:26 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A73BE5F10D2F2850000575E /* AudioPlayer.m */;
+		functionName = "+playAudio:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 26;
+		location = Skreeky;
+		modificationTime = 282395900.63689;
+		state = 1;
+	};
+	5A7A6A2910D4CC4100284B1A /* AudioPlayer.m:76 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A73BE5F10D2F2850000575E /* AudioPlayer.m */;
+		functionName = "-connectionDidFinishLoading:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 76;
+		location = Skreeky;
+		modificationTime = 282395900.636975;
+		state = 2;
+	};
+	5A7A6A2B10D4CC7500284B1A /* AudioPlayer.m:78 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A73BE5F10D2F2850000575E /* AudioPlayer.m */;
+		functionName = "-connectionDidFinishLoading:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 78;
+		location = Skreeky;
+		modificationTime = 282395900.637071;
+		state = 2;
+	};
+	5A7A6A3210D4CEDC00284B1A /* AudioPlayer.m:78 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A73BE5F10D2F2850000575E /* AudioPlayer.m */;
+		functionName = "-connectionDidFinishLoading:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 78;
+		location = Skreeky;
+		modificationTime = 282395900.637163;
+		state = 2;
+	};
+	5A7A6A3710D4CF2F00284B1A /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5A7A6A3810D4CF2F00284B1A /* AVAudioPlayer.h */;
+		name = "AVAudioPlayer.h: 14";
+		rLen = 38;
+		rLoc = 284;
+		rType = 0;
+		vrLen = 1047;
+		vrLoc = 0;
+	};
+	5A7A6A3810D4CF2F00284B1A /* AVAudioPlayer.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = AVAudioPlayer.h;
+		path = /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS3.0.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAudioPlayer.h;
+		sourceTree = "<absolute>";
+	};
+	5A7A6A3A10D4CF2F00284B1A /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5A73BE6010D2F2850000575E /* AudioPlayer.h */;
+		name = "AudioPlayer.h: 20";
+		rLen = 452;
+		rLoc = 406;
+		rType = 0;
+		vrLen = 1036;
+		vrLoc = 0;
+	};
+	5A7A6A4A10D4D1AE00284B1A /* AudioRecorder.mm:215 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507E39102F4DBB00423B56 /* AudioRecorder.mm */;
+		functionName = "AQRecorder::StartRecord(CFStringRef inRecordFile)";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 215;
+		location = Skreeky;
+		modificationTime = 282395900.637253;
+		state = 1;
+	};
+	5A7A6A4C10D4D1AF00284B1A /* AudioRecorder.mm:218 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507E39102F4DBB00423B56 /* AudioRecorder.mm */;
+		functionName = "AQRecorder::StartRecord(CFStringRef inRecordFile)";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 218;
+		location = Skreeky;
+		modificationTime = 282395900.637282;
+		state = 1;
+	};
+	5A7A6A4E10D4D1B200284B1A /* AudioRecorder.mm:243 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507E39102F4DBB00423B56 /* AudioRecorder.mm */;
+		functionName = "AQRecorder::StopRecord()";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 243;
+		location = Skreeky;
+		modificationTime = 282395900.637294;
+		state = 1;
+	};
+	5A7A6A5010D4D1B300284B1A /* AudioRecorder.mm:246 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507E39102F4DBB00423B56 /* AudioRecorder.mm */;
+		functionName = "AQRecorder::StopRecord()";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 246;
+		location = Skreeky;
+		modificationTime = 282395900.637309;
+		state = 1;
+	};
+	5A7A6A5410D4D3CF00284B1A /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5A73BE5F10D2F2850000575E /* AudioPlayer.m */;
+		name = "AudioPlayer.m: 72";
+		rLen = 0;
+		rLoc = 1832;
+		rType = 0;
+		vrLen = 658;
+		vrLoc = 133;
+	};
+	5A7A6A5610D4D3CF00284B1A /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		name = "SpotComViewController.mm: 416";
+		rLen = 0;
+		rLoc = 14473;
+		rType = 0;
+		vrLen = 1051;
+		vrLoc = 14033;
+	};
+	5A7A6A6810D4D7F200284B1A /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5A7A69DE10D4C2D000284B1A /* SendHttpRequest.m */;
+		name = "SendHttpRequest.m: 28";
+		rLen = 72;
+		rLoc = 949;
+		rType = 0;
+		vrLen = 1139;
+		vrLoc = 168;
+	};
+	5A7A6A6910D4D7F200284B1A /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5A73BE6010D2F2850000575E /* AudioPlayer.h */;
+		name = "AudioPlayer.h: 26";
+		rLen = 0;
+		rLoc = 944;
+		rType = 0;
+		vrLen = 1059;
+		vrLoc = 0;
+	};
+	5A7A6A6B10D4D7F200284B1A /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5A507ECB102F56BF00423B56 /* SpotComAppDelegate.mm */;
+		name = "SpotComAppDelegate.mm: 28";
+		rLen = 7;
+		rLoc = 729;
+		rType = 0;
+		vrLen = 881;
+		vrLoc = 1006;
+	};
+	5A7C7D1F104DADE90009CDB1 /* SpotComViewController.mm:149 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-stop:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 149;
+		location = SpotCom;
+		modificationTime = 282395900.635322;
+		state = 2;
+	};
+	5A7C7D21104DADEA0009CDB1 /* SpotComViewController.mm:149 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-stop:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 149;
+		modificationTime = 282395900.635333;
+		state = 2;
+	};
+	5A83A2B11056D76900520767 /* SpotComViewController.mm:123 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-stop:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 123;
+		location = Skreeky;
+		modificationTime = 282395900.635403;
+		state = 2;
+	};
+	5A83A2B51056D78600520767 /* SpotComViewController.mm:396 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-process:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 396;
+		location = Skreeky;
+		modificationTime = 282395900.635413;
+		state = 2;
+	};
+	5A8AD41E102C7C0A00C05C7F /* Skreeky */ = {
+		isa = PBXExecutable;
+		activeArgIndices = (
+		);
+		argumentStrings = (
+		);
+		autoAttachOnCrash = 1;
+		breakpointsEnabled = 1;
+		configStateDict = {
+		};
+		customDataFormattersEnabled = 1;
+		debuggerPlugin = GDBDebugging;
+		disassemblyDisplayState = 0;
+		dylibVariantSuffix = "";
+		enableDebugStr = 1;
+		environmentEntries = (
+		);
+		executableSystemSymbolLevel = 0;
+		executableUserSymbolLevel = 0;
+		libgmallocEnabled = 0;
+		name = Skreeky;
+		savedGlobals = {
+		};
+		sourceDirectories = (
+		);
+		variableFormatDictionary = {
+		};
+	};
+	5A8AD427102C7C2B00C05C7F /* Source Control */ = {
+		isa = PBXSourceControlManager;
+		fallbackIsa = XCSourceControlManager;
+		isSCMEnabled = 0;
+		scmConfiguration = {
+		};
+	};
+	5A8AD428102C7C2B00C05C7F /* Code sense */ = {
+		isa = PBXCodeSenseManager;
+		indexTemplatePath = "";
+	};
+	5A8AD466102C7DD800C05C7F /* SpotComViewController.mm:77 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 28D7ACF70DDB3853001CB0EB /* SpotComViewController.mm */;
+		functionName = "-talk:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 77;
+		location = SpotCom;
+		modificationTime = 282395900.634657;
+		state = 2;
+	};
+	5A8AD468102C7DD900C05C7F /* SpotComViewController.mm:81 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 28D7ACF70DDB3853001CB0EB /* SpotComViewController.mm */;
+		functionName = "-stop:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 81;
+		modificationTime = 282396011.196671;
+		state = 1;
+	};
+	5A8DB8F1109E121A00A454C0 /* SpotComViewController.mm:530 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-connectionDidFinishLoading:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 530;
+		location = Skreeky;
+		modificationTime = 282395900.635795;
+		state = 2;
+	};
+	5A8DB8F5109E145B00A454C0 /* SpotComViewController.mm:402 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-process:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 402;
+		location = Skreeky;
+		modificationTime = 282395900.635813;
+		state = 2;
+	};
+	5A9923C9106D44CE006BD8B9 /* 090910_Full_Icon_60x60.png */ = {
+		uiCtxt = {
+			sepNavWindowFrame = "{{222, 315}, {862, 549}}";
+		};
+	};
+	5A9923E3106D45B9006BD8B9 /* SpotComViewController.mm:682 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-settingsChanged:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 682;
+		location = Skreeky;
+		modificationTime = 282395900.635558;
+		state = 2;
+	};
+	5A9923FF106D48EE006BD8B9 /* PBXBookmark */ = {
+		isa = PBXBookmark;
+		fRef = 5A9923C9106D44CE006BD8B9 /* 090910_Full_Icon_60x60.png */;
+	};
+	5A992424106D4F0E006BD8B9 /* SpotComViewController.mm:195 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-connect:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 195;
+		location = Skreeky;
+		modificationTime = 282395900.635574;
+		state = 2;
+	};
+	5A99242A106D4F69006BD8B9 /* SpotComViewController.mm:433 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-process:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 433;
+		location = Skreeky;
+		modificationTime = 282395900.635587;
+		state = 2;
+	};
+	5A99242D106D4F84006BD8B9 /* SpotComViewController.mm:429 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-process:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 429;
+		location = Skreeky;
+		modificationTime = 282395900.635598;
+		state = 2;
+	};
+	5A9FC67210B13F29006661EC /* Icon_transparent.png */ = {
+		uiCtxt = {
+			sepNavWindowFrame = "{{15, 504}, {862, 549}}";
+		};
+	};
+	5A9FC67E10B1410A006661EC /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5A507E43102F4EAB00423B56 /* CAStreamBasicDescription.cpp */;
+		name = "CAStreamBasicDescription.cpp: 152";
+		rLen = 0;
+		rLoc = 6239;
+		rType = 0;
+		vrLen = 1380;
+		vrLoc = 5872;
+	};
+	5A9FC6ED10B14360006661EC /* SpotComViewController.mm:768 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-radiusValueChanged:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 768;
+		location = Skreeky;
+		modificationTime = 282395900.635843;
+		state = 2;
+	};
+	5A9FC6EE10B14364006661EC /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5A507FF2102F5EC300423B56 /* Base64.m */;
+		name = "Base64.m: 8";
+		rLen = 0;
+		rLoc = 130;
+		rType = 0;
+		vrLen = 966;
+		vrLoc = 0;
+	};
+	5A9FC70210B143CE006661EC /* SpotComViewController.mm:769 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 769;
+		location = Skreeky;
+		modificationTime = 282395900.635865;
+		state = 2;
+	};
+	5A9FC72810B145C0006661EC /* SpotComViewController.mm:734 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-radiusValueChanged:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 734;
+		modificationTime = 282395900.635883;
+		state = 2;
+	};
+	5A9FC72A10B145C1006661EC /* SpotComViewController.mm:740 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-radiusValueChanged:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 740;
+		location = Skreeky;
+		modificationTime = 282395900.63591;
+		state = 2;
+	};
+	5A9FC72F10B145D8006661EC /* SpotComViewController.mm:735 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-radiusValueChanged:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 735;
+		location = Skreeky;
+		modificationTime = 282395900.635921;
+		state = 2;
+	};
+	5AB4119E10C96979003BCAB0 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AE7DDCC10AD6557004D3E72 /* AudioUrlPlayer.m */;
+		name = "AudioUrlPlayer.m: 12";
+		rLen = 0;
+		rLoc = 233;
+		rType = 0;
+		vrLen = 1191;
+		vrLoc = 1508;
+	};
+	5AB411A110C96979003BCAB0 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AB411A210C96979003BCAB0 /* NSUserDefaults.h */;
+		name = "NSUserDefaults.h: 26";
+		rLen = 0;
+		rLoc = 647;
+		rType = 0;
+		vrLen = 1138;
+		vrLoc = 115;
+	};
+	5AB411A210C96979003BCAB0 /* NSUserDefaults.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = NSUserDefaults.h;
+		path = /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS3.0.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSUserDefaults.h;
+		sourceTree = "<absolute>";
+	};
+	5AB411A810C96979003BCAB0 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AB411A910C96979003BCAB0 /* NSUserDefaults.h */;
+		name = "NSUserDefaults.h: 24";
+		rLen = 0;
+		rLoc = 570;
+		rType = 0;
+		vrLen = 1343;
+		vrLoc = 481;
+	};
+	5AB411A910C96979003BCAB0 /* NSUserDefaults.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = NSUserDefaults.h;
+		path = /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS3.0.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSUserDefaults.h;
+		sourceTree = "<absolute>";
+	};
+	5AB411AF10C96997003BCAB0 /* SpotComViewController.mm:179 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-connect:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 179;
+		location = Skreeky;
+		modificationTime = 282395900.635943;
+		state = 2;
+	};
+	5AB411BC10C96AC7003BCAB0 /* SpotComViewController.mm:352 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-process:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 352;
+		location = Skreeky;
+		modificationTime = 282395900.635967;
+		state = 1;
+	};
+	5AB411C110C96BB6003BCAB0 /* SpotComViewController.mm:178 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-connect:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 178;
+		location = Skreeky;
+		modificationTime = 282395900.63599;
+		state = 2;
+	};
+	5AB411DA10C97112003BCAB0 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AB411DB10C97112003BCAB0 /* UISlider.h */;
+		name = "UISlider.h: 41";
+		rLen = 119;
+		rLoc = 839;
+		rType = 0;
+		vrLen = 1751;
+		vrLoc = 536;
+	};
+	5AB411DB10C97112003BCAB0 /* UISlider.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = UISlider.h;
+		path = /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS3.0.sdk/System/Library/Frameworks/UIKit.framework/Headers/UISlider.h;
+		sourceTree = "<absolute>";
+	};
+	5AD2E22A102D7D4200117F11 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AD2E22B102D7D4200117F11 /* NSDate.h */;
+		name = "NSDate.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 540;
+		vrLoc = 0;
+	};
+	5AD2E22B102D7D4200117F11 /* NSDate.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = NSDate.h;
+		path = /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS3.0.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSDate.h;
+		sourceTree = "<absolute>";
+	};
+	5AD2E22C102D7D4200117F11 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AD2E22D102D7D4200117F11 /* NSNetServices.h */;
+		name = "NSNetServices.h: 19";
+		rLen = 0;
+		rLoc = 488;
+		rType = 0;
+		vrLen = 1765;
+		vrLoc = 5385;
+	};
+	5AD2E22D102D7D4200117F11 /* NSNetServices.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = NSNetServices.h;
+		path = /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS3.0.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSNetServices.h;
+		sourceTree = "<absolute>";
+	};
+	5AD2E230102D7D4200117F11 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AD2E231102D7D4200117F11 /* NSStream.h */;
+		name = "NSStream.h: 35";
+		rLen = 31;
+		rLoc = 1028;
+		rType = 0;
+		vrLen = 1051;
+		vrLoc = 558;
+	};
+	5AD2E231102D7D4200117F11 /* NSStream.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = NSStream.h;
+		path = /Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator3.0.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSStream.h;
+		sourceTree = "<absolute>";
+	};
+	5AD2E235102D7D4200117F11 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AD2E236102D7D4200117F11 /* NSDate.h */;
+		name = "NSDate.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 540;
+		vrLoc = 0;
+	};
+	5AD2E236102D7D4200117F11 /* NSDate.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = NSDate.h;
+		path = /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS3.0.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSDate.h;
+		sourceTree = "<absolute>";
+	};
+	5AD2E237102D7D4200117F11 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AD2E238102D7D4200117F11 /* NSNetServices.h */;
+		name = "NSNetServices.h: 19";
+		rLen = 0;
+		rLoc = 488;
+		rType = 0;
+		vrLen = 1765;
+		vrLoc = 5385;
+	};
+	5AD2E238102D7D4200117F11 /* NSNetServices.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = NSNetServices.h;
+		path = /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS3.0.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSNetServices.h;
+		sourceTree = "<absolute>";
+	};
+	5AD2E23B102D7D4200117F11 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AD2E23C102D7D4200117F11 /* NSByteOrder.h */;
+		name = "NSByteOrder.h: 7";
+		rLen = 0;
+		rLoc = 155;
+		rType = 0;
+		vrLen = 554;
+		vrLoc = 0;
+	};
+	5AD2E23C102D7D4200117F11 /* NSByteOrder.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = NSByteOrder.h;
+		path = /Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator3.0.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSByteOrder.h;
+		sourceTree = "<absolute>";
+	};
+	5AD2E23F102D7D4200117F11 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AD2E240102D7D4200117F11 /* NSStream.h */;
+		name = "NSStream.h: 35";
+		rLen = 31;
+		rLoc = 1028;
+		rType = 0;
+		vrLen = 1051;
+		vrLoc = 558;
+	};
+	5AD2E240102D7D4200117F11 /* NSStream.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = NSStream.h;
+		path = /Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator3.0.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSStream.h;
+		sourceTree = "<absolute>";
+	};
+	5AD2E257102D812200117F11 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AD2E258102D812200117F11 /* NSCompoundPredicate.h */;
+		name = "NSCompoundPredicate.h: 16";
+		rLen = 0;
+		rLoc = 484;
+		rType = 0;
+		vrLen = 660;
+		vrLoc = 440;
+	};
+	5AD2E258102D812200117F11 /* NSCompoundPredicate.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = NSCompoundPredicate.h;
+		path = /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS3.0.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSCompoundPredicate.h;
+		sourceTree = "<absolute>";
+	};
+	5AD2E259102D812200117F11 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AD2E23C102D7D4200117F11 /* NSByteOrder.h */;
+		name = "NSByteOrder.h: 3";
+		rLen = 0;
+		rLoc = 77;
+		rType = 0;
+		vrLen = 554;
+		vrLoc = 0;
+	};
+	5AD2E25D102D812200117F11 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AD2E25E102D812200117F11 /* NSCompoundPredicate.h */;
+		name = "NSCompoundPredicate.h: 16";
+		rLen = 0;
+		rLoc = 484;
+		rType = 0;
+		vrLen = 660;
+		vrLoc = 440;
+	};
+	5AD2E25E102D812200117F11 /* NSCompoundPredicate.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = NSCompoundPredicate.h;
+		path = /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS3.0.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSCompoundPredicate.h;
+		sourceTree = "<absolute>";
+	};
+	5AD2E302102D876800117F11 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AD2E303102D876800117F11 /* CFCharacterSet.h */;
+		name = "CFCharacterSet.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 1370;
+		vrLoc = 0;
+	};
+	5AD2E303102D876800117F11 /* CFCharacterSet.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = CFCharacterSet.h;
+		path = /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS3.0.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFCharacterSet.h;
+		sourceTree = "<absolute>";
+	};
+	5AD2E304102D876800117F11 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AD2E305102D876800117F11 /* Foundation.h */;
+		name = "Foundation.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 712;
+		vrLoc = 0;
+	};
+	5AD2E305102D876800117F11 /* Foundation.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = Foundation.h;
+		path = /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS3.0.sdk/System/Library/Frameworks/Foundation.framework/Headers/Foundation.h;
+		sourceTree = "<absolute>";
+	};
+	5AD2E306102D876800117F11 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AD2E307102D876800117F11 /* FoundationErrors.h */;
+		name = "FoundationErrors.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 1644;
+		vrLoc = 0;
+	};
+	5AD2E307102D876800117F11 /* FoundationErrors.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = FoundationErrors.h;
+		path = /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS3.0.sdk/System/Library/Frameworks/Foundation.framework/Headers/FoundationErrors.h;
+		sourceTree = "<absolute>";
+	};
+	5AD2E308102D876800117F11 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AD2E309102D876800117F11 /* NSArray.h */;
+		name = "NSArray.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 685;
+		vrLoc = 0;
+	};
+	5AD2E309102D876800117F11 /* NSArray.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = NSArray.h;
+		path = /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS3.0.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSArray.h;
+		sourceTree = "<absolute>";
+	};
+	5AD2E30A102D876800117F11 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AD2E30B102D876800117F11 /* NSHTTPCookie.h */;
+		name = "NSHTTPCookie.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 561;
+		vrLoc = 0;
+	};
+	5AD2E30B102D876800117F11 /* NSHTTPCookie.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = NSHTTPCookie.h;
+		path = /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS3.0.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSHTTPCookie.h;
+		sourceTree = "<absolute>";
+	};
+	5AD2E30C102D876800117F11 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AD2E30D102D876800117F11 /* NSHTTPCookieStorage.h */;
+		name = "NSHTTPCookieStorage.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 770;
+		vrLoc = 0;
+	};
+	5AD2E30D102D876800117F11 /* NSHTTPCookieStorage.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = NSHTTPCookieStorage.h;
+		path = /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS3.0.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSHTTPCookieStorage.h;
+		sourceTree = "<absolute>";
+	};
+	5AD2E30E102D876800117F11 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AD2E30F102D876800117F11 /* NSIndexPath.h */;
+		name = "NSIndexPath.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 705;
+		vrLoc = 0;
+	};
+	5AD2E30F102D876800117F11 /* NSIndexPath.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = NSIndexPath.h;
+		path = /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS3.0.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSIndexPath.h;
+		sourceTree = "<absolute>";
+	};
+	5AD2E310102D876800117F11 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AD2E311102D876800117F11 /* NSIndexSet.h */;
+		name = "NSIndexSet.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 1036;
+		vrLoc = 0;
+	};
+	5AD2E311102D876800117F11 /* NSIndexSet.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = NSIndexSet.h;
+		path = /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS3.0.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSIndexSet.h;
+		sourceTree = "<absolute>";
+	};
+	5AD2E312102D876800117F11 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AD2E313102D876800117F11 /* NSInvocation.h */;
+		name = "NSInvocation.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 508;
+		vrLoc = 0;
+	};
+	5AD2E313102D876800117F11 /* NSInvocation.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = NSInvocation.h;
+		path = /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS3.0.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSInvocation.h;
+		sourceTree = "<absolute>";
+	};
+	5AD2E314102D876800117F11 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AD2E315102D876800117F11 /* NSKeyValueCoding.h */;
+		name = "NSKeyValueCoding.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 1345;
+		vrLoc = 0;
+	};
+	5AD2E315102D876800117F11 /* NSKeyValueCoding.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = NSKeyValueCoding.h;
+		path = /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS3.0.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSKeyValueCoding.h;
+		sourceTree = "<absolute>";
+	};
+	5AD2E316102D876800117F11 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AD2E317102D876800117F11 /* NSKeyedArchiver.h */;
+		name = "NSKeyedArchiver.h: 12";
+		rLen = 0;
+		rLoc = 317;
+		rType = 0;
+		vrLen = 667;
+		vrLoc = 0;
+	};
+	5AD2E317102D876800117F11 /* NSKeyedArchiver.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = NSKeyedArchiver.h;
+		path = /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS3.0.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSKeyedArchiver.h;
+		sourceTree = "<absolute>";
+	};
+	5AD2E318102D876800117F11 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AD2E319102D876800117F11 /* CFHost.h */;
+		name = "CFHost.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 498;
+		vrLoc = 0;
+	};
+	5AD2E319102D876800117F11 /* CFHost.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = CFHost.h;
+		path = /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS3.0.sdk/System/Library/Frameworks/CFNetwork.framework/Headers/CFHost.h;
+		sourceTree = "<absolute>";
+	};
+	5AD2E31C102D876800117F11 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AD2E31D102D876800117F11 /* CFCharacterSet.h */;
+		name = "CFCharacterSet.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 1370;
+		vrLoc = 0;
+	};
+	5AD2E31D102D876800117F11 /* CFCharacterSet.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = CFCharacterSet.h;
+		path = /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS3.0.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFCharacterSet.h;
+		sourceTree = "<absolute>";
+	};
+	5AD2E31E102D876800117F11 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AD2E31F102D876800117F11 /* Foundation.h */;
+		name = "Foundation.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 712;
+		vrLoc = 0;
+	};
+	5AD2E31F102D876800117F11 /* Foundation.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = Foundation.h;
+		path = /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS3.0.sdk/System/Library/Frameworks/Foundation.framework/Headers/Foundation.h;
+		sourceTree = "<absolute>";
+	};
+	5AD2E320102D876800117F11 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AD2E321102D876800117F11 /* FoundationErrors.h */;
+		name = "FoundationErrors.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 1644;
+		vrLoc = 0;
+	};
+	5AD2E321102D876800117F11 /* FoundationErrors.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = FoundationErrors.h;
+		path = /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS3.0.sdk/System/Library/Frameworks/Foundation.framework/Headers/FoundationErrors.h;
+		sourceTree = "<absolute>";
+	};
+	5AD2E322102D876800117F11 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AD2E323102D876800117F11 /* NSArray.h */;
+		name = "NSArray.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 685;
+		vrLoc = 0;
+	};
+	5AD2E323102D876800117F11 /* NSArray.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = NSArray.h;
+		path = /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS3.0.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSArray.h;
+		sourceTree = "<absolute>";
+	};
+	5AD2E324102D876800117F11 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AD2E325102D876800117F11 /* NSHTTPCookie.h */;
+		name = "NSHTTPCookie.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 561;
+		vrLoc = 0;
+	};
+	5AD2E325102D876800117F11 /* NSHTTPCookie.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = NSHTTPCookie.h;
+		path = /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS3.0.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSHTTPCookie.h;
+		sourceTree = "<absolute>";
+	};
+	5AD2E326102D876800117F11 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AD2E327102D876800117F11 /* NSHTTPCookieStorage.h */;
+		name = "NSHTTPCookieStorage.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 770;
+		vrLoc = 0;
+	};
+	5AD2E327102D876800117F11 /* NSHTTPCookieStorage.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = NSHTTPCookieStorage.h;
+		path = /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS3.0.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSHTTPCookieStorage.h;
+		sourceTree = "<absolute>";
+	};
+	5AD2E328102D876800117F11 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AD2E329102D876800117F11 /* NSIndexPath.h */;
+		name = "NSIndexPath.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 705;
+		vrLoc = 0;
+	};
+	5AD2E329102D876800117F11 /* NSIndexPath.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = NSIndexPath.h;
+		path = /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS3.0.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSIndexPath.h;
+		sourceTree = "<absolute>";
+	};
+	5AD2E32A102D876800117F11 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AD2E32B102D876800117F11 /* NSIndexSet.h */;
+		name = "NSIndexSet.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 1036;
+		vrLoc = 0;
+	};
+	5AD2E32B102D876800117F11 /* NSIndexSet.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = NSIndexSet.h;
+		path = /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS3.0.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSIndexSet.h;
+		sourceTree = "<absolute>";
+	};
+	5AD2E32C102D876800117F11 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AD2E32D102D876800117F11 /* NSInvocation.h */;
+		name = "NSInvocation.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 508;
+		vrLoc = 0;
+	};
+	5AD2E32D102D876800117F11 /* NSInvocation.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = NSInvocation.h;
+		path = /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS3.0.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSInvocation.h;
+		sourceTree = "<absolute>";
+	};
+	5AD2E32E102D876800117F11 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AD2E32F102D876800117F11 /* NSKeyValueCoding.h */;
+		name = "NSKeyValueCoding.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 1345;
+		vrLoc = 0;
+	};
+	5AD2E32F102D876800117F11 /* NSKeyValueCoding.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = NSKeyValueCoding.h;
+		path = /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS3.0.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSKeyValueCoding.h;
+		sourceTree = "<absolute>";
+	};
+	5AD2E330102D876800117F11 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AD2E331102D876800117F11 /* NSKeyedArchiver.h */;
+		name = "NSKeyedArchiver.h: 12";
+		rLen = 0;
+		rLoc = 317;
+		rType = 0;
+		vrLen = 667;
+		vrLoc = 0;
+	};
+	5AD2E331102D876800117F11 /* NSKeyedArchiver.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = NSKeyedArchiver.h;
+		path = /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS3.0.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSKeyedArchiver.h;
+		sourceTree = "<absolute>";
+	};
+	5AD2E333102D876800117F11 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AD2E334102D876800117F11 /* CFHost.h */;
+		name = "CFHost.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 498;
+		vrLoc = 0;
+	};
+	5AD2E334102D876800117F11 /* CFHost.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = CFHost.h;
+		path = /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS3.0.sdk/System/Library/Frameworks/CFNetwork.framework/Headers/CFHost.h;
+		sourceTree = "<absolute>";
+	};
+	5AD2E34B102D89C000117F11 /* SpotComAppDelegate.m:23 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 1D3623250D0F684500981E51 /* SpotComAppDelegate.m */;
+		functionName = "-applicationDidFinishLaunching:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 23;
+		location = SpotCom;
+		modificationTime = 282395900.634702;
+		state = 2;
+	};
+	5AD2E372102D8BCC00117F11 /* SpotComViewController.mm:163 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 28D7ACF70DDB3853001CB0EB /* SpotComViewController.mm */;
+		functionName = "-stream:handleEvent:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 163;
+		location = SpotCom;
+		modificationTime = 282395900.634712;
+		state = 2;
+	};
+	5AD2E374102D8BCF00117F11 /* SpotComViewController.mm:154 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 28D7ACF70DDB3853001CB0EB /* SpotComViewController.mm */;
+		functionName = "-stream:handleEvent:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 154;
+		location = SpotCom;
+		modificationTime = 282395900.634723;
+		state = 2;
+	};
+	5ADAF5B6109B29CE0026D5F7 /* SpotComViewController.mm:515 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-connectionDidFinishLoading:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 515;
+		location = Skreeky;
+		modificationTime = 282395900.635722;
+		state = 2;
+	};
+	5ADAF5DB109B2C580026D5F7 /* SpotComViewController.mm:577 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-sendHttpRequest::";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 577;
+		location = Skreeky;
+		modificationTime = 282395900.63574;
+		state = 2;
+	};
+	5ADAF5DD109B2C730026D5F7 /* SpotComViewController.mm:407 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-process:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 407;
+		location = Skreeky;
+		modificationTime = 282395900.63576;
+		state = 2;
+	};
+	5ADAF5E2109B2D210026D5F7 /* SpotComViewController.mm:546 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-connectionDidFinishLoading:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 546;
+		location = Skreeky;
+		modificationTime = 282395900.635776;
+		state = 2;
+	};
+	5ADB241810C9775800D5B495 /* PlistBookmark */ = {
+		isa = PlistBookmark;
+		fRef = 8D1107310486CEB800E47090 /* SpotCom-Info.plist */;
+		fallbackIsa = PBXBookmark;
+		isK = 0;
+		kPath = (
+			LSRequiresIPhoneOS,
+		);
+		name = "/Developer/Examples/iPhone/SpotCom/SpotCom-Info.plist";
+		rLen = 0;
+		rLoc = 2147483647;
+	};
+	5AE7DDCB10AD6557004D3E72 /* AudioUrlPlayer.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {731, 434}}";
+			sepNavSelRange = "{244, 0}";
+			sepNavVisRange = "{0, 619}";
+		};
+	};
+	5AE7DDCC10AD6557004D3E72 /* AudioUrlPlayer.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {930, 1232}}";
+			sepNavSelRange = "{1722, 0}";
+			sepNavVisRange = "{755, 1208}";
+			sepNavWindowFrame = "{{176, 357}, {862, 549}}";
+		};
+	};
+	5AE7DDD410AD665B004D3E72 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5A507E42102F4EAB00423B56 /* CAStreamBasicDescription.h */;
+		name = "CAStreamBasicDescription.h: 11";
+		rLen = 0;
+		rLoc = 425;
+		rType = 0;
+		vrLen = 1674;
+		vrLoc = 0;
+	};
+	5AE7DDD510AD665B004D3E72 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5A507FF1102F5EC300423B56 /* Base64.h */;
+		name = "Base64.h: 16";
+		rLen = 0;
+		rLoc = 222;
+		rType = 0;
+		vrLen = 299;
+		vrLoc = 0;
+	};
+	5AE7DDE110AD665B004D3E72 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AE7DDCB10AD6557004D3E72 /* AudioUrlPlayer.h */;
+		name = "AudioUrlPlayer.h: 13";
+		rLen = 0;
+		rLoc = 214;
+		rType = 0;
+		vrLen = 223;
+		vrLoc = 0;
+	};
+	5AE7DDE710AD665B004D3E72 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AE7DDCC10AD6557004D3E72 /* AudioUrlPlayer.m */;
+		name = "AudioUrlPlayer.m: 17";
+		rLen = 0;
+		rLoc = 2693;
+		rType = 0;
+		vrLen = 250;
+		vrLoc = 0;
+	};
+	5AE7DDF110AD66CE004D3E72 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AE7DDCB10AD6557004D3E72 /* AudioUrlPlayer.h */;
+		name = "AudioUrlPlayer.h: 14";
+		rLen = 0;
+		rLoc = 244;
+		rType = 0;
+		vrLen = 619;
+		vrLoc = 0;
+	};
+	5AE7DE2D10AD6D7E004D3E72 /* AudioRecorder.mm:148 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507E39102F4DBB00423B56 /* AudioRecorder.mm */;
+		functionName = "AQRecorder::SetupAudioFormat(UInt32 inFormatID)";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 148;
+		location = Skreeky;
+		modificationTime = 282395900.635832;
+		state = 2;
+	};
+	5AE7DE3110AD6DAF004D3E72 /* PBXBookmark */ = {
+		isa = PBXBookmark;
+		fRef = 5A9923C9106D44CE006BD8B9 /* 090910_Full_Icon_60x60.png */;
+	};
+	5AE7DE5C10AD6EE3004D3E72 /* PBXBookmark */ = {
+		isa = PBXBookmark;
+		fRef = 5A2A7FAB10663B1F00C19F87 /* Icon.png */;
+	};
+	5AEBE48610CBD630008B82F1 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5A507E38102F4DBB00423B56 /* AudioRecorder.h */;
+		name = "AudioRecorder.h: 26";
+		rLen = 0;
+		rLoc = 652;
+		rType = 0;
+		vrLen = 1717;
+		vrLoc = 401;
+	};
+	5AEBE49A10CBD663008B82F1 /* SpotComViewController.mm:119 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-stop:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 119;
+		location = Skreeky;
+		modificationTime = 282395900.636027;
+		state = 2;
+	};
+	5AEBE49C10CBD685008B82F1 /* SpotComViewController.mm:609 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-timerAudioLimitReached:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 609;
+		location = Skreeky;
+		modificationTime = 282395900.63605;
+		state = 2;
+	};
+	5AEBEA2F10558FD900EF130F /* SpotComAppDelegate.mm:46 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507ECB102F56BF00423B56 /* SpotComAppDelegate.mm */;
+		functionName = "-locationManager:didUpdateToLocation:fromLocation:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 46;
+		location = SpotCom;
+		modificationTime = 282395900.635343;
+		state = 2;
+	};
+	5AEBEA581055907500EF130F /* SpotComViewController.mm:299 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-process:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 299;
+		location = Skreeky;
+		modificationTime = 282395900.635353;
+		state = 2;
+	};
+	5AF23F5B102DB08700C7AC23 /* SpotComViewController.mm:223 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 28D7ACF70DDB3853001CB0EB /* SpotComViewController.mm */;
+		functionName = "-process:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 223;
+		location = SpotCom;
+		modificationTime = 282395900.63485;
+		state = 2;
+	};
+	5AF23F6D102DB1C700C7AC23 /* SpotComViewController.mm:245 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 28D7ACF70DDB3853001CB0EB /* SpotComViewController.mm */;
+		functionName = "-connection:didReceiveData:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 245;
+		location = SpotCom;
+		modificationTime = 282395900.634871;
+		state = 2;
+	};
+	5AF23FB3102DBFA000C7AC23 /* SpotComViewController.mm:270 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 28D7ACF70DDB3853001CB0EB /* SpotComViewController.mm */;
+		functionName = "-connectionDidFinishLoading:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 270;
+		location = SpotCom;
+		modificationTime = 282395900.634882;
+		state = 2;
+	};
+	5AF23FB9102DBFA200C7AC23 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5AF23FBA102DBFA200C7AC23 /* AudioServices.h */;
+		name = "AudioServices.h: 213";
+		rLen = 75;
+		rLoc = 9295;
+		rType = 0;
+		vrLen = 1456;
+		vrLoc = 8560;
+	};
+	5AF23FBA102DBFA200C7AC23 /* AudioServices.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = AudioServices.h;
+		path = /Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator3.0.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioServices.h;
+		sourceTree = "<absolute>";
+	};
+	5AF23FCA102DC13300C7AC23 /* SpotComViewController.mm:274 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 28D7ACF70DDB3853001CB0EB /* SpotComViewController.mm */;
+		functionName = "-connectionDidFinishLoading:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 274;
+		location = SpotCom;
+		modificationTime = 282395900.6349;
+		state = 2;
+	};
+	5AF23FD5102DC1D500C7AC23 /* SpotComViewController.mm:297 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 28D7ACF70DDB3853001CB0EB /* SpotComViewController.mm */;
+		functionName = "-connectionDidFinishLoading:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 297;
+		location = SpotCom;
+		modificationTime = 282395900.634919;
+		state = 2;
+	};
+	5AF23FE2102DC29100C7AC23 /* SpotComViewController.mm:283 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 28D7ACF70DDB3853001CB0EB /* SpotComViewController.mm */;
+		functionName = "-connectionDidFinishLoading:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 283;
+		location = SpotCom;
+		modificationTime = 282395900.63493;
+		state = 2;
+	};
+	5AF2400E102DC60600C7AC23 /* SpotComViewController.mm:300 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 28D7ACF70DDB3853001CB0EB /* SpotComViewController.mm */;
+		functionName = "MyAudioServicesSystemSoundCompletionProc()";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 300;
+		location = SpotCom;
+		modificationTime = 282395900.634949;
+		state = 2;
+	};
+	5AFB1ADF10597F060042C9C3 /* SpotComViewController.mm:305 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-process:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 305;
+		location = Skreeky;
+		modificationTime = 282395900.635424;
+		state = 2;
+	};
+	5AFB1AF1105980760042C9C3 /* SpotComViewController.mm:359 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-process:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 359;
+		location = Skreeky;
+		modificationTime = 282395900.635442;
+		state = 2;
+	};
+	5AFB1AFA105980F60042C9C3 /* SpotComViewController.mm:633 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 5A507EB4102F547B00423B56 /* SpotComViewController.mm */;
+		functionName = "-timerFireMethod:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 633;
+		location = Skreeky;
+		modificationTime = 282395900.635453;
+		state = 2;
+	};
+	8D1107310486CEB800E47090 /* SpotCom-Info.plist */ = {
+		uiCtxt = {
+			sepNavWindowFrame = "{{61, 173}, {677, 554}}";
+		};
+	};
+}

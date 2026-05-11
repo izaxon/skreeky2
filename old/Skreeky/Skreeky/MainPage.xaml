@@ -1,0 +1,279 @@
+﻿<phone:PhoneApplicationPage xmlns:my="clr-namespace:Microsoft.Advertising.Mobile.UI;assembly=Microsoft.Advertising.Mobile.UI"
+                            x:Class="Skreeky.MainPage"
+                            xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                            xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                            xmlns:phone="clr-namespace:Microsoft.Phone.Controls;assembly=Microsoft.Phone"
+                            xmlns:shell="clr-namespace:Microsoft.Phone.Shell;assembly=Microsoft.Phone"
+                            xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+                            xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+                            FontFamily="{StaticResource PhoneFontFamilyNormal}"
+                            FontSize="{StaticResource PhoneFontSizeNormal}"
+                            Foreground="{StaticResource PhoneForegroundBrush}"
+                            SupportedOrientations="Portrait"
+                            Orientation="Portrait"
+                            mc:Ignorable="d"
+                            d:DesignWidth="480"
+                            d:DesignHeight="696"
+                            shell:SystemTray.IsVisible="True"
+                            xmlns:local="clr-namespace:Skreeky"
+                            xmlns:lib="clr-namespace:SkreekyLib;assembly=SkreekyLib"
+                            Loaded="PhoneApplicationPage_Loaded">
+
+    <phone:PhoneApplicationPage.Resources>
+        <local:AppSettings x:Key="appSettings" />
+        <lib:SkreekyClient x:Key="sc" />
+        <Storyboard x:Name="PhotoStoryboard">
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetProperty="(FrameworkElement.Height)"
+                                           Storyboard.TargetName="buttonPhoto">
+                <EasingDoubleKeyFrame KeyTime="0"
+                                      Value="0" />
+                <EasingDoubleKeyFrame KeyTime="0:0:1"
+                                      Value="320" />
+            </DoubleAnimationUsingKeyFrames>
+            <ObjectAnimationUsingKeyFrames Storyboard.TargetProperty="(UIElement.Visibility)"
+                                           Storyboard.TargetName="imagePhoto">
+                <DiscreteObjectKeyFrame KeyTime="0">
+                    <DiscreteObjectKeyFrame.Value>
+                        <Visibility>Visible</Visibility>
+                    </DiscreteObjectKeyFrame.Value>
+                </DiscreteObjectKeyFrame>
+            </ObjectAnimationUsingKeyFrames>
+        </Storyboard>
+        <Storyboard x:Name="PhotoStoryboardReverse">
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetProperty="(FrameworkElement.Height)"
+                                           Storyboard.TargetName="buttonPhoto">
+                <EasingDoubleKeyFrame KeyTime="0"
+                                      Value="320" />
+                <EasingDoubleKeyFrame KeyTime="0:0:1"
+                                      Value="0" />
+            </DoubleAnimationUsingKeyFrames>
+            <ObjectAnimationUsingKeyFrames Storyboard.TargetProperty="(UIElement.Visibility)"
+                                           Storyboard.TargetName="imagePhoto">
+                <DiscreteObjectKeyFrame KeyTime="0">
+                    <DiscreteObjectKeyFrame.Value>
+                        <Visibility>Visible</Visibility>
+                    </DiscreteObjectKeyFrame.Value>
+                </DiscreteObjectKeyFrame>
+            </ObjectAnimationUsingKeyFrames>
+        </Storyboard>
+    </phone:PhoneApplicationPage.Resources>
+
+    <phone:PhoneApplicationPage.ApplicationBar>
+        <shell:ApplicationBar IsVisible="True">
+            <shell:ApplicationBar.Buttons>
+                <shell:ApplicationBarIconButton IconUri="images/appbar.minus.rest.png"
+                                                Text="minus"
+                                                x:Name="buttonMinus2"
+                                                Click="buttonMinus2_Click" />
+                <shell:ApplicationBarIconButton IconUri="images/appbar.add.rest.png"
+                                                Text="plus"
+                                                x:Name="buttonAdd"
+                                                Click="buttonAdd_Click" />
+                <shell:ApplicationBarIconButton IconUri="images/appbar.feature.settings.rest.png"
+                                                Text="settings"
+                                                x:Name="buttonSettings"
+                                                Click="buttonSettings_Click" />
+            </shell:ApplicationBar.Buttons>
+            <shell:ApplicationBar.MenuItems>
+                <!--<shell:ApplicationBarMenuItem Text="settings" x:Name="menuSettings" Click="menuSettings_Click" />-->
+                <!--<shell:ApplicationBarMenuItem Text="reset" x:Name="menuReset" Click="menuReset_Click" />-->
+                <shell:ApplicationBarMenuItem Text="news"
+                                              x:Name="menuNews"
+                                              Click="menuNews_Click" />
+                <shell:ApplicationBarMenuItem Text="help"
+                                              x:Name="menuHelp"
+                                              Click="menuHelp_Click" />
+                <shell:ApplicationBarMenuItem Text="about"
+                                              x:Name="menuAbout"
+                                              Click="menuAbout_Click" />
+            </shell:ApplicationBar.MenuItems>
+        </shell:ApplicationBar>
+    </phone:PhoneApplicationPage.ApplicationBar>
+
+    <!--LayoutRoot contains the root grid where all other page content is placed-->
+    <Grid x:Name="LayoutRoot"
+          Background="Transparent">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <ProgressBar Grid.Row="0"
+                     x:Name="progressBar"
+                     IsIndeterminate="True"
+                     VerticalAlignment="Top"
+                     Visibility="Collapsed" />
+        <!--TitlePanel contains the name of the application and page title-->
+        <StackPanel x:Name="TitlePanel"
+                    Grid.Row="1"
+                    Margin="24,24,0,12">
+            <TextBlock x:Name="ApplicationTitle"
+                       Text="SKREEKY"
+                       Style="{StaticResource PhoneTextNormalStyle}" />
+            <TextBlock x:Name="PageTitle"
+                       Text="talk"
+                       Margin="-3,-8,0,0"
+                       Style="{StaticResource PhoneTextTitle1Style}" />
+        </StackPanel>
+        <!--ContentPanel - place additional content here-->
+        <Grid x:Name="ContentGrid"
+              Grid.Row="2">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+            <MediaElement Grid.Row="3"
+                          AutoPlay="True"
+                          HorizontalAlignment="Left"
+                          Name="mediaElement1"
+                          VerticalAlignment="Bottom"
+                          BufferingTime="00:00:05"
+                          Visibility="Collapsed"
+                          MediaOpened="mediaElement1_MediaOpened" />
+            <!--<Button Grid.Row="2" VerticalAlignment="Center" ClickMode="Hover" Content="TALK" Width="240" Height="140" Name="buttonTalk" MouseLeftButtonDown="buttonTalk_MouseLeftButtonDown" MouseLeftButtonUp="buttonTalk_MouseLeftButtonUp" VerticalContentAlignment="Center" 
+                    IsEnabled="{Binding Source={StaticResource sc}, Path=CanTalk, Mode=OneWay}" 
+                    FontSize="29.333"/>-->
+            <Button Grid.Row="2"
+                    VerticalAlignment="Center"
+                    ClickMode="Hover"
+                    Content="TALK"
+                    Width="240"
+                    Height="140"
+                    Name="buttonTalk"
+                    IsEnabled="False"
+                    MouseLeftButtonDown="buttonTalk_MouseLeftButtonDown"
+                    MouseLeftButtonUp="buttonTalk_MouseLeftButtonUp"
+                    VerticalContentAlignment="Center"
+                    FontSize="29.333" />
+            <Button Grid.Row="2"
+                    x:Name="buttonPhoto"
+                    BorderThickness="0"
+                    Padding="0"
+                    Margin="0"
+                    Click="imagePhoto_Click">
+                <Image x:Name="imagePhoto"
+                       Source="SplashScreenImage.jpg"
+                       Width="Auto"
+                       Visibility="Collapsed"
+                       Height="320"
+                       Stretch="Uniform" />
+            </Button>
+            <StackPanel Orientation="Vertical"
+                        Grid.Row="0"
+                        HorizontalAlignment="Stretch">
+                <my:AdControl  ApplicationId="ff1f34b2-cfeb-4b1d-9c7e-e68b0310af15"
+                               x:Name="adControl1"
+                               Visibility="Collapsed"
+                               Height="80"
+                               Width="480" />
+                <TextBlock Text="channel"
+                           Margin="4,0,0,0"
+                           Style="{StaticResource PhoneTextAccentStyle}" />
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+                    <TextBlock x:Name="textBlockChannel"
+                               Text="ALL"
+                               Style="{StaticResource PhoneTextLargeStyle}"
+                               VerticalAlignment="Center" />
+                    <!--<Grid Grid.Column="1">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="*"/>
+                        </Grid.ColumnDefinitions>
+                        <Button x:Name="buttonPlus" Content="+" FontFamily="Segoe WP Bold" Grid.Column="0" Width="80" Click="buttonPlus_Click" Height="80" />
+                        <Button x:Name="buttonMinus" Content="-" FontFamily="Segoe WP Bold" Grid.Column="1" Width="80" Click="buttonMinus_Click" Height="80" />
+                    </Grid>-->
+                </Grid>
+                <!--<CheckBox x:Name="checkBoxLanguageFilter" Content="Language filter" Checked="checkBoxLanguageFilter_Checked" Unchecked="checkBoxLanguageFilter_Unchecked" HorizontalAlignment="Right" />-->
+            </StackPanel>
+            <StackPanel Orientation="Vertical"
+                        Grid.Row="1">
+                <TextBlock Text="range"
+                           Margin="4,0,0,0"
+                           Style="{StaticResource PhoneTextAccentStyle}" />
+                <TextBlock Grid.Column="0"
+                           x:Name="textBlockRange"
+                           Text="{Binding Source={StaticResource appSettings}, Path=RangeText, Mode=OneWay}"
+                           Style="{StaticResource PhoneTextLargeStyle}"
+                           VerticalAlignment="Center"
+                           Width="Auto" />
+                <!--<Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="2*" />
+                    </Grid.ColumnDefinitions>
+                    <TextBlock Grid.Column="0" x:Name="textBlockRange" Text="∞" Style="{StaticResource PhoneTextLargeStyle}" VerticalAlignment="Center" Width="Auto" />
+                    <Slider Grid.Column="1" x:Name="sliderRange" Maximum="100" Value="100" LargeChange="10" SmallChange="1" ValueChanged="sliderRange_ValueChanged" VerticalAlignment="Center" Margin="0,0,24,0"></Slider>
+                </Grid>-->
+            </StackPanel>
+            <Grid Name="StatusGrid"
+                  Grid.Row="3"
+                  Margin="4">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="*" />
+                    <RowDefinition Height="*" />
+                    <RowDefinition Height="*" />
+                    <RowDefinition Height="*" />
+                    <RowDefinition Height="*" />
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="2*" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="2*" />
+                    <ColumnDefinition Width="3*" />
+                </Grid.ColumnDefinitions>
+                <!--<TextBlock Grid.Row="0" Text="Channel:" Margin="0,0,8,0" Style="{StaticResource PhoneTextSmallStyle}" />-->
+                <TextBlock Grid.Row="0"
+                           Text="Peers:"
+                           Margin="0,0,8,0"
+                           Style="{StaticResource PhoneTextAccentStyle}" />
+                <TextBlock Grid.Row="1"
+                           Text="Total:"
+                           Margin="0,0,8,0"
+                           Style="{StaticResource PhoneTextAccentStyle}" />
+                <TextBlock Grid.Row="0"
+                           Grid.Column="2"
+                           Text="Status:"
+                           Margin="0,0,8,0"
+                           Style="{StaticResource PhoneTextAccentStyle}" />
+                <TextBlock Grid.Row="1"
+                           Grid.Column="2"
+                           Text="Messages:"
+                           Margin="0,0,8,0"
+                           Style="{StaticResource PhoneTextAccentStyle}" />
+                <!--<TextBlock Grid.Row="2" Grid.Column="2" Text="Range:"  Margin="0,0,8,0" Style="{StaticResource PhoneTextAccentStyle}" />-->
+                <!--<TextBlock Grid.Row="0" Grid.Column="1" Name="statusChannel" Text="-" Style="{StaticResource PhoneTextAccentStyle}" />-->
+                <TextBlock Grid.Row="0"
+                           Grid.Column="1"
+                           x:Name="statusPeers"
+                           Text="-"
+                           Style="{StaticResource PhoneTextAccentStyle}" />
+                <TextBlock Grid.Row="1"
+                           Grid.Column="1"
+                           x:Name="statusTotal"
+                           Text="-"
+                           Style="{StaticResource PhoneTextAccentStyle}" />
+                <!--<TextBlock Grid.Row="0" Grid.Column="1" Text="{Binding Source={StaticResource sc}, Path=Peers, Mode=OneWay}" Style="{StaticResource PhoneTextAccentStyle}" />
+                <TextBlock Grid.Row="1" Grid.Column="1" Text="{Binding Source={StaticResource sc}, Path=TotalUsers, Mode=OneWay}" Style="{StaticResource PhoneTextAccentStyle}" />-->
+                <TextBlock Grid.Row="0"
+                           Grid.Column="3"
+                           x:Name="statusText"
+                           Text="-"
+                           Style="{StaticResource PhoneTextAccentStyle}" />
+                <TextBlock Grid.Row="1"
+                           Grid.Column="3"
+                           x:Name="statusMessages"
+                           Text="-"
+                           Style="{StaticResource PhoneTextAccentStyle}" />
+                <!--<TextBlock Grid.Row="2" Grid.Column="3" Text="{Binding Source={StaticResource appSettings}, Path=RangeText, Mode=OneWay}" Style="{StaticResource PhoneTextSmallStyle}" />-->
+            </Grid>
+        </Grid>
+    </Grid>
+</phone:PhoneApplicationPage>

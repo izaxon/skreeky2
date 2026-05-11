@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string-array name="channels">
+<item>ALL</item>
+<item>DATING</item>
+<item>CH1</item>
+<item>CH2</item>
+<item>CH3</item>
+<item>CH4</item>
+<item>CH5</item>
+
+</string-array>
+</resources>

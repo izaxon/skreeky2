@@ -1,0 +1,78 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="Skreeky.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="BaseUrl" Type="System.String" Scope="User">
+      <Value Profile="(Default)">http://skreeky.com/SpotComWS/files/</Value>
+    </Setting>
+    <Setting Name="ServerPort" Type="System.Int32" Scope="User">
+      <Value Profile="(Default)">81</Value>
+    </Setting>
+    <Setting Name="QueueName" Type="System.String" Scope="User">
+      <Value Profile="(Default)">.\Private$\spotcom</Value>
+    </Setting>
+    <Setting Name="LogFile" Type="System.String" Scope="User">
+      <Value Profile="(Default)">c:\temp\SpotComLog.txt</Value>
+    </Setting>
+    <Setting Name="LogLevel" Type="System.Int32" Scope="User">
+      <Value Profile="(Default)">1</Value>
+    </Setting>
+    <Setting Name="ServerAddress" Type="System.String" Scope="User">
+      <Value Profile="(Default)">skreeky.com</Value>
+    </Setting>
+    <Setting Name="ServiceUrl" Type="System.String" Scope="User">
+      <Value Profile="(Default)">http://skreeky.com/SpotComWS/Service1.asmx</Value>
+    </Setting>
+    <Setting Name="ShowWelcomeMessage" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">False</Value>
+    </Setting>
+    <Setting Name="WelcomeMessageText" Type="System.String" Scope="User">
+      <Value Profile="(Default)">Welcome Skreeky User!</Value>
+    </Setting>
+    <Setting Name="UseCompressor" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">False</Value>
+    </Setting>
+    <Setting Name="AudioFilesPath" Type="System.String" Scope="User">
+      <Value Profile="(Default)">C:\inetpub\vhosts\default\htdocs\SpotComWS\files</Value>
+    </Setting>
+    <Setting Name="RunRules" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">False</Value>
+    </Setting>
+    <Setting Name="RulesFile" Type="System.String" Scope="User">
+      <Value Profile="(Default)">c:\temp\rules.xml</Value>
+    </Setting>
+    <Setting Name="StatisticsOn" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">False</Value>
+    </Setting>
+    <Setting Name="StatisticsPath" Type="System.String" Scope="User">
+      <Value Profile="(Default)">C:\inetpub\vhosts\default\htdocs\stat.htm</Value>
+    </Setting>
+    <Setting Name="LimitALLChannel" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">False</Value>
+    </Setting>
+    <Setting Name="FileStatisticsPath" Type="System.String" Scope="User">
+      <Value Profile="(Default)">c:\temp</Value>
+    </Setting>
+    <Setting Name="ServerPort2" Type="System.Int32" Scope="User">
+      <Value Profile="(Default)">443</Value>
+    </Setting>
+    <Setting Name="StatisticsPath2" Type="System.String" Scope="User">
+      <Value Profile="(Default)">c:\inetpub\stat.txt</Value>
+    </Setting>
+    <Setting Name="UseFFMPEG" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">False</Value>
+    </Setting>
+    <Setting Name="SkreekyDatabaseConnectionString" Type="System.String" Scope="User">
+      <Value Profile="(Default)">Data Source=ISAKSSON\SQLEXPRESS;Initial Catalog=SkreekyDatabase;Integrated Security=True</Value>
+    </Setting>
+    <Setting Name="UseDatabase" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">False</Value>
+    </Setting>
+    <Setting Name="BlockCounterLimit" Type="System.Int32" Scope="User">
+      <Value Profile="(Default)">20</Value>
+    </Setting>
+    <Setting Name="BlockTimeLimit" Type="System.TimeSpan" Scope="User">
+      <Value Profile="(Default)">00:02:00</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>

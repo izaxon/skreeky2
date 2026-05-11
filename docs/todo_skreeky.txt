@@ -1,0 +1,47 @@
+https://graph.facebook.com/oauth/authorize?client_id=133028176710669&redirect_uri=http://www.skreeky.com&display=touch
+
+1. Skapa Skreeky Facebook web site, som har redirect_uri-hanterare (fångar code).
+ done => testa att använda samma redirect_uri som i sdk för android och iPhone
+2. Testa autorization med ovanstående länk från winmo-app.
+ done
+3. Lägg till username, password för facebook i winmo-app.
+ done => via dialog = webbsida
+4. Prova inloggning och lista friends.
+ done
+5. Fixa läsning av json-format. http://json.codeplex.com/
+ wait
+6. Fixa inläsning av friends i iPhone, skicka till server
+ done
+7. Fixa så att facebook sdk fungerar i android
+8. Byt redirect_uri i winmo, testa, ok?
+ done, gick inte att få att fungera...pga begränsningar i webbrowser-kontrollen i WinMo?
+*9. Kolla, debugga och lägg upp server live.
+
+
+https://graph.facebook.com/oauth/access_token?type=client_cred&client_id=133028176710669&client_secret=4fb02ffbd4782a8eb2ab1724714a78a5
+
+https://graph.facebook.com/oauth/access_token?client_id=133028176710669&redirect_uri=http://www.example.com/oauth_redirect&client_secret=4fb02ffbd4782a8eb2ab1724714a78a5&code=2.QU1hqtx5YyJ3pqBIjDYn_g__.3600.1275825600-620093554%7CuFtd-rvl4IUCi_nq217-PjIrhRM.
+
+https://graph.facebook.com/oauth/access_token?client_id=133028176710669&redirect_uri=http://skreeky.com/SWS&client_secret=4fb02ffbd4782a8eb2ab1724714a78a5&code=2.QU1hqtx5YyJ3pqBIjDYn_g__.3600.1275825600-620093554%7CuFtd-rvl4IUCi_nq217-PjIrhRM.
+
+
+Successful login via skreeky.com/SWS
+------------------------------------
+https://ssl.facebook.com/login.php?api_key=b9e91acbf024318969072f420d11efe5&display=wap&cancel=https://graph.facebook.com/oauth/authorize_cancel?client_id=133028176710669&redirect_uri=http%253A%252F%252Fskreeky.com%252FSWS&display=wap&type=web_server&skip_api_login=1&fbconnect=1&next=https://m.facebook.com/connect/uiserver.php?client_id=133028176710669&redirect_uri=http%253A%252F%252Fskreeky.com%252FSWS&display=wap&next=https%253A%252F%252Fgraph.facebook.com%252Foauth%252Fauthorize_success%253Fclient_id%253D133028176710669%2526redirect_uri%253Dhttp%25253A%25252F%25252Fskreeky.com%25252FSWS%2526display%253Dwap%2526type%253Dweb_server&cancel_url=https%253A%252F%252Fgraph.facebook.com%252Foauth%252Fauthorize=
+https://login.facebook.com/login.php?login_attempt=1&fbconnect=1&display=wap&next=https://m.facebook.com/connect/uiserver.php?client_id=133028176710669&redirect_uri=http%253A%252F%252Fskreeky.com%252FSWS&display=wap&next=https%253A%252F%252Fgraph.facebook.com%252Foauth%252Fauthorize_success%253Fclient_id%253D133028176710669%2526redirect_uri%253Dhttp%25253A%25252F%25252Fskreeky.com%25252FSWS%2526display%253Dwap%2526type%253Dweb_server&cancel_url=https%253A%252F%252Fgraph.facebook.com%252Foauth%252Fauthorize_cancel%253Fclient_id%253D133028176710669%2526redirect_uri%253Dhttp%25253A%25252F%25252Fskreeky.com%25252FSWS%2526display%253Dwap%2526type%253Dweb_server&fbconnect=1&return_session=1&app_id=1330281767106=
+https://login.facebook.com/login.php?login_attempt=1&fbconnect=1&display=wap&next=https://m.facebook.com/connect/uiserver.php?client_id=133028176710669&redirect_uri=http%253A%252F%252Fskreeky.com%252FSWS&display=wap&next=https%253A%252F%252Fgraph.facebook.com%252Foauth%252Fauthorize_success%253Fclient_id%253D133028176710669%2526redirect_uri%253Dhttp%25253A%25252F%25252Fskreeky.com%25252FSWS%2526display%253Dwap%2526type%253Dweb_server&cancel_url=https%253A%252F%252Fgraph.facebook.com%252Foauth%252Fauthorize_cancel%253Fclient_id%253D133028176710669%2526redirect_uri%253Dhttp%25253A%25252F%25252Fskreeky.com%25252FSWS%2526display%253Dwap%2526type%253Dweb_server&fbconnect=1&return_session=1&app_id=1330281767106=
+https://graph.facebook.com/oauth/access_token?client_id=133028176710669&redirect_uri=http://skreeky.com/SWS&client_secret=4fb02ffbd4782a8eb2ab1724714a78a5&code=2.6i9P_VFtGJLK4r7HQhJZnA__.86400.1276290000-620093554|yX1az03UbrgeVJctAM_VXVOexjI.
+
+
+Login with wrong password via skreeky.com/SWS
+---------------------------------------------
+https://ssl.facebook.com/login.php?api_key=b9e91acbf024318969072f420d11efe5&display=wap&cancel=https://graph.facebook.com/oauth/authorize_cancel?client_id=133028176710669&redirect_uri=http%253A%252F%252Fskreeky.com%252FSWS&display=wap&type=web_server&skip_api_login=1&fbconnect=1&next=https://m.facebook.com/connect/uiserver.php?client_id=133028176710669&redirect_uri=http%253A%252F%252Fskreeky.com%252FSWS&display=wap&next=https%253A%252F%252Fgraph.facebook.com%252Foauth%252Fauthorize_success%253Fclient_id%253D133028176710669%2526redirect_uri%253Dhttp%25253A%25252F%25252Fskreeky.com%25252FSWS%2526display%253Dwap%2526type%253Dweb_server&cancel_url=https%253A%252F%252Fgraph.facebook.com%252Foauth%252Fauthorize=
+https://login.facebook.com/login.php?login_attempt=1&fbconnect=1&display=wap&next=https://m.facebook.com/connect/uiserver.php?client_id=133028176710669&redirect_uri=http%253A%252F%252Fskreeky.com%252FSWS&display=wap&next=https%253A%252F%252Fgraph.facebook.com%252Foauth%252Fauthorize_success%253Fclient_id%253D133028176710669%2526redirect_uri%253Dhttp%25253A%25252F%25252Fskreeky.com%25252FSWS%2526display%253Dwap%2526type%253Dweb_server&cancel_url=https%253A%252F%252Fgraph.facebook.com%252Foauth%252Fauthorize_cancel%253Fclient_id%253D133028176710669%2526redirect_uri%253Dhttp%25253A%25252F%25252Fskreeky.com%25252FSWS%2526display%253Dwap%2526type%253Dweb_server&fbconnect=1&return_session=1&app_id=1330281767106=
+
+Login test via fbconnect://success
+----------------------------------
+https://ssl.facebook.com/login.php?api_key=b9e91acbf024318969072f420d11efe5&display=wap&cancel=https://graph.facebook.com/oauth/authorize_cancel?client_id=133028176710669&redirect_uri=fbconnect%253A%252F%252Fsuccess&display=wap&type=web_server&skip_api_login=1&fbconnect=1&next=https://m.facebook.com/connect/uiserver.php?client_id=133028176710669&redirect_uri=fbconnect%253A%252F%252Fsuccess&display=wap&next=https%253A%252F%252Fgraph.facebook.com%252Foauth%252Fauthorize_success%253Fclient_id%253D133028176710669%2526redirect_uri%253Dfbconnect%25253A%25252F%25252Fsuccess%2526display%253Dwap%2526type%253Dweb_server&cancel_url=https%253A%252F%252Fgraph.facebook.com%252Foauth%252Fauthorize_cancel%253Fclient_id%2=
+https://login.facebook.com/login.php?login_attempt=1&fbconnect=1&display=wap&next=https://m.facebook.com/connect/uiserver.php?client_id=133028176710669&redirect_uri=fbconnect%253A%252F%252Fsuccess&display=wap&next=https%253A%252F%252Fgraph.facebook.com%252Foauth%252Fauthorize_success%253Fclient_id%253D133028176710669%2526redirect_uri%253Dfbconnect%25253A%25252F%25252Fsuccess%2526display%253Dwap%2526type%253Dweb_server&cancel_url=https%253A%252F%252Fgraph.facebook.com%252Foauth%252Fauthorize_cancel%253Fclient_id%253D133028176710669%2526redirect_uri%253Dfbconnect%25253A%25252F%25252Fsuccess%2526display%253Dwap%2526type%253Dweb_server&fbconnect=1&return_session=1&app_id=133028176710669&method=permissions.req
+https://login.facebook.com/login.php?login_attempt=1&fbconnect=1&display=wap&next=https://m.facebook.com/connect/uiserver.php?client_id=133028176710669&redirect_uri=fbconnect%253A%252F%252Fsuccess&display=wap&next=https%253A%252F%252Fgraph.facebook.com%252Foauth%252Fauthorize_success%253Fclient_id%253D133028176710669%2526redirect_uri%253Dfbconnect%25253A%25252F%25252Fsuccess%2526display%253Dwap%2526type%253Dweb_server&cancel_url=https%253A%252F%252Fgraph.facebook.com%252Foauth%252Fauthorize_cancel%253Fclient_id%253D133028176710669%2526redirect_uri%253Dfbconnect%25253A%25252F%25252Fsuccess%2526display%253Dwap%2526type%253Dweb_server&fbconnect=1&return_session=1&app_id=133028176710669&method=permissions.req=
+https://login.facebook.com/login.php?login_attempt=1&fbconnect=1&display=wap&next=https://m.facebook.com/connect/uiserver.php?client_id=133028176710669&redirect_uri=fbconnect%253A%252F%252Fsuccess&display=wap&next=https%253A%252F%252Fgraph.facebook.com%252Foauth%252Fauthorize_success%253Fclient_id%253D133028176710669%2526redirect_uri%253Dfbconnect%25253A%25252F%25252Fsuccess%2526display%253Dwap%2526type%253Dweb_server&cancel_url=https%253A%252F%252Fgraph.facebook.com%252Foauth%252Fauthorize_cancel%253Fclient_id%253D133028176710669%2526redirect_uri%253Dfbconnect%25253A%25252F%25252Fsuccess%2526display%253Dwap%2526type%253Dweb_server&fbconnect=1&return_session=1&app_id=133028176710669&method=permissions.req=
+=> then error in browser window

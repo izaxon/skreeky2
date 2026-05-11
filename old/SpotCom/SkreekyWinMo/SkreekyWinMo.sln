@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 10.00
+# Visual Studio 2008
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpotComClientMobile", "..\SpotComClientMobile\SpotComClientMobile.csproj", "{79EB47F8-218A-4050-BA0F-3AEDC20522E3}"
+EndProject
+Project("{B900F1C2-3D47-4FEC-85B3-04AAF18C3634}") = "SpotComClientMobileSetup", "..\SpotComClientMobile\SpotComClientMobileSetup\SpotComClientMobileSetup.vddproj", "{20E2E23C-1019-4474-8E30-D216552912BB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Izaxon.GPS", "..\SpotComClientMobile\Izaxon.GPS\Izaxon.GPS.csproj", "{909EC965-C211-4153-8D52-8BFF4EA3A1AE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{79EB47F8-218A-4050-BA0F-3AEDC20522E3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{79EB47F8-218A-4050-BA0F-3AEDC20522E3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{79EB47F8-218A-4050-BA0F-3AEDC20522E3}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{79EB47F8-218A-4050-BA0F-3AEDC20522E3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{79EB47F8-218A-4050-BA0F-3AEDC20522E3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{79EB47F8-218A-4050-BA0F-3AEDC20522E3}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{20E2E23C-1019-4474-8E30-D216552912BB}.Debug|Any CPU.ActiveCfg = Debug
+		{20E2E23C-1019-4474-8E30-D216552912BB}.Debug|Any CPU.Build.0 = Debug
+		{20E2E23C-1019-4474-8E30-D216552912BB}.Release|Any CPU.ActiveCfg = Release
+		{20E2E23C-1019-4474-8E30-D216552912BB}.Release|Any CPU.Build.0 = Release
+		{909EC965-C211-4153-8D52-8BFF4EA3A1AE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{909EC965-C211-4153-8D52-8BFF4EA3A1AE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{909EC965-C211-4153-8D52-8BFF4EA3A1AE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{909EC965-C211-4153-8D52-8BFF4EA3A1AE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

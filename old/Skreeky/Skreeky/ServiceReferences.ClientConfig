@@ -1,0 +1,16 @@
+﻿<configuration>
+    <system.serviceModel>
+        <bindings>
+            <basicHttpBinding>
+                <binding name="Service1Soap" maxBufferSize="2147483647" maxReceivedMessageSize="2147483647">
+                    <security mode="None" />
+                </binding>
+            </basicHttpBinding>
+        </bindings>
+        <client>
+            <endpoint address="http://skreeky.com/SpotComWS/Service1.asmx"
+                binding="basicHttpBinding" bindingConfiguration="Service1Soap"
+                contract="SkreekyWS.Service1Soap" name="Service1Soap" />
+        </client>
+    </system.serviceModel>
+</configuration>

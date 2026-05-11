@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSetClients" targetNamespace="http://tempuri.org/DataSetClients.xsd" xmlns:mstns="http://tempuri.org/DataSetClients.xsd" xmlns="http://tempuri.org/DataSetClients.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSetClients" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_DataSetName="DataSetClients" msprop:Generator_UserDSName="DataSetClients" msprop:EnableTableAdapterManager="true">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="DataTableClients" msprop:Generator_UserTableName="DataTableClients" msprop:Generator_RowDeletedName="DataTableClientsRowDeleted" msprop:Generator_TableClassName="DataTableClientsDataTable" msprop:Generator_RowChangedName="DataTableClientsRowChanged" msprop:Generator_RowClassName="DataTableClientsRow" msprop:Generator_RowChangingName="DataTableClientsRowChanging" msprop:Generator_RowEvArgName="DataTableClientsRowChangeEvent" msprop:Generator_RowEvHandlerName="DataTableClientsRowChangeEventHandler" msprop:Generator_TablePropName="DataTableClients" msprop:Generator_TableVarName="tableDataTableClients" msprop:Generator_RowDeletingName="DataTableClientsRowDeleting">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Name" msprop:Generator_UserColumnName="Name" msprop:Generator_ColumnPropNameInRow="Name" msprop:Generator_ColumnVarNameInTable="columnName" msprop:Generator_ColumnPropNameInTable="NameColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="IpAdress" msprop:Generator_UserColumnName="IpAdress" msprop:Generator_ColumnPropNameInRow="IpAdress" msprop:Generator_ColumnVarNameInTable="columnIpAdress" msprop:Generator_ColumnPropNameInTable="IpAdressColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Platform" msprop:Generator_UserColumnName="Platform" msprop:Generator_ColumnPropNameInRow="Platform" msprop:Generator_ColumnVarNameInTable="columnPlatform" msprop:Generator_ColumnPropNameInTable="PlatformColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Version" msprop:Generator_UserColumnName="Version" msprop:Generator_ColumnPropNameInRow="Version" msprop:Generator_ColumnVarNameInTable="columnVersion" msprop:Generator_ColumnPropNameInTable="VersionColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Filter" msprop:Generator_UserColumnName="Filter" msprop:Generator_ColumnPropNameInRow="Filter" msprop:Generator_ColumnVarNameInTable="columnFilter" msprop:Generator_ColumnPropNameInTable="FilterColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Radius" msprop:Generator_UserColumnName="Radius" msprop:Generator_ColumnPropNameInRow="Radius" msprop:Generator_ColumnVarNameInTable="columnRadius" msprop:Generator_ColumnPropNameInTable="RadiusColumn" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

@@ -1,0 +1,34 @@
+Skreeky Server
+--------------
+
+The Skreeky Server is the backend service that provides the Skreeky service to mobile clients.
+Skreeky server runs on one or several Windows Server machines and provides an API to mobile
+client apps. It also provides storage and distribution of audio clips, images and text to 
+the clients.
+
+Features
+- Receiving and converting audio clips
+- Receiving images and/or text messages
+- Storage (temporary or long-term) of exchanged audio clips
+- Extensive logging and diagnostics
+- Ability to route (a subset of) clients to any other Skreeky server
+- Listing of currently active and connected clients
+- Supports Skreeky clients in iPhone (iOS), Android (Android), Windows Mobile, Windows Phone, JavaME (sample implementation), JavaScript/Web (sample impl.) and Windows (PC)
+- Delivery of admin text messages to connected clients
+- Delivery of welcome text message to clients
+- SQL Server storage of usage data, accessible to 3rd party server plug-ins
+- Supports client connection to peers within a social networking service (i.e. Facebook)
+
+
+Skreeky (Ad) Windows App
+------------------------
+
+The Skreeky Windows desktop client app us used to track Skreeky usage and to send
+ad audio messages to connected clients (area based on their locations). 
+
+Features
+ - Send audio ads at certain predefined intervals in time
+ - See number of clients within a given radius of a location
+ - Send text messages to clients
+ - Send images to clients
+ - View on map and zoom in/out

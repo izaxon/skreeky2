@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string-array name="channels">
+<item>ALL</item>
+<!-- item>Facebook</item-->
+<item>CH1</item>
+<item>CH2</item>
+<item>CH3</item>
+<item>CH4</item>
+<item>CH5</item>
+<item>ALL-ar</item>
+<item>ALL-en</item>
+<!--item>ALL-ko</item>
+<item>ALL-es</item-->
+<item>ALL-ur</item>
+<!-- item>ALL-tr</item>
+<item>DATING</item-->
+<!-- item>SKIERSAPP</item-->
+</string-array>
+</resources>
